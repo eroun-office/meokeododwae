@@ -4,19 +4,24 @@
 강아지·고양이 보호자가 "우리 애가 이거 먹어도 되나?"를 3초 만에 확인하는 정적 웹앱입니다.
 
 - 로그인 없음 · 광고 없음 · 서버 전송 없음 (모든 검색·판독은 브라우저 안에서만 처리)
-- 한국어, 모바일 우선 + 데스크톱 반응형
+- 한국어 / English 2개국어 (헤더 토글 · `?lang=ko` / `?lang=en` · `localStorage` 저장)
+- 모바일 우선 + 데스크톱 반응형
 - 데이터 **191종** (2026.12 기준 일반 수의학 자료 정리)
+- **191종 실사 사진** (Wikimedia Commons, CC0 / Public Domain / CC BY / CC BY-SA)
 
 ## 폴더 구조
 
 ```
 projects/meokeododwae/
 ├── index.html                 # 단일 페이지 (앱 + 상세 모달 + 응급 가이드 모달)
+├── credits.html               # 191종 사진 출처·라이선스 페이지 (build_credits.py 산출물)
 ├── assets/
 │   ├── css/style.css          # 디자인 시스템 (크림/그린, 모바일 퍼스트)
 │   ├── js/data.js             # 생성된 음식 DB (191종, build_data.py 산출물)
-│   ├── js/app.js              # 검색·필터·종 전환·모달 로직
-│   └── img/favicon.svg
+│   ├── js/app.js              # 검색·필터·종 전환·언어 전환·모달 로직
+│   └── img/
+│       ├── favicon.svg
+│       └── foods/{id}.webp    # 191종 실사 사진 (400×400, 평균 29KB)
 ├── preview/                   # 검수용 스크린샷
 ├── tools/
 │   ├── dcommon.py             # 데이터 헬퍼 (item/L)
@@ -26,11 +31,22 @@ projects/meokeododwae/
 │   ├── data_snack.py          # 간식·음료·사람음식 57
 │   ├── data_plant.py          # 식물·기타(사람약·생활용품) 29
 │   ├── data_extra.py          # 한국 실생활 채소·과일·음료·요리 26 (아래 합계에 포함)
-│   ├── sources.py             # 검증된 공식 출처 레지스트리 (88 URL)
+│   ├── data_en_fruit.py       # 영문 카피 (과일)
+│   ├── data_en_veg.py         # 영문 카피 (채소)
+│   ├── data_en_meat.py        # 영문 카피 (고기·해산물)
+│   ├── data_en_snack.py       # 영문 카피 (간식·음료)
+│   ├── data_en_plant.py       # 영문 카피 (식물·기타)
+│   ├── data_en_extra.py       # 영문 카피 (한국 실생활)
+│   ├── sources.py             # 검증된 공식 출처 레지스트리 (88 URL, 사용 86)
 │   ├── data_sources.py        # 191종 → 출처·근거 요지 매핑
-│   ├── build_data.py          # data_*.py + data_sources.py → assets/js/data.js
+│   ├── build_data.py          # data_*.py + data_en_*.py + 사진 메타 → assets/js/data.js
+│   ├── photo_queries.py       # 191종 사진 검색어·필수 키워드·금지어·수동 지정(PINS)
+│   ├── fetch_photos.py        # Wikimedia Commons 검색 → 정사각 크롭 → WebP 저장
+│   ├── photos_manifest.json   # 받은 사진의 파일명·라이선스·저작자·원본 URL
+│   ├── photo_sheets.py        # 24종씩 콘택트시트 생성 (육안 검수용)
+│   ├── build_credits.py       # data.js → credits.html (사진 출처 표기)
 │   ├── verify_sources.py      # 출처 URL 실제 응답(200)·페이지 제목 확인 → sources_report.json
-│   ├── verify.py              # Playwright 검증 (61 checks)
+│   ├── verify.py              # Playwright 검증 (116 checks, 사진·영문 포함)
 │   ├── search_audit.py        # 대표 검색어 결과 점검
 │   ├── shots_inspect.py       # 화면 캡처 (데스크톱/모바일)
 │   ├── resolve_deps.py        # (컨테이너 전용) Chromium 실행 라이브러리 준비
@@ -40,52 +56,86 @@ projects/meokeododwae/
 
 ## 기능
 
+- **2개국어**: 헤더의 `한국어 / EN` 토글로 즉시 전환. `?lang=en`으로 바로 열 수 있고, 마지막 선택은
+  `localStorage`에 저장됩니다. UI 문구뿐 아니라 191종의 이름·판정·이유·급여 팁·증상·근거 요지까지
+  모두 영어로 번역되어 있고, 영어 모드에서는 `grape` `chocolate` `lily` `xylitol` `chicken bone`
+  같은 영문 검색이 바로 동작합니다. 한국 고유 음식은 `Tteokbokki (Spicy Rice Cake)`,
+  `Samgyetang (Ginseng Chicken Soup)`처럼 로마자+설명을 함께 표기합니다.
 - **종 전환**: 🐶 강아지 / 🐱 고양이 즉시 전환. 종에 따라 등급·이유·팁이 달라지는 항목
   (백합, 카네이션, 참치캔, 캣닙, 포도, 자일리톨, 우유, 사료 등)을 종별로 분리 저장.
   선택은 `localStorage`에만 저장.
-- **검색**: 한글 부분 일치 + 초성(`ㅊㅋ`→초콜릿, `ㅍㄷ`→포도) + 별칭·오타(`초콜렛`, `쵸콜릿`) + 키워드.
-  검색어는 저장하지 않음.
-- **필터**: 위험도 칩(전체 / 🔴 절대금지 / 🟡 주의 / 🟢 안전) + 카테고리 칩 + 인기 칩(포도·초콜릿·양파·닭뼈·자일리톨).
+- **검색**: 한글 부분 일치 + 초성(`ㅊㅋ`→초콜릿, `ㅍㄷ`→포도) + 별칭·오타(`초콜렛`, `쵸콜릿`)
+  + 키워드 + **영문 이름·별칭**(`grape`, `xylitol`, `chicken bone`). 검색어는 저장하지 않음.
+- **필터**: 위험도 칩(전체 / 🔴 절대금지 / 🟡 주의 / 🟢 안전) + 카테고리 칩 + 인기 칩(포도·초콜릿·양파·닭뼈·자일톨).
   칩에는 현재 종 기준 개수가 실시간 표시됨.
-- **카드/상세**: 카드에 한 줄 결론, 상세 모달에 위험 이유·급여 팁·먹었을 때 증상·종별 차이·**📚 참고 근거**·면책 고지.
+- **카드/상세**: 카드에 **실사 사진**, 한 줄 결론, 위험도 배지. 상세 모달에는 16:9 사진 배너 + 사진 출처 배지,
+  위험 이유·급여 팁·먹었을 때 증상·종별 차이·**📚 참고 근거**·면책 고지.
+- **사진**: 191종 모두 `assets/img/foods/{id}.webp` (400×400, `loading="lazy"`). 사진이 없거나 로드에
+  실패하면 카드/모달에서 기존 이모지가 폴백으로 표시됩니다(`onerror` → `.is-fallback`).
+  상세 모달의 사진 배지와 푸터의 "사진 출처 전체 보기"가 `credits.html`로 연결됩니다.
 - **📚 참고 근거**: 191종 각 항목에 ASPCA·FDA·Merck Veterinary Manual·Pet Poison Helpline·AKC·WSAVA의
-  실제 페이지를 연결. 기관명, 페이지 제목(새 탭 링크), 항목별 근거 요지를 상세 모달에 표시.
+  실제 페이지를 연결. 기관명, 페이지 제목(새 탭 링크), 항목별 근거 요지(한/영)를 상세 모달에 표시.
   푸터에도 대표 출처 7개를 모아 두어 바로 확인 가능.
-- **응급 가이드**: 헤더·밴드·상세 모달에서 열리는 '🚨 이미 먹었다면?' 6단계 (기록 → 관찰 → 구토 유도 금지 → 병원 연락 → 억지 급여 금지 → 준비물).
-- **접근성**: 키보드 포커스 트랩·ESC 닫기·포커스 복귀·`aria-live` 결과 수·카드 방향키 이동.
-- **성능/길이**: 첫 30개 표시 후 '더 보기'로 30개씩 추가.
+- **응급 가이드**: 헤더·밴드·상세 모달에서 열리는 '🚨 이미 먹었다면?' 6단계 (기록 → 관찰 → 구토 유도 금지 → 병원 연락 → 억지 급여 금지 → 준비물). 영어 모드에서는 전체 영문 가이드.
+- **접근성**: 키보드 포커스 트랩·ESC 닫기·포커스 복귀·`aria-live` 결과 수·카드 방향키 이동·`html lang` 전환.
+- **성능/길이**: 첫 30개 표시 후 '더 보기'로 30개씩 추가. 사진은 lazy 로딩.
 
 ## 데이터 스키마 (`assets/js/data.js`)
 
 ```js
 window.MEOK_DATA = {
-  version, categories: [{ id, label, emoji }], popular: [{ label, emoji, query }],
+  version, categories: [{ id, label, emoji }], categories_en: [...],
+  popular: [{ label, emoji, query }], popular_en: [...],
   items: [{
-    id, name, emoji, category,            // category: fruit|veg|meat|snack|plant
-    aliases: [], keywords: [],
-    dog: { level, verdict, why, tip, symptoms },   // level: danger|caution|safe
-    cat: { level, verdict, why, tip, symptoms },
-    sources: [{ key, org, orgFull, title, url, note }]   // 항목당 2~3개, 전부 https
+    id, name, name_en, emoji, category,        // category: fruit|veg|meat|snack|plant
+    aliases: [], aliases_en: [], keywords: [], keywords_en: [],
+    dog: { level, verdict, why, tip, symptoms,
+           verdict_en, why_en, tip_en, symptoms_en },   // level: danger|caution|safe
+    cat: { ...같은 구조 },
+    sources: [{ key, org, orgFull, title, url, note, note_en }],  // 항목당 2~3개, 전부 https
+    photo: { file, title, license, artist, page }                  // Wikimedia Commons 원본
   }]
 }
 ```
 
-`note`는 그 출처 페이지가 실제로 말하는 내용만 적습니다. 항목의 위험/주의/안전 판정은
+`note`/`note_en`은 그 출처 페이지가 실제로 말하는 내용만 적습니다. 항목의 위험/주의/안전 판정은
 앱 자체의 종합 판단이며, 근거는 그 판단에 쓴 자료를 밝히는 용도입니다.
 
-원본은 `tools/data_*.py`이며 `item()`은 `both=` 또는 `dog=`+`cat=`를 요구합니다.
-수정 후 반드시 재생성:
+원본은 `tools/data_*.py`(한국어)와 `tools/data_en_*.py`(영어)이며, `item()`은 `both=` 또는 `dog=`+`cat=`를
+요구합니다. `build_data.py`는 영문 이름·별칭·4개 문장·출처별 `note_en`이 모두 채워졌는지, 사진 메타가
+있는지 검증하고 하나라도 빠지면 빌드를 중단합니다. 수정 후 반드시 재생성:
 
 ```bash
-cd projects/meokeododwae/tools && python3 build_data.py
+cd projects/meokeododwae/tools
+python3 build_data.py          # assets/js/data.js
+python3 build_credits.py       # credits.html
 ```
+
+## 사진 수집·검수
+
+```bash
+cd projects/meokeododwae/tools
+python3 fetch_photos.py                    # 191종 전체 (이미 있으면 건너뜀)
+python3 fetch_photos.py grape lily --force # 특정 항목 재수집
+python3 photo_sheets.py                    # tools/photo_sheets/sheet_*.jpg 콘택트시트
+```
+
+- Wikimedia Commons CirrusSearch(`filetype:bitmap`)로 검색하고, 제목/설명에 해당 식재료·식물명이
+  반드시 있어야 채택합니다. `grapefruit`, `wine`, `ship`, `logo`, `illustration` 등 동음이의어·비실사
+  금지어를 항목별로 지정했습니다 (`photo_queries.py`).
+- 라이선스는 CC0 / Public Domain / CC BY / CC BY-SA만 허용하고 NC·ND는 제외합니다.
+- 원본(폭 1000px)을 가운데 정사각 크롭 후 400×400 WebP(quality 82)로 저장합니다.
+- 24종씩 콘택트시트를 만들어 눈으로 확인하고, 어긋난 항목은 검색어를 고치거나 `PINS`에 정확한
+  Commons 파일명을 지정해 다시 받았습니다. (예: `배`는 선박 사진이 아니라 `Pyrus pyrifolia`,
+  `포도`는 무스카리 꽃이 아니라 실제 포도 송이, `우유`는 유리잔, `라면`은 조리된 라면 그릇)
+- 사진 출처 표기: 상세 모달의 배지 + `credits.html`(191장 전체, 파일명·저작자·라이선스·원본 링크).
 
 ## 로컬 실행
 
 ```bash
 cd projects/meokeododwae
 python3 -m http.server 8765
-# http://127.0.0.1:8765/
+# http://127.0.0.1:8765/  ·  http://127.0.0.1:8765/?lang=en
 ```
 
 `file://`로 열어도 동작하지만, 로컬 서버 사용을 권장합니다.
@@ -103,29 +153,39 @@ python3 verify.py
 ```
 
 - 데스크톱 1280×900, 모바일 390×844 (DPR 2, 터치) 렌더링
-- 61개 체크 전부 통과, **콘솔 에러 0건**
-- 검색(부분·초성·오타·별칭), 필터, 인기 칩, 종 전환, 상세 모달, 모달 내 종 전환, 응급 가이드,
-  새로고침 후 종 유지, 빈 결과, 가로 스크롤 없음, 포커스 복귀, 하단 면책 고지 확인
+- **116개 체크 전부 통과, 콘솔 에러 0건**
+- 검색(부분·초성·오타·별칭·영문), 필터, 인기 칩, 종 전환, 상세 모달, 모달 내 종 전환, 응급 가이드,
+  새로고침 후 종/언어 유지, 빈 결과, 가로 스크롤 없음, 포커스 복귀, 하단 면책 고지
+- 사진: 191장 카드 렌더·`naturalWidth > 0`·`loading="lazy"`·WebP, 파일 191개 HTTP 200,
+  로드 실패 시 이모지 폴백, 상세 모달 사진과 Commons 출처 링크
+- 영문: 191종 이름·4개 문장·392개 근거 요지가 모두 영문(한글 0자), `?lang=en` 직접 진입,
+  `?lang=ko` 덮어쓰기, 새로고침 유지, 영문 검색 10종, 영문 모달 섹션
 - 참고 근거: 191종 모두 2개 이상 출처, `target="_blank"` + `rel="noopener noreferrer"`, https 링크만 사용
 
 ## 출처
 
-- 88개 URL을 `verify_sources.py`로 실제 응답까지 확인 (2026-12-05 기준 87개 200 OK).
-  FDA 자일리톨 페이지는 반복 요청 시 FDA 봇 차단 페이지(`abuse-detection-apology`)가 떠서
-  스크립트에서는 "차단됨"으로 기록되지만, 같은 날 별도 경로로 200 응답과 본문을 확인했습니다.
+- 88개 URL 레지스트리 중 86개를 실제로 인용했고, `verify_sources.py`로 응답까지 확인했습니다. (2026-12-05 기준 87개 200 OK, FDA 자일리톨 페이지는 봇 차단으로 별도 확인)
 - 항목별 근거는 `tools/data_sources.py` 한 곳에서 관리합니다.
 - 공식 페이지가 따로 없는 한국 고유 채소·요리(우엉·연근·도라지·미나리·깻잎·김밥 등)는
   ASPCA의 식물성 재료 일반 원칙과 WSAVA 영양 가이드라인(간식 10% 규칙)을 근거로 표기합니다.
   해당 항목의 판정은 일반 수의학 상식에 기반한 앱 자체 판단임을 근거 요지에 드러냈습니다.
+- 사진은 Wikimedia Commons에서 CC0 / Public Domain / CC BY / CC BY-SA 조건으로 사용했고,
+  `credits.html`과 상세 모달에 저작자·라이선스를 표기했습니다. 변형(정사각 크롭·리사이즈·WebP 변환)은
+  라이선스가 허용하는 범위 내에서 했습니다.
 
 ## 스크린샷 (`preview/`)
 
 | 파일 | 내용 |
 |---|---|
 | `home_desktop.png` | 데스크톱 전체 화면 |
+| `home_en_desktop.png` | 영어 모드 데스크톱 |
 | `home_mobile.png` | 모바일 첫 화면 |
 | `home_mobile_full.png` | 모바일 전체 페이지 |
+| `home_en_mobile.png` | 영어 모드 모바일 |
 | `detail_danger.png` | 상세 모달 (포도 · 강아지) |
+| `detail_photo.png` | 상세 모달 사진 배너 + 출처 배지 |
+| `detail_photo_en.png` | 영어 상세 모달 (포도) |
+| `detail_photo_en_mobile.png` | 영어 모바일 상세 (닭뼈) |
 | `detail_sources.png` | 상세 모달의 📚 참고 근거 영역 |
 | `detail_mobile_sources.png` | 모바일 상세 시트의 📚 참고 근거 |
 | `cat_mode.png` | 고양이 모드 (백합 · 종별 차이 표시) |
@@ -133,24 +193,27 @@ python3 verify.py
 | `mobile_cat.png` | 모바일 고양이 모드 |
 | `emergency_guide.png` | 응급 가이드 모달 |
 | `empty_state.png` | 검색 결과 없음 |
+| `credits.png` | 사진 출처 페이지 |
 
 ## 배포 상태
 
 - **라이브**: https://eroun-office.github.io/meokeododwae/
+- **영문**: https://eroun-office.github.io/meokeododwae/?lang=en
 - **저장소**: https://github.com/eroun-office/meokeododwae (public, `main` 브랜치 루트 배포)
-- 배포본은 `deploy/meokeododwae-pages/` (index.html · assets/ · README.md · .nojekyll)이며, 이 저장소가 그대로 푸시된 것입니다.
-  로컬 개발·검증 파일(`preview/`, `tools/`)은 저장소에 올리지 않았습니다.
+- 배포본은 `deploy/meokeododwae-pages/` (index.html · credits.html · assets/ · README.md · .nojekyll)이며,
+  이 저장소가 그대로 푸시된 것입니다. 로컬 개발·검증 파일(`preview/`, `tools/`)은 저장소에 올리지 않았습니다.
 - GitHub Pages 소스: `main` / `/` (Deploy from a branch), Enforce HTTPS 켬.
 - 모든 에셋 경로가 상대경로(`assets/...`)라 `/meokeododwae/` 서브경로에서 그대로 동작합니다.
-  `index.html`에 `canonical`·`og:url`을 라이브 주소로 넣었습니다.
-- 2026-12-05 라이브 검증: HTTP 200(문서·CSS·JS·favicon), Playwright 41개 체크 전부 통과(데스크톱 1280×900 / 모바일 390×844), 콘솔 에러 0건.
-  검증 스크립트는 `tools/verify_live.py`, 라이브 스크린샷은 `preview/live_*.png`.
+  `index.html`에 `canonical`·`og:url`·`og:locale:alternate`를 넣었습니다.
+- 라이브 검증 스크립트는 `tools/verify_live.py`, 라이브 스크린샷은 `preview/live_*.png`.
 - 아직 없는 것: `sitemap.xml`, `robots.txt`, OG 공유 이미지(og:image).
 
 ## 데이터·면책
 
-모든 화면 하단과 상세 모달에 수의학 면책 고지를 포함합니다.
+모든 화면 하단과 상세 모달에 수의학 면책 고지를 포함합니다(한/영).
 "본 정보는 일반 참고용이며 수의학적 진단이나 처방을 대신하지 않습니다. 응급 상황이나 이상 증상이 보이면 즉시 수의사의 진료를 받으세요."
 
 상세 모달의 `📚 참고 근거`는 ASPCA · FDA · Merck Veterinary Manual · Pet Poison Helpline ·
-AKC · WSAVA의 공식 페이지로 연결됩니다. 링크는 모두 새 탭(`target="_blank" rel="noopener noreferrer")으로 엽니다.
+AKC · WSAVA의 공식 페이지로 연결됩니다. 링크는 모두 새 탭(`target="_blank" rel="noopener noreferrer"`)으로 엽니다.
+
+문의: eroun.office.official@gmail.com

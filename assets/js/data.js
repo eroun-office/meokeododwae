@@ -28,6 +28,33 @@ window.MEOK_DATA = {
    "emoji": "🪴"
   }
  ],
+ "categories_en": [
+  {
+   "id": "fruit",
+   "label": "Fruit",
+   "emoji": "🍎"
+  },
+  {
+   "id": "veg",
+   "label": "Vegetables",
+   "emoji": "🥕"
+  },
+  {
+   "id": "meat",
+   "label": "Meat & Seafood",
+   "emoji": "🍗"
+  },
+  {
+   "id": "snack",
+   "label": "Snacks & Drinks",
+   "emoji": "🍫"
+  },
+  {
+   "id": "plant",
+   "label": "Plants & Other",
+   "emoji": "🪴"
+  }
+ ],
  "popular": [
   {
    "label": "포도",
@@ -53,6 +80,33 @@ window.MEOK_DATA = {
    "label": "자일리톨",
    "emoji": "🍬",
    "query": "자일리톨"
+  }
+ ],
+ "popular_en": [
+  {
+   "label": "Grapes",
+   "emoji": "🍇",
+   "query": "grape"
+  },
+  {
+   "label": "Chocolate",
+   "emoji": "🍫",
+   "query": "chocolate"
+  },
+  {
+   "label": "Onion",
+   "emoji": "🧅",
+   "query": "onion"
+  },
+  {
+   "label": "Chicken Bone",
+   "emoji": "🦴",
+   "query": "chicken bone"
+  },
+  {
+   "label": "Xylitol",
+   "emoji": "🍬",
+   "query": "xylitol"
   }
  ],
  "items": [
@@ -81,14 +135,22 @@ window.MEOK_DATA = {
     "verdict": "한 알도 위험해요. 절대 주지 마세요.",
     "why": "포도와 건포도는 개에게 급성 신부전을 일으킬 수 있어요. 원인 성분은 아직 확실히 밝혀지지 않았지만 타르타르산과 과당이 신장 세뇨관을 손상시키는 것으로 추정됩니다. 씨와 껍질을 빼도 과육만으로 위험해요.",
     "tip": "먹었다면 양과 시간을 기록하고 바로 동물병원에 연락하세요. 소량이니 괜찮겠지 하고 지켜보는 판단이 가장 위험해요.",
-    "symptoms": "구토, 식욕부진, 무기력, 설사. 24~72시간 안에 신부전으로 진행할 수 있어요."
+    "symptoms": "구토, 식욕부진, 무기력, 설사. 24~72시간 안에 신부전으로 진행할 수 있어요.",
+    "verdict_en": "Even one grape is dangerous. Never feed grapes.",
+    "why_en": "Grapes and raisins can cause acute kidney failure in dogs. The toxic compound has not been identified with certainty, but tartaric acid and fructose are thought to damage the kidney tubules. Removing seeds and skin does not make them safe - the flesh alone is risky.",
+    "tip_en": "If your dog ate grapes, note the amount and time and call your vet right away. The most dangerous mistake is assuming a small amount is fine and waiting to see.",
+    "symptoms_en": "Vomiting, loss of appetite, lethargy, diarrhea. Kidney failure can develop within 24-72 hours."
    },
    "cat": {
     "level": "danger",
     "verdict": "고양이에게도 주지 마세요.",
     "why": "고양이에서도 포도 섭취 뒤 신장 손상 사례가 보고됐어요. 개만큼 연구되지는 않았지만 안전하다고 볼 근거가 없습니다.",
     "tip": "포도즙, 샤인머스캣, 건포도도 똑같이 피하세요. 고양이는 과일이 꼭 필요하지 않아요.",
-    "symptoms": "구토, 무기력, 식욕 저하, 소변량 변화."
+    "symptoms": "구토, 무기력, 식욕 저하, 소변량 변화.",
+    "verdict_en": "Do not give grapes to cats either.",
+    "why_en": "Kidney damage has been reported in cats after eating grapes too. They have not been studied as thoroughly as dogs, but there is no evidence that grapes are safe for cats.",
+    "tip_en": "Avoid grape juice, Shine Muscat, and raisins just the same. Cats do not need fruit at all.",
+    "symptoms_en": "Vomiting, lethargy, poor appetite, changes in urine output."
    },
    "sources": [
     {
@@ -97,7 +159,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "포도·건포도가 개에서 신장 손상을 일으킬 수 있다고 명시"
+     "note": "포도·건포도가 개에서 신장 손상을 일으킬 수 있다고 명시",
+     "note_en": "States that grapes and raisins can cause kidney damage in dogs"
     },
     {
      "key": "merck_grape",
@@ -105,7 +168,8 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Grape, Raisin, and Tamarind Toxicosis in Dogs",
      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/grape-raisin-and-tamarind-vitis-spp-tamarindus-spp-toxicosis-in-dogs",
-     "note": "포도·건포도 중독의 신장 손상 기전과 치료를 정리"
+     "note": "포도·건포도 중독의 신장 손상 기전과 치료를 정리",
+     "note_en": "Reviews the kidney-damage mechanism and treatment of grape and raisin poisoning"
     },
     {
      "key": "pph_grapes",
@@ -113,9 +177,30 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Grapes",
      "url": "https://www.petpoisonhelpline.com/poison/grapes/",
-     "note": "포도 섭취는 위장 장애에 이어 신장 손상으로 진행"
+     "note": "포도 섭취는 위장 장애에 이어 신장 손상으로 진행",
+     "note_en": "Grape ingestion progresses from stomach upset to kidney damage"
     }
-   ]
+   ],
+   "name_en": "Grapes",
+   "aliases_en": [
+    "grape",
+    "table grape",
+    "green grape",
+    "red grape",
+    "seedless grape"
+   ],
+   "keywords_en": [
+    "fruit",
+    "raisin",
+    "vine"
+   ],
+   "photo": {
+    "file": "assets/img/foods/grape.webp",
+    "title": "Grapes, Dry Creek Valley-7705.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Frank Schulenburg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AGrapes%2C_Dry_Creek_Valley-7705.jpg"
+   }
   },
   {
    "id": "raisin",
@@ -137,14 +222,22 @@ window.MEOK_DATA = {
     "verdict": "건포도는 포도보다 더 위험해요.",
     "why": "수분이 빠지면서 독성 성분 농도가 높아져 적은 양으로도 신부전이 올 수 있어요. 쿠키, 빵, 그래놀라에 숨어 있는 경우가 많습니다.",
     "tip": "건포도가 든 과자와 시리얼은 손이 닿지 않게 보관하세요. 먹었다면 즉시 병원으로 가세요.",
-    "symptoms": "구토, 복통, 무기력, 소변 감소, 신부전."
+    "symptoms": "구토, 복통, 무기력, 소변 감소, 신부전.",
+    "verdict_en": "Raisins are even more dangerous than grapes.",
+    "why_en": "Drying concentrates the toxic compounds, so even a small amount can cause kidney failure. Raisins are often hidden in cookies, bread, and granola.",
+    "tip_en": "Keep cookies and cereal with raisins out of reach. If your dog ate them, go to the vet immediately.",
+    "symptoms_en": "Vomiting, abdominal pain, lethargy, reduced urination, kidney failure."
    },
    "cat": {
     "level": "danger",
     "verdict": "고양이에게도 절대 금지예요.",
     "why": "고양이 포도 중독 사례는 드물지만 신장 손상 위험이 있어 안전하다고 볼 수 없어요.",
     "tip": "건포도가 든 빵과 쿠키를 고양이가 핥지 않게 하세요.",
-    "symptoms": "구토, 무기력, 식욕 저하."
+    "symptoms": "구토, 무기력, 식욕 저하.",
+    "verdict_en": "Absolutely off-limits for cats too.",
+    "why_en": "Grape poisoning is rare in cats, but the risk of kidney damage means raisins cannot be considered safe.",
+    "tip_en": "Do not let your cat lick bread or cookies that contain raisins.",
+    "symptoms_en": "Vomiting, lethargy, poor appetite."
    },
    "sources": [
     {
@@ -153,7 +246,8 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Grape, Raisin, and Tamarind Toxicosis in Dogs",
      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/grape-raisin-and-tamarind-vitis-spp-tamarindus-spp-toxicosis-in-dogs",
-     "note": "건포도 중독은 개에서 신장 손상으로 진행한다고 정리"
+     "note": "건포도 중독은 개에서 신장 손상으로 진행한다고 정리",
+     "note_en": "Notes that raisin poisoning leads to kidney damage in dogs"
     },
     {
      "key": "pph_raisins",
@@ -161,9 +255,29 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Raisins",
      "url": "https://www.petpoisonhelpline.com/poison/raisins/",
-     "note": "건포도 섭취 후 위장 장애에 이어 급성 신부전 위험"
+     "note": "건포도 섭취 후 위장 장애에 이어 급성 신부전 위험",
+     "note_en": "Gastrointestinal upset after raisins can progress to acute kidney failure"
     }
-   ]
+   ],
+   "name_en": "Raisins",
+   "aliases_en": [
+    "raisin",
+    "dried grape",
+    "sultana",
+    "currant"
+   ],
+   "keywords_en": [
+    "dried fruit",
+    "cookie",
+    "granola"
+   ],
+   "photo": {
+    "file": "assets/img/foods/raisin.webp",
+    "title": "Raisins 01.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Paweł Kuźniar ( Jojo_1 , Jojo )",
+    "page": "https://commons.wikimedia.org/wiki/File%3ARaisins_01.jpg"
+   }
   },
   {
    "id": "apple",
@@ -185,14 +299,22 @@ window.MEOK_DATA = {
     "verdict": "씨와 심만 빼면 껍질째 소량 OK.",
     "why": "과육은 개와 고양이 모두에게 독성이 없어요. 다만 씨앗에는 시안화물로 바뀌는 아미그달린이 들어 있고, 심과 꼭지도 소화에 부담을 줍니다.",
     "tip": "씨, 꼭지, 심을 제거하고 한입 크기로 잘라 하루 2~3조각 이내로 주세요. 고양이는 과일 자체가 필수는 아니에요.",
-    "symptoms": "과다 섭취 시 묽은 변과 복부 팽만. 씨를 많이 먹으면 구토와 호흡 이상이 올 수 있어요."
+    "symptoms": "과다 섭취 시 묽은 변과 복부 팽만. 씨를 많이 먹으면 구토와 호흡 이상이 올 수 있어요.",
+    "verdict_en": "Fine in small amounts with the seeds and core removed.",
+    "why_en": "The flesh is not toxic to dogs or cats. The seeds, however, contain amygdalin, which releases cyanide when chewed, and the core and stem are hard to digest.",
+    "tip_en": "Remove the seeds, stem, and core, cut into bite-size pieces, and feed no more than 2-3 pieces a day. Cats do not need fruit at all.",
+    "symptoms_en": "Loose stools and bloating if eaten in excess. Eating many seeds can cause vomiting and breathing problems."
    },
    "cat": {
     "level": "safe",
     "verdict": "씨와 심만 빼면 껍질째 소량 OK.",
     "why": "과육은 개와 고양이 모두에게 독성이 없어요. 다만 씨앗에는 시안화물로 바뀌는 아미그달린이 들어 있고, 심과 꼭지도 소화에 부담을 줍니다.",
     "tip": "씨, 꼭지, 심을 제거하고 한입 크기로 잘라 하루 2~3조각 이내로 주세요. 고양이는 과일 자체가 필수는 아니에요.",
-    "symptoms": "과다 섭취 시 묽은 변과 복부 팽만. 씨를 많이 먹으면 구토와 호흡 이상이 올 수 있어요."
+    "symptoms": "과다 섭취 시 묽은 변과 복부 팽만. 씨를 많이 먹으면 구토와 호흡 이상이 올 수 있어요.",
+    "verdict_en": "Fine in small amounts with the seeds and core removed.",
+    "why_en": "The flesh is not toxic to dogs or cats. The seeds, however, contain amygdalin, which releases cyanide when chewed, and the core and stem are hard to digest.",
+    "tip_en": "Remove the seeds, stem, and core, cut into bite-size pieces, and feed no more than 2-3 pieces a day. Cats do not need fruit at all.",
+    "symptoms_en": "Loose stools and bloating if eaten in excess. Eating many seeds can cause vomiting and breathing problems."
    },
    "sources": [
     {
@@ -201,7 +323,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Apple · Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/apple",
-     "note": "사과의 줄기·잎·씨에 시안화합물, 과육은 독성 없음으로 분류"
+     "note": "사과의 줄기·잎·씨에 시안화합물, 과육은 독성 없음으로 분류",
+     "note_en": "Classifies apple stems, leaves, and seeds as containing cyanogenic compounds, with the flesh non-toxic"
     },
     {
      "key": "akc_fruits_veg",
@@ -209,9 +332,29 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "Fruits and Vegetables Dogs Can or Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/fruits-vegetables-dogs-can-and-cant-eat/",
-     "note": "사과는 개 간식으로 좋지만 씨와 심을 제거하라고 안내"
+     "note": "사과는 개 간식으로 좋지만 씨와 심을 제거하라고 안내",
+     "note_en": "Says apples make a good dog treat but the seeds and core must be removed"
     }
-   ]
+   ],
+   "name_en": "Apple",
+   "aliases_en": [
+    "apple",
+    "apple slices",
+    "red apple",
+    "green apple"
+   ],
+   "keywords_en": [
+    "fruit",
+    "peel",
+    "seed"
+   ],
+   "photo": {
+    "file": "assets/img/foods/apple.webp",
+    "title": "Apple fruit in illorin.jpg",
+    "license": "CC0",
+    "artist": "Eunice Ameh",
+    "page": "https://commons.wikimedia.org/wiki/File%3AApple_fruit_in_illorin.jpg"
+   }
   },
   {
    "id": "strawberry",
@@ -231,14 +374,22 @@ window.MEOK_DATA = {
     "verdict": "씻어서 잘게, 2~3개까지 괜찮아요.",
     "why": "비타민C와 섬유질이 있고 독성 성분이 없어요. 씨앗의 작은 자극 정도만 신경 쓰면 됩니다.",
     "tip": "꼭지를 떼고 잘게 썰어 주세요. 당분이 있으니 하루 간식 총량 안에서 조절하세요.",
-    "symptoms": "과다 섭취 시 묽은 변. 알레르기 체질이면 입 주변이 붉어질 수 있어요."
+    "symptoms": "과다 섭취 시 묽은 변. 알레르기 체질이면 입 주변이 붉어질 수 있어요.",
+    "verdict_en": "Washed and cut small, two or three are fine.",
+    "why_en": "Strawberries provide vitamin C and fiber and contain no toxic compounds. Only the tiny seeds can be mildly irritating.",
+    "tip_en": "Remove the stem and cut into small pieces. They contain sugar, so keep them within your cat's daily treat allowance.",
+    "symptoms_en": "Loose stools if eaten in excess. Pets with allergies may get redness around the mouth."
    },
    "cat": {
     "level": "safe",
     "verdict": "씻어서 잘게, 2~3개까지 괜찮아요.",
     "why": "비타민C와 섬유질이 있고 독성 성분이 없어요. 씨앗의 작은 자극 정도만 신경 쓰면 됩니다.",
     "tip": "꼭지를 떼고 잘게 썰어 주세요. 당분이 있으니 하루 간식 총량 안에서 조절하세요.",
-    "symptoms": "과다 섭취 시 묽은 변. 알레르기 체질이면 입 주변이 붉어질 수 있어요."
+    "symptoms": "과다 섭취 시 묽은 변. 알레르기 체질이면 입 주변이 붉어질 수 있어요.",
+    "verdict_en": "Washed and cut small, two or three are fine.",
+    "why_en": "Strawberries provide vitamin C and fiber and contain no toxic compounds. Only the tiny seeds can be mildly irritating.",
+    "tip_en": "Remove the stem and cut into small pieces. They contain sugar, so keep them within your cat's daily treat allowance.",
+    "symptoms_en": "Loose stools if eaten in excess. Pets with allergies may get redness around the mouth."
    },
    "sources": [
     {
@@ -247,7 +398,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Strawberry · Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/strawberry",
-     "note": "ASPCA는 딸기를 개·고양이에 비독성으로 분류"
+     "note": "ASPCA는 딸기를 개·고양이에 비독성으로 분류",
+     "note_en": "ASPCA classifies strawberries as non-toxic to dogs and cats"
     },
     {
      "key": "akc_fruits_veg",
@@ -255,9 +407,26 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "Fruits and Vegetables Dogs Can or Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/fruits-vegetables-dogs-can-and-cant-eat/",
-     "note": "딸기는 훈련 간식으로 소량 주라고 안내"
+     "note": "딸기는 훈련 간식으로 소량 주라고 안내",
+     "note_en": "Says strawberries can be used as a small training treat"
     }
-   ]
+   ],
+   "name_en": "Strawberry",
+   "aliases_en": [
+    "strawberry",
+    "strawberries"
+   ],
+   "keywords_en": [
+    "fruit",
+    "berry"
+   ],
+   "photo": {
+    "file": "assets/img/foods/strawberry.webp",
+    "title": "Strawberry on white background.jpg",
+    "license": "CC0",
+    "artist": "Joselodos",
+    "page": "https://commons.wikimedia.org/wiki/File%3AStrawberry_on_white_background.jpg"
+   }
   },
   {
    "id": "watermelon",
@@ -277,14 +446,22 @@ window.MEOK_DATA = {
     "verdict": "씨와 껍질을 빼고 소량만 주세요.",
     "why": "과육은 수분과 전해질이 풍부하고 독성이 없어요. 하지만 씨와 흰 껍질은 소화가 어렵고, 차가운 수박은 위장을 자극합니다.",
     "tip": "씨와 껍질을 완전히 제거하고 상온에 잠깐 둔 뒤 한두 조각만 주세요.",
-    "symptoms": "과다 섭취 시 설사와 복통. 씨를 많이 먹으면 장 막힘 위험이 있어요."
+    "symptoms": "과다 섭취 시 설사와 복통. 씨를 많이 먹으면 장 막힘 위험이 있어요.",
+    "verdict_en": "Remove seeds and rind, and feed only a little.",
+    "why_en": "The flesh is full of water and electrolytes and is not toxic. The seeds and white rind are hard to digest, and ice-cold watermelon can upset the stomach.",
+    "tip_en": "Remove all seeds and rind, let it sit at room temperature for a moment, then offer one or two pieces.",
+    "symptoms_en": "Diarrhea and abdominal pain if eaten in excess. Many seeds can risk an intestinal blockage."
    },
    "cat": {
     "level": "safe",
     "verdict": "씨와 껍질을 빼고 소량만 주세요.",
     "why": "과육은 수분과 전해질이 풍부하고 독성이 없어요. 하지만 씨와 흰 껍질은 소화가 어렵고, 차가운 수박은 위장을 자극합니다.",
     "tip": "씨와 껍질을 완전히 제거하고 상온에 잠깐 둔 뒤 한두 조각만 주세요.",
-    "symptoms": "과다 섭취 시 설사와 복통. 씨를 많이 먹으면 장 막힘 위험이 있어요."
+    "symptoms": "과다 섭취 시 설사와 복통. 씨를 많이 먹으면 장 막힘 위험이 있어요.",
+    "verdict_en": "Remove seeds and rind, and feed only a little.",
+    "why_en": "The flesh is full of water and electrolytes and is not toxic. The seeds and white rind are hard to digest, and ice-cold watermelon can upset the stomach.",
+    "tip_en": "Remove all seeds and rind, let it sit at room temperature for a moment, then offer one or two pieces.",
+    "symptoms_en": "Diarrhea and abdominal pain if eaten in excess. Many seeds can risk an intestinal blockage."
    },
    "sources": [
     {
@@ -293,7 +470,8 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "Fruits and Vegetables Dogs Can or Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/fruits-vegetables-dogs-can-and-cant-eat/",
-     "note": "수박 과육은 안전하나 껍질과 씨는 장 폐색 위험이라고 안내"
+     "note": "수박 과육은 안전하나 껍질과 씨는 장 폐색 위험이라고 안내",
+     "note_en": "Says watermelon flesh is safe but rind and seeds can cause intestinal blockage"
     },
     {
      "key": "wsava",
@@ -301,9 +479,27 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Watermelon",
+   "aliases_en": [
+    "watermelon",
+    "melon flesh"
+   ],
+   "keywords_en": [
+    "fruit",
+    "seed",
+    "rind"
+   ],
+   "photo": {
+    "file": "assets/img/foods/watermelon.webp",
+    "title": "Watermelon cut.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "B SAYnT",
+    "page": "https://commons.wikimedia.org/wiki/File%3AWatermelon_cut.jpg"
+   }
   },
   {
    "id": "chamoe",
@@ -323,14 +519,22 @@ window.MEOK_DATA = {
     "verdict": "씨와 껍질을 빼면 소량 OK.",
     "why": "과육은 독성이 없고 수분이 많아요. 씨와 껍질은 소화가 어렵습니다.",
     "tip": "씨와 껍질을 제거하고 작게 잘라 2~3조각만 주세요.",
-    "symptoms": "과다 섭취 시 설사와 복통."
+    "symptoms": "과다 섭취 시 설사와 복통.",
+    "verdict_en": "Fine in small amounts without seeds or skin.",
+    "why_en": "The flesh is non-toxic and very watery. The seeds and skin are hard to digest.",
+    "tip_en": "Remove the seeds and skin, cut small, and offer two or three pieces.",
+    "symptoms_en": "Diarrhea and abdominal pain if eaten in excess."
    },
    "cat": {
     "level": "safe",
     "verdict": "씨와 껍질을 빼면 소량 OK.",
     "why": "과육은 독성이 없고 수분이 많아요. 씨와 껍질은 소화가 어렵습니다.",
     "tip": "씨와 껍질을 제거하고 작게 잘라 2~3조각만 주세요.",
-    "symptoms": "과다 섭취 시 설사와 복통."
+    "symptoms": "과다 섭취 시 설사와 복통.",
+    "verdict_en": "Fine in small amounts without seeds or skin.",
+    "why_en": "The flesh is non-toxic and very watery. The seeds and skin are hard to digest.",
+    "tip_en": "Remove the seeds and skin, cut small, and offer two or three pieces.",
+    "symptoms_en": "Diarrhea and abdominal pain if eaten in excess."
    },
    "sources": [
     {
@@ -339,7 +543,8 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "Fruits and Vegetables Dogs Can or Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/fruits-vegetables-dogs-can-and-cant-eat/",
-     "note": "멜론·캔터루프류는 수분과 섬유질 간식으로 소량 권장"
+     "note": "멜론·캔터루프류는 수분과 섬유질 간식으로 소량 권장",
+     "note_en": "Recommends small amounts of melon and cantaloupe as a watery, fibrous treat"
     },
     {
      "key": "wsava",
@@ -347,9 +552,28 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Korean Melon (Chamoe)",
+   "aliases_en": [
+    "chamoe",
+    "korean melon",
+    "yellow melon"
+   ],
+   "keywords_en": [
+    "fruit",
+    "melon",
+    "seed"
+   ],
+   "photo": {
+    "file": "assets/img/foods/chamoe.webp",
+    "title": "Starr-100611-6924-Cucumis melo-Korean melon fruit-Olinda-Maui (24744399670).jpg",
+    "license": "CC BY 3.0 us",
+    "artist": "Forest and Kim Starr",
+    "page": "https://commons.wikimedia.org/wiki/File%3AStarr-100611-6924-Cucumis_melo-Korean_melon_fruit-Olinda-Maui_%2824744399670%29.jpg"
+   }
   },
   {
    "id": "pear",
@@ -370,14 +594,22 @@ window.MEOK_DATA = {
     "verdict": "씨를 빼고 소량 주면 괜찮아요.",
     "why": "과육은 독성이 없고 수분과 섬유질이 많아요. 다만 씨에는 사과와 비슷한 시안화물 전구체가 있고, 배즙은 당분이 높습니다.",
     "tip": "씨와 심을 제거하고 얇게 잘라 주세요. 배즙은 주지 않는 게 좋아요.",
-    "symptoms": "과다 섭취 시 묽은 변. 씨를 다량 먹으면 구토가 올 수 있어요."
+    "symptoms": "과다 섭취 시 묽은 변. 씨를 다량 먹으면 구토가 올 수 있어요.",
+    "verdict_en": "Fine in small amounts with the seeds removed.",
+    "why_en": "The flesh is non-toxic and rich in water and fiber. The seeds contain cyanide precursors similar to apple seeds, and pear juice is high in sugar.",
+    "tip_en": "Remove the seeds and core and slice thin. Do not give pear juice.",
+    "symptoms_en": "Loose stools if eaten in excess. Eating many seeds can cause vomiting."
    },
    "cat": {
     "level": "safe",
     "verdict": "씨를 빼고 소량 주면 괜찮아요.",
     "why": "과육은 독성이 없고 수분과 섬유질이 많아요. 다만 씨에는 사과와 비슷한 시안화물 전구체가 있고, 배즙은 당분이 높습니다.",
     "tip": "씨와 심을 제거하고 얇게 잘라 주세요. 배즙은 주지 않는 게 좋아요.",
-    "symptoms": "과다 섭취 시 묽은 변. 씨를 다량 먹으면 구토가 올 수 있어요."
+    "symptoms": "과다 섭취 시 묽은 변. 씨를 다량 먹으면 구토가 올 수 있어요.",
+    "verdict_en": "Fine in small amounts with the seeds removed.",
+    "why_en": "The flesh is non-toxic and rich in water and fiber. The seeds contain cyanide precursors similar to apple seeds, and pear juice is high in sugar.",
+    "tip_en": "Remove the seeds and core and slice thin. Do not give pear juice.",
+    "symptoms_en": "Loose stools if eaten in excess. Eating many seeds can cause vomiting."
    },
    "sources": [
     {
@@ -386,7 +618,8 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "Fruits and Vegetables Dogs Can or Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/fruits-vegetables-dogs-can-and-cant-eat/",
-     "note": "배는 섬유질 간식이지만 씨와 심을 제거하라고 안내"
+     "note": "배는 섬유질 간식이지만 씨와 심을 제거하라고 안내",
+     "note_en": "Says pears are a fibrous treat but the seeds and core must be removed"
     },
     {
      "key": "wsava",
@@ -394,9 +627,27 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Pear",
+   "aliases_en": [
+    "pear",
+    "asian pear",
+    "nashi pear"
+   ],
+   "keywords_en": [
+    "fruit",
+    "seed"
+   ],
+   "photo": {
+    "file": "assets/img/foods/pear.webp",
+    "title": "Chinese Nashi Pear.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Ingridinsydney",
+    "page": "https://commons.wikimedia.org/wiki/File%3AChinese_Nashi_Pear.jpg"
+   }
   },
   {
    "id": "peach",
@@ -418,14 +669,22 @@ window.MEOK_DATA = {
     "verdict": "씨를 빼고 아주 조금만.",
     "why": "과육 자체는 독성이 약하지만 씨에 청산화합물이 들어 있고, 껍질의 잔털과 산성이 위장을 자극할 수 있어요.",
     "tip": "씨와 껍질을 제거하고 잘 익은 과육만 한입 크기로 1~2조각 주세요.",
-    "symptoms": "구토, 설사, 입 주변 가려움."
+    "symptoms": "구토, 설사, 입 주변 가려움.",
+    "verdict_en": "Just a little, with the pit removed.",
+    "why_en": "The flesh itself is only mildly toxic, but the pit contains cyanogenic compounds, and the fuzzy skin and acidity can irritate the stomach.",
+    "tip_en": "Remove the pit and skin and give one or two bite-size pieces of ripe flesh.",
+    "symptoms_en": "Vomiting, diarrhea, itching around the mouth."
    },
    "cat": {
     "level": "caution",
     "verdict": "씨를 빼고 아주 조금만.",
     "why": "과육 자체는 독성이 약하지만 씨에 청산화합물이 들어 있고, 껍질의 잔털과 산성이 위장을 자극할 수 있어요.",
     "tip": "씨와 껍질을 제거하고 잘 익은 과육만 한입 크기로 1~2조각 주세요.",
-    "symptoms": "구토, 설사, 입 주변 가려움."
+    "symptoms": "구토, 설사, 입 주변 가려움.",
+    "verdict_en": "Just a little, with the pit removed.",
+    "why_en": "The flesh itself is only mildly toxic, but the pit contains cyanogenic compounds, and the fuzzy skin and acidity can irritate the stomach.",
+    "tip_en": "Remove the pit and skin and give one or two bite-size pieces of ripe flesh.",
+    "symptoms_en": "Vomiting, diarrhea, itching around the mouth."
    },
    "sources": [
     {
@@ -434,7 +693,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Peach · Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/peach",
-     "note": "복숭아 씨·잎·줄기에 시안화합물이 있다고 분류"
+     "note": "복숭아 씨·잎·줄기에 시안화합물이 있다고 분류",
+     "note_en": "Classifies peach pits, leaves, and stems as containing cyanogenic compounds"
     },
     {
      "key": "pph_peach_pits",
@@ -442,9 +702,28 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Peach Pits",
      "url": "https://www.petpoisonhelpline.com/poison/peach-pits/",
-     "note": "씨를 씹어 부수면 시안화물이 나오고, 통째로 삼키면 폐색 위험"
+     "note": "씨를 씹어 부수면 시안화물이 나오고, 통째로 삼키면 폐색 위험",
+     "note_en": "Chewed pits release cyanide, and swallowed whole they can cause a blockage"
     }
-   ]
+   ],
+   "name_en": "Peach",
+   "aliases_en": [
+    "peach",
+    "peaches",
+    "nectarine"
+   ],
+   "keywords_en": [
+    "fruit",
+    "pit",
+    "stone fruit"
+   ],
+   "photo": {
+    "file": "assets/img/foods/peach.webp",
+    "title": "Autumn Red peaches.jpg",
+    "license": "Public domain",
+    "artist": "Jack Dykinga, USDA",
+    "page": "https://commons.wikimedia.org/wiki/File%3AAutumn_Red_peaches.jpg"
+   }
   },
   {
    "id": "persimmon",
@@ -466,14 +745,22 @@ window.MEOK_DATA = {
     "verdict": "공복에 주지 말고 아주 조금만.",
     "why": "떫은맛의 탄닌이 위에서 뭉쳐 위석(bezoar)을 만들 수 있어요. 씨와 껍질은 소화가 특히 어렵습니다.",
     "tip": "잘 익은 과육만 씨와 껍질을 제거해 조금 주세요. 곶감은 당분이 높아 권하지 않아요.",
-    "symptoms": "구토, 변비, 식욕 저하, 복부 팽만(위석)."
+    "symptoms": "구토, 변비, 식욕 저하, 복부 팽만(위석).",
+    "verdict_en": "Never on an empty stomach, and only a tiny amount.",
+    "why_en": "The astringent tannins can clump in the stomach and form a bezoar. The seeds and skin are especially hard to digest.",
+    "tip_en": "Give only fully ripe flesh with seeds and skin removed, and only a little. Dried persimmon is high in sugar and not recommended.",
+    "symptoms_en": "Vomiting, constipation, poor appetite, abdominal swelling (bezoar)."
    },
    "cat": {
     "level": "caution",
     "verdict": "공복에 주지 말고 아주 조금만.",
     "why": "떫은맛의 탄닌이 위에서 뭉쳐 위석(bezoar)을 만들 수 있어요. 씨와 껍질은 소화가 특히 어렵습니다.",
     "tip": "잘 익은 과육만 씨와 껍질을 제거해 조금 주세요. 곶감은 당분이 높아 권하지 않아요.",
-    "symptoms": "구토, 변비, 식욕 저하, 복부 팽만(위석)."
+    "symptoms": "구토, 변비, 식욕 저하, 복부 팽만(위석).",
+    "verdict_en": "Never on an empty stomach, and only a tiny amount.",
+    "why_en": "The astringent tannins can clump in the stomach and form a bezoar. The seeds and skin are especially hard to digest.",
+    "tip_en": "Give only fully ripe flesh with seeds and skin removed, and only a little. Dried persimmon is high in sugar and not recommended.",
+    "symptoms_en": "Vomiting, constipation, poor appetite, abdominal swelling (bezoar)."
    },
    "sources": [
     {
@@ -482,7 +769,8 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     },
     {
      "key": "aspca_plants",
@@ -490,9 +778,28 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants",
-     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내"
+     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내",
+     "note_en": "Notes that any plant-based food can cause vomiting and stomach upset"
     }
-   ]
+   ],
+   "name_en": "Persimmon",
+   "aliases_en": [
+    "persimmon",
+    "kaki",
+    "ripe persimmon"
+   ],
+   "keywords_en": [
+    "fruit",
+    "tannin",
+    "bezoar"
+   ],
+   "photo": {
+    "file": "assets/img/foods/persimmon.webp",
+    "title": "Fuyu Persimmon (Diospyros Kaki).jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Joe Ravi",
+    "page": "https://commons.wikimedia.org/wiki/File%3AFuyu_Persimmon_%28Diospyros_Kaki%29.jpg"
+   }
   },
   {
    "id": "tangerine",
@@ -516,14 +823,22 @@ window.MEOK_DATA = {
     "verdict": "껍질과 씨를 빼고 1~2쪽만.",
     "why": "과육은 독성이 거의 없지만 산성과 당분이 많고, 껍질의 정유 성분이 위장을 자극해요. 사료량의 10%를 넘는 간식은 좋지 않아요.",
     "tip": "껍질과 씨를 제거하고 1~2쪽까지만 주세요. 귤껍질 말린 것은 절대 주지 마세요.",
-    "symptoms": "설사, 구토, 복통, 식욕 저하."
+    "symptoms": "설사, 구토, 복통, 식욕 저하.",
+    "verdict_en": "One or two segments, without peel or seeds.",
+    "why_en": "The flesh is nearly non-toxic, but it is acidic and sugary, and the essential oils in the peel irritate the stomach. Treats should stay under 10% of the daily diet.",
+    "tip_en": "Remove peel and seeds and give no more than one or two segments. Never give dried tangerine peel.",
+    "symptoms_en": "Diarrhea, vomiting, abdominal pain, poor appetite."
    },
    "cat": {
     "level": "caution",
     "verdict": "껍질과 씨를 빼고 1~2쪽만.",
     "why": "과육은 독성이 거의 없지만 산성과 당분이 많고, 껍질의 정유 성분이 위장을 자극해요. 사료량의 10%를 넘는 간식은 좋지 않아요.",
     "tip": "껍질과 씨를 제거하고 1~2쪽까지만 주세요. 귤껍질 말린 것은 절대 주지 마세요.",
-    "symptoms": "설사, 구토, 복통, 식욕 저하."
+    "symptoms": "설사, 구토, 복통, 식욕 저하.",
+    "verdict_en": "One or two segments, without peel or seeds.",
+    "why_en": "The flesh is nearly non-toxic, but it is acidic and sugary, and the essential oils in the peel irritate the stomach. Treats should stay under 10% of the daily diet.",
+    "tip_en": "Remove peel and seeds and give no more than one or two segments. Never give dried tangerine peel.",
+    "symptoms_en": "Diarrhea, vomiting, abdominal pain, poor appetite."
    },
    "sources": [
     {
@@ -532,7 +847,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "감귤류의 껍질·잎·씨에 든 정유와 산이 자극을 줄 수 있다고 안내"
+     "note": "감귤류의 껍질·잎·씨에 든 정유와 산이 자극을 줄 수 있다고 안내",
+     "note_en": "Notes that essential oils and acids in citrus peel, leaves, and seeds can be irritating"
     },
     {
      "key": "akc_fruits_veg",
@@ -540,9 +856,30 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "Fruits and Vegetables Dogs Can or Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/fruits-vegetables-dogs-can-and-cant-eat/",
-     "note": "오렌지 과육은 소량 가능하나 껍질은 제거하라고 안내"
+     "note": "오렌지 과육은 소량 가능하나 껍질은 제거하라고 안내",
+     "note_en": "Says orange flesh is fine in small amounts but the peel must be removed"
     }
-   ]
+   ],
+   "name_en": "Tangerine",
+   "aliases_en": [
+    "tangerine",
+    "mandarin",
+    "clementine",
+    "satsuma",
+    "hallabong"
+   ],
+   "keywords_en": [
+    "fruit",
+    "citrus",
+    "peel"
+   ],
+   "photo": {
+    "file": "assets/img/foods/tangerine.webp",
+    "title": "Tangerine halves.jpg",
+    "license": "CC BY 4.0",
+    "artist": "多多123",
+    "page": "https://commons.wikimedia.org/wiki/File%3ATangerine_halves.jpg"
+   }
   },
   {
    "id": "banana",
@@ -561,14 +898,22 @@ window.MEOK_DATA = {
     "verdict": "1~2cm면 충분해요.",
     "why": "칼륨과 섬유질이 있고 독성은 없어요. 다만 당분이 많아 자주 주면 비만과 설사를 부를 수 있어요.",
     "tip": "껍질을 벗기고 1~2cm만 잘라 주세요. 신장 질환이 있는 아이는 수의사와 상의하세요.",
-    "symptoms": "과다 섭취 시 묽은 변과 복부 팽만."
+    "symptoms": "과다 섭취 시 묽은 변과 복부 팽만.",
+    "verdict_en": "One or two centimeters is plenty.",
+    "why_en": "Bananas provide potassium and fiber and are not toxic. They are high in sugar, though, so frequent feeding can lead to weight gain and diarrhea.",
+    "tip_en": "Peel and slice off 1-2 cm. Ask your vet first if your cat has kidney disease.",
+    "symptoms_en": "Loose stools and bloating if eaten in excess."
    },
    "cat": {
     "level": "safe",
     "verdict": "1~2cm면 충분해요.",
     "why": "칼륨과 섬유질이 있고 독성은 없어요. 다만 당분이 많아 자주 주면 비만과 설사를 부를 수 있어요.",
     "tip": "껍질을 벗기고 1~2cm만 잘라 주세요. 신장 질환이 있는 아이는 수의사와 상의하세요.",
-    "symptoms": "과다 섭취 시 묽은 변과 복부 팽만."
+    "symptoms": "과다 섭취 시 묽은 변과 복부 팽만.",
+    "verdict_en": "One or two centimeters is plenty.",
+    "why_en": "Bananas provide potassium and fiber and are not toxic. They are high in sugar, though, so frequent feeding can lead to weight gain and diarrhea.",
+    "tip_en": "Peel and slice off 1-2 cm. Ask your vet first if your cat has kidney disease.",
+    "symptoms_en": "Loose stools and bloating if eaten in excess."
    },
    "sources": [
     {
@@ -577,7 +922,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Banana · Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/banana",
-     "note": "ASPCA는 바나나를 개·고양이에 비독성으로 분류"
+     "note": "ASPCA는 바나나를 개·고양이에 비독성으로 분류",
+     "note_en": "ASPCA classifies bananas as non-toxic to dogs and cats"
     },
     {
      "key": "akc_fruits_veg",
@@ -585,9 +931,26 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "Fruits and Vegetables Dogs Can or Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/fruits-vegetables-dogs-can-and-cant-eat/",
-     "note": "바나나는 저열량 간식이나 당분이 있어 소량만 주라고 안내"
+     "note": "바나나는 저열량 간식이나 당분이 있어 소량만 주라고 안내",
+     "note_en": "Says bananas are a low-calorie treat but should be given in small amounts because of the sugar"
     }
-   ]
+   ],
+   "name_en": "Banana",
+   "aliases_en": [
+    "banana",
+    "bananas"
+   ],
+   "keywords_en": [
+    "fruit",
+    "potassium"
+   ],
+   "photo": {
+    "file": "assets/img/foods/banana.webp",
+    "title": "Bunch of bananas on sale.jpg",
+    "license": "CC0",
+    "artist": "Wilfredo Rodríguez (Wilfredor)",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABunch_of_bananas_on_sale.jpg"
+   }
   },
   {
    "id": "avocado",
@@ -606,14 +969,22 @@ window.MEOK_DATA = {
     "verdict": "씨와 껍질은 절대 금지, 과육도 비권장.",
     "why": "씨와 잎, 껍질에 든 페르신은 구토와 위장 장애를 일으킬 수 있어요. 과육은 지방 함량이 높아 췌장에 부담을 주고, 씨는 질식 위험도 큽니다.",
     "tip": "아보카도 씨로 놀게 하지 마세요. 과육도 고지방이라 주지 않는 편이 안전해요.",
-    "symptoms": "구토, 설사, 복통, 무기력."
+    "symptoms": "구토, 설사, 복통, 무기력.",
+    "verdict_en": "Never the pit or skin, and the flesh is not recommended either.",
+    "why_en": "Persin in the pit, leaves, and skin can cause vomiting and stomach upset. The flesh is high in fat, which burdens the pancreas, and the pit is a serious choking hazard.",
+    "tip_en": "Do not let your cat play with an avocado pit. The flesh is also high-fat, so it is safer not to feed it at all.",
+    "symptoms_en": "Vomiting, diarrhea, abdominal pain, lethargy."
    },
    "cat": {
     "level": "caution",
     "verdict": "씨와 껍질은 절대 금지, 과육도 비권장.",
     "why": "씨와 잎, 껍질에 든 페르신은 구토와 위장 장애를 일으킬 수 있어요. 과육은 지방 함량이 높아 췌장에 부담을 주고, 씨는 질식 위험도 큽니다.",
     "tip": "아보카도 씨로 놀게 하지 마세요. 과육도 고지방이라 주지 않는 편이 안전해요.",
-    "symptoms": "구토, 설사, 복통, 무기력."
+    "symptoms": "구토, 설사, 복통, 무기력.",
+    "verdict_en": "Never the pit or skin, and the flesh is not recommended either.",
+    "why_en": "Persin in the pit, leaves, and skin can cause vomiting and stomach upset. The flesh is high in fat, which burdens the pancreas, and the pit is a serious choking hazard.",
+    "tip_en": "Do not let your cat play with an avocado pit. The flesh is also high-fat, so it is safer not to feed it at all.",
+    "symptoms_en": "Vomiting, diarrhea, abdominal pain, lethargy."
    },
    "sources": [
     {
@@ -622,7 +993,8 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Avocado",
      "url": "https://www.petpoisonhelpline.com/poison/avocado/",
-     "note": "개·고양이에는 비독성이나 씨앗은 장 폐색을 일으킬 수 있다고 안내"
+     "note": "개·고양이에는 비독성이나 씨앗은 장 폐색을 일으킬 수 있다고 안내",
+     "note_en": "Says avocado is non-toxic to dogs and cats but the pit can cause an intestinal blockage"
     },
     {
      "key": "akc_human_foods",
@@ -630,7 +1002,8 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "People Foods Dogs Can and Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/human-foods-dogs-can-and-cant-eat/",
-     "note": "아보카도 과육은 독성이 아니나 지방이 많아 과량 섭취 시 위장 장애"
+     "note": "아보카도 과육은 독성이 아니나 지방이 많아 과량 섭취 시 위장 장애",
+     "note_en": "Notes avocado flesh is not toxic but is high in fat and can upset the stomach in quantity"
     },
     {
      "key": "aspca_avocado",
@@ -638,9 +1011,28 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Avocado · Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/avocado",
-     "note": "ASPCA는 아보카도를 말에 독성(페르신)으로 분류"
+     "note": "ASPCA는 아보카도를 말에 독성(페르신)으로 분류",
+     "note_en": "ASPCA classifies avocado as toxic to horses because of persin"
     }
-   ]
+   ],
+   "name_en": "Avocado",
+   "aliases_en": [
+    "avocado",
+    "avocado flesh"
+   ],
+   "keywords_en": [
+    "fruit",
+    "pit",
+    "persin",
+    "fat"
+   ],
+   "photo": {
+    "file": "assets/img/foods/avocado.webp",
+    "title": "Avocado Hass - single and halved.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Ivar Leidus",
+    "page": "https://commons.wikimedia.org/wiki/File%3AAvocado_Hass_-_single_and_halved.jpg"
+   }
   },
   {
    "id": "blueberry",
@@ -659,14 +1051,22 @@ window.MEOK_DATA = {
     "verdict": "5~6알이면 충분해요.",
     "why": "항산화 성분이 풍부하고 독성이 없어요. 크기가 작아 통째로 주면 질식 위험이 있으니 눌러 주세요.",
     "tip": "씻어서 물기를 빼고 5~6알까지 주세요. 작은 아이는 반으로 잘라 주세요.",
-    "symptoms": "과다 섭취 시 묽은 변."
+    "symptoms": "과다 섭취 시 묽은 변.",
+    "verdict_en": "Five or six berries is plenty.",
+    "why_en": "Blueberries are rich in antioxidants and non-toxic. They are small enough to be a choking hazard, so squash them first.",
+    "tip_en": "Wash and drain, then give up to five or six. Halve them for small pets.",
+    "symptoms_en": "Loose stools if eaten in excess."
    },
    "cat": {
     "level": "safe",
     "verdict": "5~6알이면 충분해요.",
     "why": "항산화 성분이 풍부하고 독성이 없어요. 크기가 작아 통째로 주면 질식 위험이 있으니 눌러 주세요.",
     "tip": "씻어서 물기를 빼고 5~6알까지 주세요. 작은 아이는 반으로 잘라 주세요.",
-    "symptoms": "과다 섭취 시 묽은 변."
+    "symptoms": "과다 섭취 시 묽은 변.",
+    "verdict_en": "Five or six berries is plenty.",
+    "why_en": "Blueberries are rich in antioxidants and non-toxic. They are small enough to be a choking hazard, so squash them first.",
+    "tip_en": "Wash and drain, then give up to five or six. Halve them for small pets.",
+    "symptoms_en": "Loose stools if eaten in excess."
    },
    "sources": [
     {
@@ -675,7 +1075,8 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "Fruits and Vegetables Dogs Can or Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/fruits-vegetables-dogs-can-and-cant-eat/",
-     "note": "블루베리는 항산화 간식으로 소량 주라고 안내"
+     "note": "블루베리는 항산화 간식으로 소량 주라고 안내",
+     "note_en": "Says blueberries make a small antioxidant-rich treat"
     },
     {
      "key": "wsava",
@@ -683,9 +1084,27 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Blueberry",
+   "aliases_en": [
+    "blueberry",
+    "blueberries"
+   ],
+   "keywords_en": [
+    "fruit",
+    "berry",
+    "antioxidant"
+   ],
+   "photo": {
+    "file": "assets/img/foods/blueberry.webp",
+    "title": "Dish of blueberries.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Petar Milošević",
+    "page": "https://commons.wikimedia.org/wiki/File%3ADish_of_blueberries.jpg"
+   }
   },
   {
    "id": "kiwi",
@@ -705,14 +1124,22 @@ window.MEOK_DATA = {
     "verdict": "껍질을 벗겨 1~2조각만.",
     "why": "비타민C가 많고 독성은 없어요. 다만 액티니딘 효소와 산성이 입 주변과 위를 자극할 수 있어요.",
     "tip": "껍질을 벗기고 작게 잘라 1~2조각 주세요. 빈속에 주지 마세요.",
-    "symptoms": "입 주변 붉어짐, 묽은 변, 복부 불편."
+    "symptoms": "입 주변 붉어짐, 묽은 변, 복부 불편.",
+    "verdict_en": "Peeled, one or two pieces.",
+    "why_en": "Kiwis are high in vitamin C and not toxic. The actinidin enzyme and acidity can irritate the mouth and stomach, though.",
+    "tip_en": "Peel and cut small, and offer one or two pieces. Do not feed on an empty stomach.",
+    "symptoms_en": "Redness around the mouth, loose stools, abdominal discomfort."
    },
    "cat": {
     "level": "safe",
     "verdict": "껍질을 벗겨 1~2조각만.",
     "why": "비타민C가 많고 독성은 없어요. 다만 액티니딘 효소와 산성이 입 주변과 위를 자극할 수 있어요.",
     "tip": "껍질을 벗기고 작게 잘라 1~2조각 주세요. 빈속에 주지 마세요.",
-    "symptoms": "입 주변 붉어짐, 묽은 변, 복부 불편."
+    "symptoms": "입 주변 붉어짐, 묽은 변, 복부 불편.",
+    "verdict_en": "Peeled, one or two pieces.",
+    "why_en": "Kiwis are high in vitamin C and not toxic. The actinidin enzyme and acidity can irritate the mouth and stomach, though.",
+    "tip_en": "Peel and cut small, and offer one or two pieces. Do not feed on an empty stomach.",
+    "symptoms_en": "Redness around the mouth, loose stools, abdominal discomfort."
    },
    "sources": [
     {
@@ -721,7 +1148,8 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     },
     {
      "key": "aspca_plants",
@@ -729,9 +1157,27 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants",
-     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내"
+     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내",
+     "note_en": "Notes that any plant-based food can cause vomiting and stomach upset"
     }
-   ]
+   ],
+   "name_en": "Kiwifruit",
+   "aliases_en": [
+    "kiwi",
+    "kiwifruit",
+    "kiwi fruit"
+   ],
+   "keywords_en": [
+    "fruit",
+    "actinidin"
+   ],
+   "photo": {
+    "file": "assets/img/foods/kiwi.webp",
+    "title": "Kiwifruit, slice.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "J.smith",
+    "page": "https://commons.wikimedia.org/wiki/File%3AKiwifruit%2C_slice.jpg"
+   }
   },
   {
    "id": "cherry",
@@ -751,14 +1197,22 @@ window.MEOK_DATA = {
     "verdict": "씨와 꼭지를 빼야 해요.",
     "why": "체리 씨에는 시안화물 전구체가 들어 있어 씹어 삼키면 위험해요. 꼭지와 잎도 독성이 있습니다.",
     "tip": "씨와 꼭지를 반드시 제거하고 과육만 1~2개 주세요. 앵두도 같아요.",
-    "symptoms": "씨를 다량 먹으면 호흡 곤란, 구토, 발작. 과육 과다는 설사."
+    "symptoms": "씨를 다량 먹으면 호흡 곤란, 구토, 발작. 과육 과다는 설사.",
+    "verdict_en": "The pit and stem must be removed.",
+    "why_en": "Cherry pits contain cyanide precursors that are dangerous if chewed and swallowed. The stems and leaves are also toxic.",
+    "tip_en": "Always remove the pit and stem and give only one or two pieces of flesh. The same applies to sour cherries.",
+    "symptoms_en": "Many pits can cause breathing difficulty, vomiting, and seizures. Too much flesh causes diarrhea."
    },
    "cat": {
     "level": "caution",
     "verdict": "씨와 꼭지를 빼야 해요.",
     "why": "체리 씨에는 시안화물 전구체가 들어 있어 씹어 삼키면 위험해요. 꼭지와 잎도 독성이 있습니다.",
     "tip": "씨와 꼭지를 반드시 제거하고 과육만 1~2개 주세요. 앵두도 같아요.",
-    "symptoms": "씨를 다량 먹으면 호흡 곤란, 구토, 발작. 과육 과다는 설사."
+    "symptoms": "씨를 다량 먹으면 호흡 곤란, 구토, 발작. 과육 과다는 설사.",
+    "verdict_en": "The pit and stem must be removed.",
+    "why_en": "Cherry pits contain cyanide precursors that are dangerous if chewed and swallowed. The stems and leaves are also toxic.",
+    "tip_en": "Always remove the pit and stem and give only one or two pieces of flesh. The same applies to sour cherries.",
+    "symptoms_en": "Many pits can cause breathing difficulty, vomiting, and seizures. Too much flesh causes diarrhea."
    },
    "sources": [
     {
@@ -767,7 +1221,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Cherry · Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cherry",
-     "note": "체리 씨·잎에 시안화합물이 있어 독성으로 분류"
+     "note": "체리 씨·잎에 시안화합물이 있어 독성으로 분류",
+     "note_en": "Classifies cherry pits and leaves as toxic because of cyanogenic compounds"
     },
     {
      "key": "pph_cherry",
@@ -775,9 +1230,28 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Cherry",
      "url": "https://www.petpoisonhelpline.com/poison/cherry/",
-     "note": "씨를 씹어 부수면 시안화물이 방출되고 통째로 삼키면 폐색 위험"
+     "note": "씨를 씹어 부수면 시안화물이 방출되고 통째로 삼키면 폐색 위험",
+     "note_en": "Chewed pits release cyanide, and swallowed whole they can cause a blockage"
     }
-   ]
+   ],
+   "name_en": "Cherry",
+   "aliases_en": [
+    "cherry",
+    "cherries",
+    "sweet cherry"
+   ],
+   "keywords_en": [
+    "fruit",
+    "pit",
+    "stone fruit"
+   ],
+   "photo": {
+    "file": "assets/img/foods/cherry.webp",
+    "title": "Sweet cherries in basket 2018 G1.jpg",
+    "license": "Public domain",
+    "artist": "George Chernilevsky",
+    "page": "https://commons.wikimedia.org/wiki/File%3ASweet_cherries_in_basket_2018_G1.jpg"
+   }
   },
   {
    "id": "mango",
@@ -797,14 +1271,22 @@ window.MEOK_DATA = {
     "verdict": "껍질과 씨를 빼고 소량만.",
     "why": "과육은 독성이 없고 비타민이 많아요. 껍질의 수지 성분이 입 주변을 자극할 수 있습니다.",
     "tip": "껍질과 씨를 제거하고 잘 익은 과육을 작게 잘라 1~2조각 주세요.",
-    "symptoms": "과다 섭취 시 설사, 입 주변 자극."
+    "symptoms": "과다 섭취 시 설사, 입 주변 자극.",
+    "verdict_en": "A little, without skin or pit.",
+    "why_en": "Mango flesh is non-toxic and rich in vitamins. The resin in the skin can irritate the mouth.",
+    "tip_en": "Remove the skin and pit and cut ripe flesh into small pieces, one or two at a time.",
+    "symptoms_en": "Diarrhea and mouth irritation if eaten in excess."
    },
    "cat": {
     "level": "safe",
     "verdict": "껍질과 씨를 빼고 소량만.",
     "why": "과육은 독성이 없고 비타민이 많아요. 껍질의 수지 성분이 입 주변을 자극할 수 있습니다.",
     "tip": "껍질과 씨를 제거하고 잘 익은 과육을 작게 잘라 1~2조각 주세요.",
-    "symptoms": "과다 섭취 시 설사, 입 주변 자극."
+    "symptoms": "과다 섭취 시 설사, 입 주변 자극.",
+    "verdict_en": "A little, without skin or pit.",
+    "why_en": "Mango flesh is non-toxic and rich in vitamins. The resin in the skin can irritate the mouth.",
+    "tip_en": "Remove the skin and pit and cut ripe flesh into small pieces, one or two at a time.",
+    "symptoms_en": "Diarrhea and mouth irritation if eaten in excess."
    },
    "sources": [
     {
@@ -813,7 +1295,8 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "Fruits and Vegetables Dogs Can or Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/fruits-vegetables-dogs-can-and-cant-eat/",
-     "note": "망고 과육은 소량 가능하나 단단한 씨를 제거하라고 안내"
+     "note": "망고 과육은 소량 가능하나 단단한 씨를 제거하라고 안내",
+     "note_en": "Says mango flesh is fine in small amounts but the hard pit must be removed"
     },
     {
      "key": "wsava",
@@ -821,9 +1304,26 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Mango",
+   "aliases_en": [
+    "mango",
+    "ripe mango"
+   ],
+   "keywords_en": [
+    "fruit",
+    "stone fruit"
+   ],
+   "photo": {
+    "file": "assets/img/foods/mango.webp",
+    "title": "Fruit Vendor Cutting Mango.jpg",
+    "license": "CC0",
+    "artist": "safaritravelplus",
+    "page": "https://commons.wikimedia.org/wiki/File%3AFruit_Vendor_Cutting_Mango.jpg"
+   }
   },
   {
    "id": "pineapple",
@@ -842,14 +1342,22 @@ window.MEOK_DATA = {
     "verdict": "익힌 것 또는 신선한 과육 소량.",
     "why": "독성은 없지만 브로멜라인 효소가 입과 위 점막을 자극할 수 있어요. 통조림은 당분이 높아요.",
     "tip": "껍질과 심을 제거하고 작게 잘라 1~2조각 주세요. 통조림은 물에 헹궈 아주 소량만.",
-    "symptoms": "입 주변 붉어짐, 설사, 복부 불편."
+    "symptoms": "입 주변 붉어짐, 설사, 복부 불편.",
+    "verdict_en": "A little fresh or cooked flesh.",
+    "why_en": "Pineapple is not toxic, but the bromelain enzyme can irritate the mouth and stomach lining. Canned pineapple is high in sugar.",
+    "tip_en": "Remove the skin and core, cut small, and give one or two pieces. Rinse canned pineapple and give only a tiny amount.",
+    "symptoms_en": "Redness around the mouth, diarrhea, abdominal discomfort."
    },
    "cat": {
     "level": "safe",
     "verdict": "익힌 것 또는 신선한 과육 소량.",
     "why": "독성은 없지만 브로멜라인 효소가 입과 위 점막을 자극할 수 있어요. 통조림은 당분이 높아요.",
     "tip": "껍질과 심을 제거하고 작게 잘라 1~2조각 주세요. 통조림은 물에 헹궈 아주 소량만.",
-    "symptoms": "입 주변 붉어짐, 설사, 복부 불편."
+    "symptoms": "입 주변 붉어짐, 설사, 복부 불편.",
+    "verdict_en": "A little fresh or cooked flesh.",
+    "why_en": "Pineapple is not toxic, but the bromelain enzyme can irritate the mouth and stomach lining. Canned pineapple is high in sugar.",
+    "tip_en": "Remove the skin and core, cut small, and give one or two pieces. Rinse canned pineapple and give only a tiny amount.",
+    "symptoms_en": "Redness around the mouth, diarrhea, abdominal discomfort."
    },
    "sources": [
     {
@@ -858,7 +1366,8 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "Fruits and Vegetables Dogs Can or Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/fruits-vegetables-dogs-can-and-cant-eat/",
-     "note": "파인애플은 껍질과 잎을 제거한 과육만 소량 주라고 안내"
+     "note": "파인애플은 껍질과 잎을 제거한 과육만 소량 주라고 안내",
+     "note_en": "Says only the flesh should be given, with the skin and leaves removed"
     },
     {
      "key": "wsava",
@@ -866,9 +1375,26 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Pineapple",
+   "aliases_en": [
+    "pineapple",
+    "pineapple chunks"
+   ],
+   "keywords_en": [
+    "fruit",
+    "bromelain"
+   ],
+   "photo": {
+    "file": "assets/img/foods/pineapple.webp",
+    "title": "Pineapple fruit 2.jpg",
+    "license": "CC0",
+    "artist": "Wilfredo Rodríguez (Wilfredor)",
+    "page": "https://commons.wikimedia.org/wiki/File%3APineapple_fruit_2.jpg"
+   }
   },
   {
    "id": "plum",
@@ -889,14 +1415,22 @@ window.MEOK_DATA = {
     "verdict": "씨를 빼고 소량만.",
     "why": "과육은 괜찮지만 씨에 청산화합물이 있고, 자두와 푸룬은 섬유질과 당분이 많아 설사를 부를 수 있어요.",
     "tip": "씨를 제거하고 잘 익은 과육만 1~2조각 주세요. 건자두는 변비가 있는 아이도 금지예요.",
-    "symptoms": "묽은 변, 복통, 구토."
+    "symptoms": "묽은 변, 복통, 구토.",
+    "verdict_en": "A little, with the pit removed.",
+    "why_en": "The flesh is fine, but the pit contains cyanogenic compounds, and plums and prunes are high in fiber and sugar and can cause diarrhea.",
+    "tip_en": "Remove the pit and give only one or two pieces of ripe flesh. Dried plums are off-limits even for constipated pets.",
+    "symptoms_en": "Loose stools, abdominal pain, vomiting."
    },
    "cat": {
     "level": "caution",
     "verdict": "씨를 빼고 소량만.",
     "why": "과육은 괜찮지만 씨에 청산화합물이 있고, 자두와 푸룬은 섬유질과 당분이 많아 설사를 부를 수 있어요.",
     "tip": "씨를 제거하고 잘 익은 과육만 1~2조각 주세요. 건자두는 변비가 있는 아이도 금지예요.",
-    "symptoms": "묽은 변, 복통, 구토."
+    "symptoms": "묽은 변, 복통, 구토.",
+    "verdict_en": "A little, with the pit removed.",
+    "why_en": "The flesh is fine, but the pit contains cyanogenic compounds, and plums and prunes are high in fiber and sugar and can cause diarrhea.",
+    "tip_en": "Remove the pit and give only one or two pieces of ripe flesh. Dried plums are off-limits even for constipated pets.",
+    "symptoms_en": "Loose stools, abdominal pain, vomiting."
    },
    "sources": [
     {
@@ -905,7 +1439,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Plum · Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/plum",
-     "note": "자두 씨·잎·줄기에 시안화합물이 있다고 분류"
+     "note": "자두 씨·잎·줄기에 시안화합물이 있다고 분류",
+     "note_en": "Classifies plum pits, leaves, and stems as containing cyanogenic compounds"
     },
     {
      "key": "wsava",
@@ -913,9 +1448,28 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Plum",
+   "aliases_en": [
+    "plum",
+    "plums",
+    "prune"
+   ],
+   "keywords_en": [
+    "fruit",
+    "pit",
+    "stone fruit"
+   ],
+   "photo": {
+    "file": "assets/img/foods/plum.webp",
+    "title": "Plums - The Fruit Bowl, Brighton 2023-08-23.jpg",
+    "license": "CC0",
+    "artist": "Andy Li",
+    "page": "https://commons.wikimedia.org/wiki/File%3APlums_-_The_Fruit_Bowl%2C_Brighton_2023-08-23.jpg"
+   }
   },
   {
    "id": "pomegranate",
@@ -935,14 +1489,22 @@ window.MEOK_DATA = {
     "verdict": "껍질을 빼고 알갱이만 아주 조금.",
     "why": "과육은 소량 괜찮지만 껍질과 속껍질의 탄닌이 소화를 방해하고, 씨가 많아 위장에 부담을 줘요.",
     "tip": "껍질을 완전히 제거하고 알갱이만 1~2개 수준으로 주세요. 석류즙은 당분이 높아요.",
-    "symptoms": "구토, 설사, 복부 불편."
+    "symptoms": "구토, 설사, 복부 불편.",
+    "verdict_en": "Only a few arils, with the skin removed.",
+    "why_en": "The flesh is fine in small amounts, but tannins in the skin and membrane interfere with digestion, and the many seeds burden the stomach.",
+    "tip_en": "Remove the skin completely and give only a few arils. Pomegranate juice is high in sugar.",
+    "symptoms_en": "Vomiting, diarrhea, abdominal discomfort."
    },
    "cat": {
     "level": "caution",
     "verdict": "껍질을 빼고 알갱이만 아주 조금.",
     "why": "과육은 소량 괜찮지만 껍질과 속껍질의 탄닌이 소화를 방해하고, 씨가 많아 위장에 부담을 줘요.",
     "tip": "껍질을 완전히 제거하고 알갱이만 1~2개 수준으로 주세요. 석류즙은 당분이 높아요.",
-    "symptoms": "구토, 설사, 복부 불편."
+    "symptoms": "구토, 설사, 복부 불편.",
+    "verdict_en": "Only a few arils, with the skin removed.",
+    "why_en": "The flesh is fine in small amounts, but tannins in the skin and membrane interfere with digestion, and the many seeds burden the stomach.",
+    "tip_en": "Remove the skin completely and give only a few arils. Pomegranate juice is high in sugar.",
+    "symptoms_en": "Vomiting, diarrhea, abdominal discomfort."
    },
    "sources": [
     {
@@ -951,7 +1513,8 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     },
     {
      "key": "aspca_plants",
@@ -959,9 +1522,27 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants",
-     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내"
+     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내",
+     "note_en": "Notes that any plant-based food can cause vomiting and stomach upset"
     }
-   ]
+   ],
+   "name_en": "Pomegranate",
+   "aliases_en": [
+    "pomegranate",
+    "pomegranate seeds"
+   ],
+   "keywords_en": [
+    "fruit",
+    "arils",
+    "tannin"
+   ],
+   "photo": {
+    "file": "assets/img/foods/pomegranate.webp",
+    "title": "Pomegranate fruit - whole and piece with arils.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Ivar Leidus",
+    "page": "https://commons.wikimedia.org/wiki/File%3APomegranate_fruit_-_whole_and_piece_with_arils.jpg"
+   }
   },
   {
    "id": "fig",
@@ -980,14 +1561,22 @@ window.MEOK_DATA = {
     "verdict": "잘 익은 과육만 아주 소량.",
     "why": "무화과의 흰 진액(라텍스)에 든 피신이 피부와 입을 자극하고 소화 장애를 일으킬 수 있어요.",
     "tip": "껍질을 벗기고 잘 익은 과육만 작게 잘라 조금 주세요. 잎과 줄기는 금지예요.",
-    "symptoms": "입 주변 자극, 구토, 설사."
+    "symptoms": "입 주변 자극, 구토, 설사.",
+    "verdict_en": "Only tiny amounts of ripe flesh.",
+    "why_en": "Ficin in the fig's white sap irritates skin and mouth and can cause digestive upset.",
+    "tip_en": "Peel and give a little ripe flesh cut small. Leaves and stems are off-limits.",
+    "symptoms_en": "Mouth irritation, vomiting, diarrhea."
    },
    "cat": {
     "level": "caution",
     "verdict": "잘 익은 과육만 아주 소량.",
     "why": "무화과의 흰 진액(라텍스)에 든 피신이 피부와 입을 자극하고 소화 장애를 일으킬 수 있어요.",
     "tip": "껍질을 벗기고 잘 익은 과육만 작게 잘라 조금 주세요. 잎과 줄기는 금지예요.",
-    "symptoms": "입 주변 자극, 구토, 설사."
+    "symptoms": "입 주변 자극, 구토, 설사.",
+    "verdict_en": "Only tiny amounts of ripe flesh.",
+    "why_en": "Ficin in the fig's white sap irritates skin and mouth and can cause digestive upset.",
+    "tip_en": "Peel and give a little ripe flesh cut small. Leaves and stems are off-limits.",
+    "symptoms_en": "Mouth irritation, vomiting, diarrhea."
    },
    "sources": [
     {
@@ -996,7 +1585,8 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     },
     {
      "key": "aspca_plants",
@@ -1004,9 +1594,28 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants",
-     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내"
+     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내",
+     "note_en": "Notes that any plant-based food can cause vomiting and stomach upset"
     }
-   ]
+   ],
+   "name_en": "Fig",
+   "aliases_en": [
+    "fig",
+    "figs",
+    "fresh fig"
+   ],
+   "keywords_en": [
+    "fruit",
+    "ficin",
+    "latex"
+   ],
+   "photo": {
+    "file": "assets/img/foods/fig.webp",
+    "title": "Fig (Ficus carica) fruit halved.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Ivar Leidus",
+    "page": "https://commons.wikimedia.org/wiki/File%3AFig_%28Ficus_carica%29_fruit_halved.jpg"
+   }
   },
   {
    "id": "raspberry",
@@ -1026,14 +1635,22 @@ window.MEOK_DATA = {
     "verdict": "5~6알까지만.",
     "why": "독성은 없고 항산화 성분이 많아요. 씨가 많아 소화를 자극할 수 있습니다.",
     "tip": "씻어서 5~6알까지 주세요. 산딸기와 복분자도 같은 과로 소량만.",
-    "symptoms": "묽은 변, 복부 불편."
+    "symptoms": "묽은 변, 복부 불편.",
+    "verdict_en": "Up to five or six berries.",
+    "why_en": "Raspberries are non-toxic and rich in antioxidants. Their many seeds can irritate digestion.",
+    "tip_en": "Wash and give up to five or six. Wild raspberries and black raspberries are in the same family - small amounts only.",
+    "symptoms_en": "Loose stools, abdominal discomfort."
    },
    "cat": {
     "level": "safe",
     "verdict": "5~6알까지만.",
     "why": "독성은 없고 항산화 성분이 많아요. 씨가 많아 소화를 자극할 수 있습니다.",
     "tip": "씻어서 5~6알까지 주세요. 산딸기와 복분자도 같은 과로 소량만.",
-    "symptoms": "묽은 변, 복부 불편."
+    "symptoms": "묽은 변, 복부 불편.",
+    "verdict_en": "Up to five or six berries.",
+    "why_en": "Raspberries are non-toxic and rich in antioxidants. Their many seeds can irritate digestion.",
+    "tip_en": "Wash and give up to five or six. Wild raspberries and black raspberries are in the same family - small amounts only.",
+    "symptoms_en": "Loose stools, abdominal discomfort."
    },
    "sources": [
     {
@@ -1042,7 +1659,8 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "Fruits and Vegetables Dogs Can or Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/fruits-vegetables-dogs-can-and-cant-eat/",
-     "note": "라즈베리는 소량 안전하나 자일리톨이 미량 들어 있다고 안내"
+     "note": "라즈베리는 소량 안전하나 자일리톨이 미량 들어 있다고 안내",
+     "note_en": "Says raspberries are safe in small amounts and contain trace xylitol"
     },
     {
      "key": "wsava",
@@ -1050,9 +1668,27 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Raspberry",
+   "aliases_en": [
+    "raspberry",
+    "raspberries",
+    "wild raspberry"
+   ],
+   "keywords_en": [
+    "fruit",
+    "berry"
+   ],
+   "photo": {
+    "file": "assets/img/foods/raspberry.webp",
+    "title": "Raspberry - halved (Rubus idaeus).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Ivar Leidus",
+    "page": "https://commons.wikimedia.org/wiki/File%3ARaspberry_-_halved_%28Rubus_idaeus%29.jpg"
+   }
   },
   {
    "id": "cranberry",
@@ -1073,14 +1709,22 @@ window.MEOK_DATA = {
     "verdict": "신장이 약하면 주지 마세요.",
     "why": "요로 건강에 좋다는 이야기와 달리 신장 질환이나 결석이 있는 아이에게는 부담이 돼요. 말린 제품은 당분이 매우 높습니다.",
     "tip": "생과를 아주 소량만 주세요. 말린 크랜베리와 주스는 권하지 않아요.",
-    "symptoms": "묽은 변, 결석 위험 증가."
+    "symptoms": "묽은 변, 결석 위험 증가.",
+    "verdict_en": "Skip them if your pet has kidney problems.",
+    "why_en": "Despite their reputation for urinary health, cranberries are a burden for pets with kidney disease or stones. Dried cranberries are extremely high in sugar.",
+    "tip_en": "Only a very small amount of fresh berries. Dried cranberries and juice are not recommended.",
+    "symptoms_en": "Loose stools, increased risk of stones."
    },
    "cat": {
     "level": "caution",
     "verdict": "신장이 약하면 주지 마세요.",
     "why": "요로 건강에 좋다는 이야기와 달리 신장 질환이나 결석이 있는 아이에게는 부담이 돼요. 말린 제품은 당분이 매우 높습니다.",
     "tip": "생과를 아주 소량만 주세요. 말린 크랜베리와 주스는 권하지 않아요.",
-    "symptoms": "묽은 변, 결석 위험 증가."
+    "symptoms": "묽은 변, 결석 위험 증가.",
+    "verdict_en": "Skip them if your pet has kidney problems.",
+    "why_en": "Despite their reputation for urinary health, cranberries are a burden for pets with kidney disease or stones. Dried cranberries are extremely high in sugar.",
+    "tip_en": "Only a very small amount of fresh berries. Dried cranberries and juice are not recommended.",
+    "symptoms_en": "Loose stools, increased risk of stones."
    },
    "sources": [
     {
@@ -1089,7 +1733,8 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "Fruits and Vegetables Dogs Can or Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/fruits-vegetables-dogs-can-and-cant-eat/",
-     "note": "크랜베리는 소량 안전하고 건조 제품은 당분을 주의하라고 안내"
+     "note": "크랜베리는 소량 안전하고 건조 제품은 당분을 주의하라고 안내",
+     "note_en": "Says cranberries are safe in small amounts and dried products are high in sugar"
     },
     {
      "key": "wsava",
@@ -1097,9 +1742,27 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Cranberry",
+   "aliases_en": [
+    "cranberry",
+    "cranberries"
+   ],
+   "keywords_en": [
+    "fruit",
+    "berry",
+    "urinary"
+   ],
+   "photo": {
+    "file": "assets/img/foods/cranberry.webp",
+    "title": "Vaccinium macrocarpon 5445082.jpg",
+    "license": "CC BY 3.0 us",
+    "artist": "Rob Routledge, Sault College, Bugwood.org",
+    "page": "https://commons.wikimedia.org/wiki/File%3AVaccinium_macrocarpon_5445082.jpg"
+   }
   },
   {
    "id": "lemon",
@@ -1119,14 +1782,22 @@ window.MEOK_DATA = {
     "verdict": "과육도 권하지 않아요.",
     "why": "시트러스 껍질의 정유 성분(리모넨)과 강한 산이 위장과 피부를 자극해요. 많은 양을 먹으면 중추신경 증상이 올 수 있습니다.",
     "tip": "레몬즙으로 음식 간을 하는 것도 피하세요. 껍질은 특히 금지예요.",
-    "symptoms": "구토, 설사, 침 흘림, 피부 발진."
+    "symptoms": "구토, 설사, 침 흘림, 피부 발진.",
+    "verdict_en": "Not recommended, even the flesh.",
+    "why_en": "The essential oil limonene in citrus peel and the strong acid irritate the stomach and skin. Large amounts can cause nervous system symptoms.",
+    "tip_en": "Avoid flavoring food with lemon juice too. The peel is especially off-limits.",
+    "symptoms_en": "Vomiting, diarrhea, drooling, skin rash."
    },
    "cat": {
     "level": "caution",
     "verdict": "과육도 권하지 않아요.",
     "why": "시트러스 껍질의 정유 성분(리모넨)과 강한 산이 위장과 피부를 자극해요. 많은 양을 먹으면 중추신경 증상이 올 수 있습니다.",
     "tip": "레몬즙으로 음식 간을 하는 것도 피하세요. 껍질은 특히 금지예요.",
-    "symptoms": "구토, 설사, 침 흘림, 피부 발진."
+    "symptoms": "구토, 설사, 침 흘림, 피부 발진.",
+    "verdict_en": "Not recommended, even the flesh.",
+    "why_en": "The essential oil limonene in citrus peel and the strong acid irritate the stomach and skin. Large amounts can cause nervous system symptoms.",
+    "tip_en": "Avoid flavoring food with lemon juice too. The peel is especially off-limits.",
+    "symptoms_en": "Vomiting, diarrhea, drooling, skin rash."
    },
    "sources": [
     {
@@ -1135,7 +1806,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "감귤류의 껍질·잎·씨에 든 정유와 산이 자극을 줄 수 있다고 안내"
+     "note": "감귤류의 껍질·잎·씨에 든 정유와 산이 자극을 줄 수 있다고 안내",
+     "note_en": "Notes that essential oils and acids in citrus peel, leaves, and seeds can be irritating"
     },
     {
      "key": "akc_fruits_veg",
@@ -1143,9 +1815,28 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "Fruits and Vegetables Dogs Can or Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/fruits-vegetables-dogs-can-and-cant-eat/",
-     "note": "감귤류는 과육만 소량 주라고 안내"
+     "note": "감귤류는 과육만 소량 주라고 안내",
+     "note_en": "Says citrus should be given only as a small amount of flesh"
     }
-   ]
+   ],
+   "name_en": "Lemon",
+   "aliases_en": [
+    "lemon",
+    "lemon juice",
+    "lemon peel"
+   ],
+   "keywords_en": [
+    "fruit",
+    "citrus",
+    "acid"
+   ],
+   "photo": {
+    "file": "assets/img/foods/lemon.webp",
+    "title": "Lemon - whole and split.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Ivar Leidus",
+    "page": "https://commons.wikimedia.org/wiki/File%3ALemon_-_whole_and_split.jpg"
+   }
   },
   {
    "id": "orange",
@@ -1165,14 +1856,22 @@ window.MEOK_DATA = {
     "verdict": "과육 1쪽 이하로만.",
     "why": "산성과 당분이 강하고 껍질의 정유가 위장을 자극해요. 귤과 같은 이유로 소량만 권합니다.",
     "tip": "껍질과 씨를 제거하고 1쪽 이하로 주세요. 오렌지주스는 금지예요.",
-    "symptoms": "설사, 구토, 복통."
+    "symptoms": "설사, 구토, 복통.",
+    "verdict_en": "One segment at most.",
+    "why_en": "Oranges are strongly acidic and sugary, and the essential oils in the peel irritate the stomach. Like tangerines, only small amounts are acceptable.",
+    "tip_en": "Remove the peel and seeds and give no more than one segment. Orange juice is off-limits.",
+    "symptoms_en": "Diarrhea, vomiting, abdominal pain."
    },
    "cat": {
     "level": "caution",
     "verdict": "과육 1쪽 이하로만.",
     "why": "산성과 당분이 강하고 껍질의 정유가 위장을 자극해요. 귤과 같은 이유로 소량만 권합니다.",
     "tip": "껍질과 씨를 제거하고 1쪽 이하로 주세요. 오렌지주스는 금지예요.",
-    "symptoms": "설사, 구토, 복통."
+    "symptoms": "설사, 구토, 복통.",
+    "verdict_en": "One segment at most.",
+    "why_en": "Oranges are strongly acidic and sugary, and the essential oils in the peel irritate the stomach. Like tangerines, only small amounts are acceptable.",
+    "tip_en": "Remove the peel and seeds and give no more than one segment. Orange juice is off-limits.",
+    "symptoms_en": "Diarrhea, vomiting, abdominal pain."
    },
    "sources": [
     {
@@ -1181,7 +1880,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "감귤류의 껍질·잎·씨에 든 정유와 산이 자극을 줄 수 있다고 안내"
+     "note": "감귤류의 껍질·잎·씨에 든 정유와 산이 자극을 줄 수 있다고 안내",
+     "note_en": "Notes that essential oils and acids in citrus peel, leaves, and seeds can be irritating"
     },
     {
      "key": "akc_fruits_veg",
@@ -1189,9 +1889,28 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "Fruits and Vegetables Dogs Can or Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/fruits-vegetables-dogs-can-and-cant-eat/",
-     "note": "오렌지 과육은 소량 가능하나 껍질과 씨를 제거하라고 안내"
+     "note": "오렌지 과육은 소량 가능하나 껍질과 씨를 제거하라고 안내",
+     "note_en": "Says orange flesh is fine in small amounts but peel and seeds must be removed"
     }
-   ]
+   ],
+   "name_en": "Orange",
+   "aliases_en": [
+    "orange",
+    "navel orange",
+    "orange segments"
+   ],
+   "keywords_en": [
+    "fruit",
+    "citrus",
+    "acid"
+   ],
+   "photo": {
+    "file": "assets/img/foods/orange.webp",
+    "title": "Orange-Fruit-Pieces.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Evan-Amos",
+    "page": "https://commons.wikimedia.org/wiki/File%3AOrange-Fruit-Pieces.jpg"
+   }
   },
   {
    "id": "coconut",
@@ -1211,14 +1930,22 @@ window.MEOK_DATA = {
     "verdict": "고지방이라 아주 소량만.",
     "why": "코코넛 과육은 지방이 많아 췌장염 위험을 높여요. 코코넛워터는 칼륨과 나트륨이 높아 주지 않는 게 좋아요.",
     "tip": "생과육을 아주 조금만 주세요. 코코넛오일을 사료에 섞는 것은 수의사와 상의하세요.",
-    "symptoms": "설사, 구토, 복통."
+    "symptoms": "설사, 구토, 복통.",
+    "verdict_en": "Very small amounts only - it is high in fat.",
+    "why_en": "Coconut flesh is high in fat, which raises the risk of pancreatitis. Coconut water is high in potassium and sodium, so it is best avoided.",
+    "tip_en": "Give only a tiny piece of fresh flesh. Ask your vet before adding coconut oil to food.",
+    "symptoms_en": "Diarrhea, vomiting, abdominal pain."
    },
    "cat": {
     "level": "caution",
     "verdict": "고지방이라 아주 소량만.",
     "why": "코코넛 과육은 지방이 많아 췌장염 위험을 높여요. 코코넛워터는 칼륨과 나트륨이 높아 주지 않는 게 좋아요.",
     "tip": "생과육을 아주 조금만 주세요. 코코넛오일을 사료에 섞는 것은 수의사와 상의하세요.",
-    "symptoms": "설사, 구토, 복통."
+    "symptoms": "설사, 구토, 복통.",
+    "verdict_en": "Very small amounts only - it is high in fat.",
+    "why_en": "Coconut flesh is high in fat, which raises the risk of pancreatitis. Coconut water is high in potassium and sodium, so it is best avoided.",
+    "tip_en": "Give only a tiny piece of fresh flesh. Ask your vet before adding coconut oil to food.",
+    "symptoms_en": "Diarrhea, vomiting, abdominal pain."
    },
    "sources": [
     {
@@ -1227,7 +1954,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "코코넛 과육과 코코넛밀크의 기름이 위장 장애와 설사를 일으킬 수 있다고 안내"
+     "note": "코코넛 과육과 코코넛밀크의 기름이 위장 장애와 설사를 일으킬 수 있다고 안내",
+     "note_en": "Notes that the oil in coconut flesh and coconut milk can cause stomach upset and diarrhea"
     },
     {
      "key": "akc_human_foods",
@@ -1235,9 +1963,28 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "People Foods Dogs Can and Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/human-foods-dogs-can-and-cant-eat/",
-     "note": "코코넛 과육은 소량 안전하나 껍질과 섬유질은 위험하다고 안내"
+     "note": "코코넛 과육은 소량 안전하나 껍질과 섬유질은 위험하다고 안내",
+     "note_en": "Says coconut flesh is safe in small amounts but the shell and fiber are risky"
     }
-   ]
+   ],
+   "name_en": "Coconut",
+   "aliases_en": [
+    "coconut",
+    "coconut flesh",
+    "coconut water"
+   ],
+   "keywords_en": [
+    "fruit",
+    "fat",
+    "tropical"
+   ],
+   "photo": {
+    "file": "assets/img/foods/coconut.webp",
+    "title": "Coconuts - single and cracked open.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Ivar Leidus",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACoconuts_-_single_and_cracked_open.jpg"
+   }
   },
   {
    "id": "melon",
@@ -1257,14 +2004,22 @@ window.MEOK_DATA = {
     "verdict": "씨와 껍질을 빼고 소량만.",
     "why": "과육은 독성이 없고 수분이 많아요. 씨와 껍질은 소화가 어렵습니다.",
     "tip": "씨와 껍질을 제거하고 작게 잘라 2~3조각 주세요.",
-    "symptoms": "과다 섭취 시 설사."
+    "symptoms": "과다 섭취 시 설사.",
+    "verdict_en": "A little, without seeds or rind.",
+    "why_en": "The flesh is non-toxic and very watery. The seeds and rind are hard to digest.",
+    "tip_en": "Remove the seeds and rind, cut small, and give two or three pieces.",
+    "symptoms_en": "Diarrhea if eaten in excess."
    },
    "cat": {
     "level": "safe",
     "verdict": "씨와 껍질을 빼고 소량만.",
     "why": "과육은 독성이 없고 수분이 많아요. 씨와 껍질은 소화가 어렵습니다.",
     "tip": "씨와 껍질을 제거하고 작게 잘라 2~3조각 주세요.",
-    "symptoms": "과다 섭취 시 설사."
+    "symptoms": "과다 섭취 시 설사.",
+    "verdict_en": "A little, without seeds or rind.",
+    "why_en": "The flesh is non-toxic and very watery. The seeds and rind are hard to digest.",
+    "tip_en": "Remove the seeds and rind, cut small, and give two or three pieces.",
+    "symptoms_en": "Diarrhea if eaten in excess."
    },
    "sources": [
     {
@@ -1273,7 +2028,8 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "Fruits and Vegetables Dogs Can or Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/fruits-vegetables-dogs-can-and-cant-eat/",
-     "note": "멜론류는 수분과 섬유질 간식으로 소량 권장"
+     "note": "멜론류는 수분과 섬유질 간식으로 소량 권장",
+     "note_en": "Recommends small amounts of melon as a watery, fibrous treat"
     },
     {
      "key": "wsava",
@@ -1281,9 +2037,29 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Melon",
+   "aliases_en": [
+    "melon",
+    "cantaloupe",
+    "honeydew",
+    "muskmelon"
+   ],
+   "keywords_en": [
+    "fruit",
+    "melon",
+    "seed"
+   ],
+   "photo": {
+    "file": "assets/img/foods/melon.webp",
+    "title": "Cantaloupe cut and whole.jpg",
+    "license": "CC BY 3.0",
+    "artist": "Atomicbre at English Wikipedia",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACantaloupe_cut_and_whole.jpg"
+   }
   },
   {
    "id": "onion",
@@ -1306,14 +2082,22 @@ window.MEOK_DATA = {
     "verdict": "양념에 들어간 것도 절대 금지예요.",
     "why": "양파의 알리움 성분이 적혈구를 파괴해 용혈성 빈혈을 일으켜요. 생것, 익힌 것, 가루 모두 위험하고 고양이는 개보다 더 민감합니다.",
     "tip": "국물, 찌개, 카레, 양파가 든 모든 음식을 주지 마세요. 먹었다면 2~3일 안에 빈혈 증상이 나타날 수 있어요.",
-    "symptoms": "무기력, 잇몸 창백, 빠른 호흡, 붉은 소변, 식욕 저하."
+    "symptoms": "무기력, 잇몸 창백, 빠른 호흡, 붉은 소변, 식욕 저하.",
+    "verdict_en": "Never - not even as a seasoning.",
+    "why_en": "Sulfur compounds in onion destroy red blood cells and cause hemolytic anemia. Raw, cooked, and powdered onion are all dangerous, and cats are more sensitive than dogs.",
+    "tip_en": "Do not give broth, stew, curry, or any dish that contains onion. Anemia can appear 2-3 days after eating.",
+    "symptoms_en": "Lethargy, pale gums, rapid breathing, red urine, poor appetite."
    },
    "cat": {
     "level": "danger",
     "verdict": "양념에 들어간 것도 절대 금지예요.",
     "why": "양파의 알리움 성분이 적혈구를 파괴해 용혈성 빈혈을 일으켜요. 생것, 익힌 것, 가루 모두 위험하고 고양이는 개보다 더 민감합니다.",
     "tip": "국물, 찌개, 카레, 양파가 든 모든 음식을 주지 마세요. 먹었다면 2~3일 안에 빈혈 증상이 나타날 수 있어요.",
-    "symptoms": "무기력, 잇몸 창백, 빠른 호흡, 붉은 소변, 식욕 저하."
+    "symptoms": "무기력, 잇몸 창백, 빠른 호흡, 붉은 소변, 식욕 저하.",
+    "verdict_en": "Never - not even as a seasoning.",
+    "why_en": "Sulfur compounds in onion destroy red blood cells and cause hemolytic anemia. Raw, cooked, and powdered onion are all dangerous, and cats are more sensitive than dogs.",
+    "tip_en": "Do not give broth, stew, curry, or any dish that contains onion. Anemia can appear 2-3 days after eating.",
+    "symptoms_en": "Lethargy, pale gums, rapid breathing, red urine, poor appetite."
    },
    "sources": [
     {
@@ -1322,7 +2106,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "양파·마늘·차이브가 적혈구를 손상시켜 빈혈을 일으킨다고 명시"
+     "note": "양파·마늘·차이브가 적혈구를 손상시켜 빈혈을 일으킨다고 명시",
+     "note_en": "States that onions, garlic, and chives damage red blood cells and cause anemia"
     },
     {
      "key": "merck_allium",
@@ -1330,7 +2115,8 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Garlic and Onion (Allium spp) Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/garlic-and-onion-allium-spp-toxicosis-in-animals",
-     "note": "Allium 중독의 기전과 독성 용량, 고양이가 더 민감하다고 정리"
+     "note": "Allium 중독의 기전과 독성 용량, 고양이가 더 민감하다고 정리",
+     "note_en": "Reviews the mechanism and toxic dose of Allium poisoning, noting cats are more sensitive"
     },
     {
      "key": "pph_onion",
@@ -1338,9 +2124,29 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Onions",
      "url": "https://www.petpoisonhelpline.com/poison/onion/",
-     "note": "양파는 개·고양이·가축에 독성이며 적혈구를 손상시킨다"
+     "note": "양파는 개·고양이·가축에 독성이며 적혈구를 손상시킨다",
+     "note_en": "Says onion is toxic to dogs, cats, and livestock and damages red blood cells"
     }
-   ]
+   ],
+   "name_en": "Onion",
+   "aliases_en": [
+    "onion",
+    "onions",
+    "red onion",
+    "white onion"
+   ],
+   "keywords_en": [
+    "allium",
+    "seasoning",
+    "anemia"
+   ],
+   "photo": {
+    "file": "assets/img/foods/onion.webp",
+    "title": "Red Onion on White.JPG",
+    "license": "CC BY-SA 3.0",
+    "artist": "Colin",
+    "page": "https://commons.wikimedia.org/wiki/File%3ARed_Onion_on_White.JPG"
+   }
   },
   {
    "id": "daepa",
@@ -1364,14 +2170,22 @@ window.MEOK_DATA = {
     "verdict": "파 종류는 전부 금지예요.",
     "why": "대파와 쪽파도 양파와 같은 알리움 계열이라 적혈구를 파괴해요. 잎보다 뿌리 부분에 성분이 더 많습니다.",
     "tip": "국물과 찌개 건더기까지 확인하세요. 파로 만든 육수도 금지예요.",
-    "symptoms": "무기력, 잇몸 창백, 호흡 곤란, 붉은 소변."
+    "symptoms": "무기력, 잇몸 창백, 호흡 곤란, 붉은 소변.",
+    "verdict_en": "All members of the onion family are off-limits.",
+    "why_en": "Like onions, large green onions and small green onions belong to the Allium family and destroy red blood cells. The root end contains more of the harmful compounds than the leaves.",
+    "tip_en": "Check the solids in soups and stews too. Broth made with green onion is also off-limits.",
+    "symptoms_en": "Lethargy, pale gums, breathing difficulty, red urine."
    },
    "cat": {
     "level": "danger",
     "verdict": "파 종류는 전부 금지예요.",
     "why": "대파와 쪽파도 양파와 같은 알리움 계열이라 적혈구를 파괴해요. 잎보다 뿌리 부분에 성분이 더 많습니다.",
     "tip": "국물과 찌개 건더기까지 확인하세요. 파로 만든 육수도 금지예요.",
-    "symptoms": "무기력, 잇몸 창백, 호흡 곤란, 붉은 소변."
+    "symptoms": "무기력, 잇몸 창백, 호흡 곤란, 붉은 소변.",
+    "verdict_en": "All members of the onion family are off-limits.",
+    "why_en": "Like onions, large green onions and small green onions belong to the Allium family and destroy red blood cells. The root end contains more of the harmful compounds than the leaves.",
+    "tip_en": "Check the solids in soups and stews too. Broth made with green onion is also off-limits.",
+    "symptoms_en": "Lethargy, pale gums, breathing difficulty, red urine."
    },
    "sources": [
     {
@@ -1380,7 +2194,8 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Garlic and Onion (Allium spp) Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/garlic-and-onion-allium-spp-toxicosis-in-animals",
-     "note": "대파도 Allium속으로 적혈구 손상 위험이 있다고 정리"
+     "note": "대파도 Allium속으로 적혈구 손상 위험이 있다고 정리",
+     "note_en": "Notes that large green onions are Allium species with the same red blood cell risk"
     },
     {
      "key": "pph_leeks",
@@ -1388,9 +2203,29 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Leeks",
      "url": "https://www.petpoisonhelpline.com/poison/leeks/",
-     "note": "리크·대파류 Allium은 개·고양이에 독성"
+     "note": "리크·대파류 Allium은 개·고양이에 독성",
+     "note_en": "Leek-type Alliums are toxic to dogs and cats"
     }
-   ]
+   ],
+   "name_en": "Large Green Onion (Daepa)",
+   "aliases_en": [
+    "daepa",
+    "green onion",
+    "scallion",
+    "welsh onion",
+    "leek"
+   ],
+   "keywords_en": [
+    "allium",
+    "seasoning"
+   ],
+   "photo": {
+    "file": "assets/img/foods/daepa.webp",
+    "title": "Chopping Welsh onion (Allium fistulosum) on a wooden cutting board.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Sarah5252",
+    "page": "https://commons.wikimedia.org/wiki/File%3AChopping_Welsh_onion_%28Allium_fistulosum%29_on_a_wooden_cutting_board.jpg"
+   }
   },
   {
    "id": "chives",
@@ -1410,14 +2245,22 @@ window.MEOK_DATA = {
     "verdict": "쪽파도 파예요. 금지예요.",
     "why": "양파, 대파와 같은 알리움 성분이 적혈구를 파괴합니다. 소량의 김칫국이나 국물도 반복되면 누적될 수 있어요.",
     "tip": "파가 든 음식은 다 피하세요. 고양이는 특히 민감해요.",
-    "symptoms": "구토, 무기력, 창백한 잇몸, 빠른 심박."
+    "symptoms": "구토, 무기력, 창백한 잇몸, 빠른 심박.",
+    "verdict_en": "Small green onions are onions too. Off-limits.",
+    "why_en": "The same Allium compounds as onion and large green onion destroy red blood cells. Even small amounts of kimchi broth or soup can add up with repeated exposure.",
+    "tip_en": "Avoid any food that contains green onion. Cats are especially sensitive.",
+    "symptoms_en": "Vomiting, lethargy, pale gums, rapid heartbeat."
    },
    "cat": {
     "level": "danger",
     "verdict": "쪽파도 파예요. 금지예요.",
     "why": "양파, 대파와 같은 알리움 성분이 적혈구를 파괴합니다. 소량의 김칫국이나 국물도 반복되면 누적될 수 있어요.",
     "tip": "파가 든 음식은 다 피하세요. 고양이는 특히 민감해요.",
-    "symptoms": "구토, 무기력, 창백한 잇몸, 빠른 심박."
+    "symptoms": "구토, 무기력, 창백한 잇몸, 빠른 심박.",
+    "verdict_en": "Small green onions are onions too. Off-limits.",
+    "why_en": "The same Allium compounds as onion and large green onion destroy red blood cells. Even small amounts of kimchi broth or soup can add up with repeated exposure.",
+    "tip_en": "Avoid any food that contains green onion. Cats are especially sensitive.",
+    "symptoms_en": "Vomiting, lethargy, pale gums, rapid heartbeat."
    },
    "sources": [
     {
@@ -1426,7 +2269,8 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Garlic and Onion (Allium spp) Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/garlic-and-onion-allium-spp-toxicosis-in-animals",
-     "note": "쪽파·차이브 등 Allium속의 적혈구 손상 위험을 정리"
+     "note": "쪽파·차이브 등 Allium속의 적혈구 손상 위험을 정리",
+     "note_en": "Reviews the red blood cell damage caused by Allium species including chives"
     },
     {
      "key": "pph_chives",
@@ -1434,9 +2278,28 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Chives",
      "url": "https://www.petpoisonhelpline.com/poison/chives/",
-     "note": "차이브는 개·고양이에 독성으로 빈혈과 위장 장애를 일으킨다"
+     "note": "차이브는 개·고양이에 독성으로 빈혈과 위장 장애를 일으킨다",
+     "note_en": "Chives are toxic to dogs and cats, causing anemia and stomach upset"
     }
-   ]
+   ],
+   "name_en": "Small Green Onion (Chives)",
+   "aliases_en": [
+    "chives",
+    "small green onion",
+    "scallion",
+    "bunching onion"
+   ],
+   "keywords_en": [
+    "allium",
+    "seasoning"
+   ],
+   "photo": {
+    "file": "assets/img/foods/chives.webp",
+    "title": "Daun Bawang.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Nein Arimasen",
+    "page": "https://commons.wikimedia.org/wiki/File%3ADaun_Bawang.jpg"
+   }
   },
   {
    "id": "garlic",
@@ -1458,14 +2321,22 @@ window.MEOK_DATA = {
     "verdict": "소량도 주지 마세요.",
     "why": "마늘의 알리신이 적혈구를 파괴해요. 마늘가루와 마늘즙은 농축돼 있어 더 위험하고, 고양이는 개보다 훨씬 민감합니다.",
     "tip": "벌레 기피용 마늘 사료 첨가도 권하지 않아요. 간장, 양념장, 소스의 마늘을 확인하세요.",
-    "symptoms": "구토, 설사, 무기력, 잇몸 창백, 빠른 호흡."
+    "symptoms": "구토, 설사, 무기력, 잇몸 창백, 빠른 호흡.",
+    "verdict_en": "Do not give even a small amount.",
+    "why_en": "Allicin in garlic destroys red blood cells. Garlic powder and garlic juice are concentrated and even more dangerous, and cats are far more sensitive than dogs.",
+    "tip_en": "Adding garlic to food as a flea repellent is not recommended either. Check soy sauce, seasoning sauces, and dressings for garlic.",
+    "symptoms_en": "Vomiting, diarrhea, lethargy, pale gums, rapid breathing."
    },
    "cat": {
     "level": "danger",
     "verdict": "소량도 주지 마세요.",
     "why": "마늘의 알리신이 적혈구를 파괴해요. 마늘가루와 마늘즙은 농축돼 있어 더 위험하고, 고양이는 개보다 훨씬 민감합니다.",
     "tip": "벌레 기피용 마늘 사료 첨가도 권하지 않아요. 간장, 양념장, 소스의 마늘을 확인하세요.",
-    "symptoms": "구토, 설사, 무기력, 잇몸 창백, 빠른 호흡."
+    "symptoms": "구토, 설사, 무기력, 잇몸 창백, 빠른 호흡.",
+    "verdict_en": "Do not give even a small amount.",
+    "why_en": "Allicin in garlic destroys red blood cells. Garlic powder and garlic juice are concentrated and even more dangerous, and cats are far more sensitive than dogs.",
+    "tip_en": "Adding garlic to food as a flea repellent is not recommended either. Check soy sauce, seasoning sauces, and dressings for garlic.",
+    "symptoms_en": "Vomiting, diarrhea, lethargy, pale gums, rapid breathing."
    },
    "sources": [
     {
@@ -1474,7 +2345,8 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Garlic and Onion (Allium spp) Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/garlic-and-onion-allium-spp-toxicosis-in-animals",
-     "note": "마늘은 같은 무게의 양파보다 독성이 강하다고 정리"
+     "note": "마늘은 같은 무게의 양파보다 독성이 강하다고 정리",
+     "note_en": "Notes that garlic is more toxic than onion at the same weight"
     },
     {
      "key": "pph_garlic",
@@ -1482,9 +2354,28 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Garlic",
      "url": "https://www.petpoisonhelpline.com/poison/garlic/",
-     "note": "마늘은 Allium 중독을 일으킨다고 안내"
+     "note": "마늘은 Allium 중독을 일으킨다고 안내",
+     "note_en": "Says garlic causes Allium poisoning"
     }
-   ]
+   ],
+   "name_en": "Garlic",
+   "aliases_en": [
+    "garlic",
+    "garlic powder",
+    "garlic clove"
+   ],
+   "keywords_en": [
+    "allium",
+    "seasoning",
+    "anemia"
+   ],
+   "photo": {
+    "file": "assets/img/foods/garlic.webp",
+    "title": "Garlic bulbs and cloves.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Ivar Leidus",
+    "page": "https://commons.wikimedia.org/wiki/File%3AGarlic_bulbs_and_cloves.jpg"
+   }
   },
   {
    "id": "garlic_sprout",
@@ -1504,14 +2395,22 @@ window.MEOK_DATA = {
     "verdict": "마늘종도 마늘과 같아요.",
     "why": "알리움 성분이 그대로 들어 있어 적혈구를 파괴해요. 나물이나 장아찌 형태로도 위험합니다.",
     "tip": "마늘종이 든 반찬은 주지 마세요.",
-    "symptoms": "구토, 무기력, 빈혈 증상."
+    "symptoms": "구토, 무기력, 빈혈 증상.",
+    "verdict_en": "Garlic scapes are garlic. Same rule.",
+    "why_en": "They contain the same Allium compounds and destroy red blood cells. They are risky even as a seasoned side dish or pickle.",
+    "tip_en": "Do not feed side dishes that contain garlic scapes.",
+    "symptoms_en": "Vomiting, lethargy, signs of anemia."
    },
    "cat": {
     "level": "danger",
     "verdict": "마늘종도 마늘과 같아요.",
     "why": "알리움 성분이 그대로 들어 있어 적혈구를 파괴해요. 나물이나 장아찌 형태로도 위험합니다.",
     "tip": "마늘종이 든 반찬은 주지 마세요.",
-    "symptoms": "구토, 무기력, 빈혈 증상."
+    "symptoms": "구토, 무기력, 빈혈 증상.",
+    "verdict_en": "Garlic scapes are garlic. Same rule.",
+    "why_en": "They contain the same Allium compounds and destroy red blood cells. They are risky even as a seasoned side dish or pickle.",
+    "tip_en": "Do not feed side dishes that contain garlic scapes.",
+    "symptoms_en": "Vomiting, lethargy, signs of anemia."
    },
    "sources": [
     {
@@ -1520,7 +2419,8 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Garlic and Onion (Allium spp) Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/garlic-and-onion-allium-spp-toxicosis-in-animals",
-     "note": "마늘종도 Allium속으로 같은 적혈구 손상 위험"
+     "note": "마늘종도 Allium속으로 같은 적혈구 손상 위험",
+     "note_en": "Notes that garlic scapes are Allium species with the same red blood cell risk"
     },
     {
      "key": "pph_garlic",
@@ -1528,9 +2428,27 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Garlic",
      "url": "https://www.petpoisonhelpline.com/poison/garlic/",
-     "note": "마늘과 그 줄기류는 Allium 중독을 일으킨다"
+     "note": "마늘과 그 줄기류는 Allium 중독을 일으킨다",
+     "note_en": "Says garlic and its stems cause Allium poisoning"
     }
-   ]
+   ],
+   "name_en": "Garlic Scape",
+   "aliases_en": [
+    "garlic scape",
+    "garlic sprout",
+    "garlic stem"
+   ],
+   "keywords_en": [
+    "allium",
+    "seasoning"
+   ],
+   "photo": {
+    "file": "assets/img/foods/garlic_sprout.webp",
+    "title": "Tom Yum garlic scapes.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Sdkb",
+    "page": "https://commons.wikimedia.org/wiki/File%3ATom_Yum_garlic_scapes.jpg"
+   }
   },
   {
    "id": "buchu",
@@ -1550,14 +2468,22 @@ window.MEOK_DATA = {
     "verdict": "부추도 알리움 계열이에요.",
     "why": "양파와 같은 알리움 성분을 포함해 적혈구를 손상시킬 수 있어요. 부추전이나 겉절이도 금지입니다.",
     "tip": "부추가 든 음식은 주지 마세요.",
-    "symptoms": "구토, 무기력, 창백한 잇몸."
+    "symptoms": "구토, 무기력, 창백한 잇몸.",
+    "verdict_en": "Buchu is an Allium too.",
+    "why_en": "It contains the same sulfur compounds as onion and can damage red blood cells. Buchu pancakes and seasoned buchu are off-limits.",
+    "tip_en": "Do not feed any dish that contains buchu.",
+    "symptoms_en": "Vomiting, lethargy, pale gums."
    },
    "cat": {
     "level": "danger",
     "verdict": "부추도 알리움 계열이에요.",
     "why": "양파와 같은 알리움 성분을 포함해 적혈구를 손상시킬 수 있어요. 부추전이나 겉절이도 금지입니다.",
     "tip": "부추가 든 음식은 주지 마세요.",
-    "symptoms": "구토, 무기력, 창백한 잇몸."
+    "symptoms": "구토, 무기력, 창백한 잇몸.",
+    "verdict_en": "Buchu is an Allium too.",
+    "why_en": "It contains the same sulfur compounds as onion and can damage red blood cells. Buchu pancakes and seasoned buchu are off-limits.",
+    "tip_en": "Do not feed any dish that contains buchu.",
+    "symptoms_en": "Vomiting, lethargy, pale gums."
    },
    "sources": [
     {
@@ -1566,7 +2492,8 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Garlic and Onion (Allium spp) Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/garlic-and-onion-allium-spp-toxicosis-in-animals",
-     "note": "부추(Allium tuberosum)도 Allium속으로 같은 위험"
+     "note": "부추(Allium tuberosum)도 Allium속으로 같은 위험",
+     "note_en": "Notes that buchu (Allium tuberosum) is an Allium with the same risk"
     },
     {
      "key": "pph_chives",
@@ -1574,9 +2501,27 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Chives",
      "url": "https://www.petpoisonhelpline.com/poison/chives/",
-     "note": "차이브류 Allium은 개·고양이에 독성"
+     "note": "차이브류 Allium은 개·고양이에 독성",
+     "note_en": "Chive-type Alliums are toxic to dogs and cats"
     }
-   ]
+   ],
+   "name_en": "Garlic Chives (Buchu)",
+   "aliases_en": [
+    "buchu",
+    "garlic chive",
+    "chinese chive"
+   ],
+   "keywords_en": [
+    "allium",
+    "seasoning"
+   ],
+   "photo": {
+    "file": "assets/img/foods/buchu.webp",
+    "title": "Allium tuberosum 1zz.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Photo by David J. Stang",
+    "page": "https://commons.wikimedia.org/wiki/File%3AAllium_tuberosum_1zz.jpg"
+   }
   },
   {
    "id": "sweetpotato",
@@ -1598,14 +2543,22 @@ window.MEOK_DATA = {
     "verdict": "완전히 익혀서 2~3cm만.",
     "why": "섬유질과 베타카로틴이 많고 독성은 없어요. 생고구마는 소화가 어렵고 목에 걸릴 수 있습니다.",
     "tip": "껍질을 벗기고 푹 익혀 2~3cm 크기로 주세요. 줄기와 잎은 먹이지 마세요.",
-    "symptoms": "과다 섭취 시 가스, 복부 팽만, 묽은 변."
+    "symptoms": "과다 섭취 시 가스, 복부 팽만, 묽은 변.",
+    "verdict_en": "Fully cooked, 2-3 cm.",
+    "why_en": "Sweet potato is rich in fiber and beta-carotene and is not toxic. Raw sweet potato is hard to digest and can lodge in the throat.",
+    "tip_en": "Peel, cook until soft, and give a 2-3 cm piece. Do not feed the stems or leaves.",
+    "symptoms_en": "Gas, bloating, loose stools if eaten in excess."
    },
    "cat": {
     "level": "safe",
     "verdict": "완전히 익혀서 2~3cm만.",
     "why": "섬유질과 베타카로틴이 많고 독성은 없어요. 생고구마는 소화가 어렵고 목에 걸릴 수 있습니다.",
     "tip": "껍질을 벗기고 푹 익혀 2~3cm 크기로 주세요. 줄기와 잎은 먹이지 마세요.",
-    "symptoms": "과다 섭취 시 가스, 복부 팽만, 묽은 변."
+    "symptoms": "과다 섭취 시 가스, 복부 팽만, 묽은 변.",
+    "verdict_en": "Fully cooked, 2-3 cm.",
+    "why_en": "Sweet potato is rich in fiber and beta-carotene and is not toxic. Raw sweet potato is hard to digest and can lodge in the throat.",
+    "tip_en": "Peel, cook until soft, and give a 2-3 cm piece. Do not feed the stems or leaves.",
+    "symptoms_en": "Gas, bloating, loose stools if eaten in excess."
    },
    "sources": [
     {
@@ -1614,7 +2567,8 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     },
     {
      "key": "aspca_plants",
@@ -1622,9 +2576,27 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants",
-     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내"
+     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내",
+     "note_en": "Notes that any plant-based food can cause vomiting and stomach upset"
     }
-   ]
+   ],
+   "name_en": "Sweet Potato",
+   "aliases_en": [
+    "sweet potato",
+    "yam",
+    "roasted sweet potato"
+   ],
+   "keywords_en": [
+    "vegetable",
+    "fiber"
+   ],
+   "photo": {
+    "file": "assets/img/foods/sweetpotato.webp",
+    "title": "Sweet potato sprouting slips.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Geo Lightspeed7",
+    "page": "https://commons.wikimedia.org/wiki/File%3ASweet_potato_sprouting_slips.jpg"
+   }
   },
   {
    "id": "potato",
@@ -1646,14 +2618,22 @@ window.MEOK_DATA = {
     "verdict": "싹과 초록 부분을 반드시 제거하세요.",
     "why": "익힌 과육은 괜찮지만 싹, 초록 부분, 잎과 줄기에는 솔라닌이 들어 있어 구토와 신경 증상을 일으켜요. 튀김과 칩은 기름과 염분이 문제입니다.",
     "tip": "싹과 껍질을 완전히 제거하고 푹 삶아 소량만 주세요. 감자튀김과 감자칩은 금지예요.",
-    "symptoms": "구토, 설사, 복통, 떨림, 무기력."
+    "symptoms": "구토, 설사, 복통, 떨림, 무기력.",
+    "verdict_en": "Always remove sprouts and green parts.",
+    "why_en": "Cooked flesh is fine, but sprouts, green areas, leaves, and stems contain solanine, which causes vomiting and neurological signs. Fries and chips are a problem because of the oil and salt.",
+    "tip_en": "Remove sprouts and peel completely, boil until soft, and give a small amount. French fries and potato chips are off-limits.",
+    "symptoms_en": "Vomiting, diarrhea, abdominal pain, trembling, lethargy."
    },
    "cat": {
     "level": "caution",
     "verdict": "싹과 초록 부분을 반드시 제거하세요.",
     "why": "익힌 과육은 괜찮지만 싹, 초록 부분, 잎과 줄기에는 솔라닌이 들어 있어 구토와 신경 증상을 일으켜요. 튀김과 칩은 기름과 염분이 문제입니다.",
     "tip": "싹과 껍질을 완전히 제거하고 푹 삶아 소량만 주세요. 감자튀김과 감자칩은 금지예요.",
-    "symptoms": "구토, 설사, 복통, 떨림, 무기력."
+    "symptoms": "구토, 설사, 복통, 떨림, 무기력.",
+    "verdict_en": "Always remove sprouts and green parts.",
+    "why_en": "Cooked flesh is fine, but sprouts, green areas, leaves, and stems contain solanine, which causes vomiting and neurological signs. Fries and chips are a problem because of the oil and salt.",
+    "tip_en": "Remove sprouts and peel completely, boil until soft, and give a small amount. French fries and potato chips are off-limits.",
+    "symptoms_en": "Vomiting, diarrhea, abdominal pain, trembling, lethargy."
    },
    "sources": [
     {
@@ -1662,7 +2642,8 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     },
     {
      "key": "aspca_plants",
@@ -1670,9 +2651,27 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants",
-     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내"
+     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내",
+     "note_en": "Notes that any plant-based food can cause vomiting and stomach upset"
     }
-   ]
+   ],
+   "name_en": "Potato",
+   "aliases_en": [
+    "potato",
+    "boiled potato",
+    "potatoes"
+   ],
+   "keywords_en": [
+    "vegetable",
+    "solanine"
+   ],
+   "photo": {
+    "file": "assets/img/foods/potato.webp",
+    "title": "Potato tubers in pail.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Ruslan V. Albitsky aka pauk",
+    "page": "https://commons.wikimedia.org/wiki/File%3APotato_tubers_in_pail.jpg"
+   }
   },
   {
    "id": "carrot",
@@ -1693,14 +2692,22 @@ window.MEOK_DATA = {
     "verdict": "생으로 스틱처럼, 또는 익혀서.",
     "why": "베타카로틴과 섬유질이 많고 독성이 없어요. 당분이 있으니 간식 총량 안에서 주세요.",
     "tip": "껍질을 씻어 생으로 한입 크기로 주거나 푹 익혀 주세요. 큰 조각은 질식 위험이 있어요.",
-    "symptoms": "과다 섭취 시 변이 주황색으로 변하고 묽어질 수 있어요."
+    "symptoms": "과다 섭취 시 변이 주황색으로 변하고 묽어질 수 있어요.",
+    "verdict_en": "Raw as a stick, or cooked.",
+    "why_en": "Carrots are rich in beta-carotene and fiber and are not toxic. They contain sugar, so keep them within the treat allowance.",
+    "tip_en": "Scrub the skin and give raw in bite-size pieces, or cook until soft. Large chunks are a choking hazard.",
+    "symptoms_en": "In excess, stools may turn orange and become loose."
    },
    "cat": {
     "level": "safe",
     "verdict": "생으로 스틱처럼, 또는 익혀서.",
     "why": "베타카로틴과 섬유질이 많고 독성이 없어요. 당분이 있으니 간식 총량 안에서 주세요.",
     "tip": "껍질을 씻어 생으로 한입 크기로 주거나 푹 익혀 주세요. 큰 조각은 질식 위험이 있어요.",
-    "symptoms": "과다 섭취 시 변이 주황색으로 변하고 묽어질 수 있어요."
+    "symptoms": "과다 섭취 시 변이 주황색으로 변하고 묽어질 수 있어요.",
+    "verdict_en": "Raw as a stick, or cooked.",
+    "why_en": "Carrots are rich in beta-carotene and fiber and are not toxic. They contain sugar, so keep them within the treat allowance.",
+    "tip_en": "Scrub the skin and give raw in bite-size pieces, or cook until soft. Large chunks are a choking hazard.",
+    "symptoms_en": "In excess, stools may turn orange and become loose."
    },
    "sources": [
     {
@@ -1709,7 +2716,8 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "Fruits and Vegetables Dogs Can or Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/fruits-vegetables-dogs-can-and-cant-eat/",
-     "note": "당근은 저열량 섬유질 간식이며 잘게 썰어 주라고 안내"
+     "note": "당근은 저열량 섬유질 간식이며 잘게 썰어 주라고 안내",
+     "note_en": "Says carrots are a low-calorie fibrous treat and should be cut small"
     },
     {
      "key": "wsava",
@@ -1717,9 +2725,27 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Carrot",
+   "aliases_en": [
+    "carrot",
+    "carrots",
+    "baby carrot"
+   ],
+   "keywords_en": [
+    "vegetable",
+    "fiber"
+   ],
+   "photo": {
+    "file": "assets/img/foods/carrot.webp",
+    "title": "Preparing and slicing carrots.jpg",
+    "license": "CC0",
+    "artist": "W.carter",
+    "page": "https://commons.wikimedia.org/wiki/File%3APreparing_and_slicing_carrots.jpg"
+   }
   },
   {
    "id": "broccoli",
@@ -1738,14 +2764,22 @@ window.MEOK_DATA = {
     "verdict": "익혀서 잘게, 소량만.",
     "why": "독성은 없고 섬유질과 비타민이 많아요. 가스를 만드는 성분이 있어 많이 주면 배가 부풀 수 있습니다.",
     "tip": "송이만 잘게 썰어 데치거나 쪄서 1~2조각 주세요. 줄기는 질겨서 피하세요.",
-    "symptoms": "가스, 복부 팽만, 묽은 변."
+    "symptoms": "가스, 복부 팽만, 묽은 변.",
+    "verdict_en": "Cooked and chopped small, in small amounts.",
+    "why_en": "Broccoli is not toxic and is rich in fiber and vitamins. It contains gas-producing compounds, so too much can cause bloating.",
+    "tip_en": "Steam or blanch small florets and give one or two pieces. Skip the stalk, which is tough.",
+    "symptoms_en": "Gas, bloating, loose stools."
    },
    "cat": {
     "level": "safe",
     "verdict": "익혀서 잘게, 소량만.",
     "why": "독성은 없고 섬유질과 비타민이 많아요. 가스를 만드는 성분이 있어 많이 주면 배가 부풀 수 있습니다.",
     "tip": "송이만 잘게 썰어 데치거나 쪄서 1~2조각 주세요. 줄기는 질겨서 피하세요.",
-    "symptoms": "가스, 복부 팽만, 묽은 변."
+    "symptoms": "가스, 복부 팽만, 묽은 변.",
+    "verdict_en": "Cooked and chopped small, in small amounts.",
+    "why_en": "Broccoli is not toxic and is rich in fiber and vitamins. It contains gas-producing compounds, so too much can cause bloating.",
+    "tip_en": "Steam or blanch small florets and give one or two pieces. Skip the stalk, which is tough.",
+    "symptoms_en": "Gas, bloating, loose stools."
    },
    "sources": [
     {
@@ -1754,7 +2788,8 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "Fruits and Vegetables Dogs Can or Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/fruits-vegetables-dogs-can-and-cant-eat/",
-     "note": "브로콜리는 소량 안전하나 이소티오시아네이트가 위장을 자극할 수 있다고 안내"
+     "note": "브로콜리는 소량 안전하나 이소티오시아네이트가 위장을 자극할 수 있다고 안내",
+     "note_en": "Says broccoli is safe in small amounts but isothiocyanates can irritate the stomach"
     },
     {
      "key": "wsava",
@@ -1762,9 +2797,26 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Broccoli",
+   "aliases_en": [
+    "broccoli",
+    "broccoli florets"
+   ],
+   "keywords_en": [
+    "vegetable",
+    "fiber"
+   ],
+   "photo": {
+    "file": "assets/img/foods/broccoli.webp",
+    "title": "Broccoli spoilage day 03 (2026-11-12) - 02.jpg",
+    "license": "CC0",
+    "artist": "Brassica Observer",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABroccoli_spoilage_day_03_%282026-11-12%29_-_02.jpg"
+   }
   },
   {
    "id": "cucumber",
@@ -1784,14 +2836,22 @@ window.MEOK_DATA = {
     "verdict": "씨를 빼고 얇게 소량.",
     "why": "수분이 많고 독성이 없어요. 씨와 껍질은 소화가 어려울 수 있어요.",
     "tip": "껍질을 벗기고 씨를 제거해 얇게 잘라 주세요. 차가운 오이는 위장을 자극해요.",
-    "symptoms": "과다 섭취 시 설사."
+    "symptoms": "과다 섭취 시 설사.",
+    "verdict_en": "Peeled, seeded, and sliced thin, in small amounts.",
+    "why_en": "Cucumber is watery and non-toxic. The seeds and skin can be hard to digest.",
+    "tip_en": "Peel, remove the seeds, and slice thin. Cold cucumber can upset the stomach.",
+    "symptoms_en": "Diarrhea if eaten in excess."
    },
    "cat": {
     "level": "safe",
     "verdict": "씨를 빼고 얇게 소량.",
     "why": "수분이 많고 독성이 없어요. 씨와 껍질은 소화가 어려울 수 있어요.",
     "tip": "껍질을 벗기고 씨를 제거해 얇게 잘라 주세요. 차가운 오이는 위장을 자극해요.",
-    "symptoms": "과다 섭취 시 설사."
+    "symptoms": "과다 섭취 시 설사.",
+    "verdict_en": "Peeled, seeded, and sliced thin, in small amounts.",
+    "why_en": "Cucumber is watery and non-toxic. The seeds and skin can be hard to digest.",
+    "tip_en": "Peel, remove the seeds, and slice thin. Cold cucumber can upset the stomach.",
+    "symptoms_en": "Diarrhea if eaten in excess."
    },
    "sources": [
     {
@@ -1800,7 +2860,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Cucumber · Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cucumber",
-     "note": "ASPCA는 오이를 개·고양이에 비독성으로 분류"
+     "note": "ASPCA는 오이를 개·고양이에 비독성으로 분류",
+     "note_en": "ASPCA classifies cucumber as non-toxic to dogs and cats"
     },
     {
      "key": "akc_fruits_veg",
@@ -1808,9 +2869,27 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "Fruits and Vegetables Dogs Can or Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/fruits-vegetables-dogs-can-and-cant-eat/",
-     "note": "오이는 과체중견 간식으로 좋다고 안내"
+     "note": "오이는 과체중견 간식으로 좋다고 안내",
+     "note_en": "Says cucumber makes a good treat for overweight dogs"
     }
-   ]
+   ],
+   "name_en": "Cucumber",
+   "aliases_en": [
+    "cucumber",
+    "cucumbers",
+    "pickling cucumber"
+   ],
+   "keywords_en": [
+    "vegetable",
+    "hydration"
+   ],
+   "photo": {
+    "file": "assets/img/foods/cucumber.webp",
+    "title": "Green Cucumbers.JPG",
+    "license": "CC BY-SA 4.0",
+    "artist": "Damitr",
+    "page": "https://commons.wikimedia.org/wiki/File%3AGreen_Cucumbers.JPG"
+   }
   },
   {
    "id": "zucchini",
@@ -1830,14 +2909,22 @@ window.MEOK_DATA = {
     "verdict": "익혀서 잘게 소량.",
     "why": "독성은 없지만 생것은 소화가 어렵고, 기름에 볶으면 지방이 많아져요.",
     "tip": "껍질째 푹 익혀 잘게 잘라 주세요. 볶음 대신 삶거나 쪄서 주세요.",
-    "symptoms": "과다 섭취 시 묽은 변."
+    "symptoms": "과다 섭취 시 묽은 변.",
+    "verdict_en": "Cooked and chopped small, in small amounts.",
+    "why_en": "Zucchini is not toxic, but raw zucchini is hard to digest and stir-frying in oil adds a lot of fat.",
+    "tip_en": "Cook with the skin until soft and chop small. Boil or steam instead of stir-frying.",
+    "symptoms_en": "Loose stools if eaten in excess."
    },
    "cat": {
     "level": "safe",
     "verdict": "익혀서 잘게 소량.",
     "why": "독성은 없지만 생것은 소화가 어렵고, 기름에 볶으면 지방이 많아져요.",
     "tip": "껍질째 푹 익혀 잘게 잘라 주세요. 볶음 대신 삶거나 쪄서 주세요.",
-    "symptoms": "과다 섭취 시 묽은 변."
+    "symptoms": "과다 섭취 시 묽은 변.",
+    "verdict_en": "Cooked and chopped small, in small amounts.",
+    "why_en": "Zucchini is not toxic, but raw zucchini is hard to digest and stir-frying in oil adds a lot of fat.",
+    "tip_en": "Cook with the skin until soft and chop small. Boil or steam instead of stir-frying.",
+    "symptoms_en": "Loose stools if eaten in excess."
    },
    "sources": [
     {
@@ -1846,7 +2933,8 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     },
     {
      "key": "aspca_plants",
@@ -1854,9 +2942,27 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants",
-     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내"
+     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내",
+     "note_en": "Notes that any plant-based food can cause vomiting and stomach upset"
     }
-   ]
+   ],
+   "name_en": "Zucchini",
+   "aliases_en": [
+    "zucchini",
+    "courgette",
+    "korean zucchini"
+   ],
+   "keywords_en": [
+    "vegetable",
+    "squash"
+   ],
+   "photo": {
+    "file": "assets/img/foods/zucchini.webp",
+    "title": "Zucchini in basket 2021 G1.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "George Chernilevsky",
+    "page": "https://commons.wikimedia.org/wiki/File%3AZucchini_in_basket_2021_G1.jpg"
+   }
   },
   {
    "id": "punkin",
@@ -1877,14 +2983,22 @@ window.MEOK_DATA = {
     "verdict": "씨를 빼고 익혀서 소량.",
     "why": "섬유질과 베타카로틴이 많고 독성이 없어요. 씨와 껍질은 소화가 어렵습니다.",
     "tip": "씨와 껍질을 제거하고 푹 쪄서 2~3cm 주세요. 호박씨는 주지 마세요.",
-    "symptoms": "과다 섭취 시 묽은 변, 변색."
+    "symptoms": "과다 섭취 시 묽은 변, 변색.",
+    "verdict_en": "Seeded and cooked, in small amounts.",
+    "why_en": "Kabocha is rich in fiber and beta-carotene and is not toxic. The seeds and skin are hard to digest.",
+    "tip_en": "Remove seeds and skin, steam until soft, and give a 2-3 cm piece. Do not give pumpkin seeds.",
+    "symptoms_en": "Loose stools and color changes if eaten in excess."
    },
    "cat": {
     "level": "safe",
     "verdict": "씨를 빼고 익혀서 소량.",
     "why": "섬유질과 베타카로틴이 많고 독성이 없어요. 씨와 껍질은 소화가 어렵습니다.",
     "tip": "씨와 껍질을 제거하고 푹 쪄서 2~3cm 주세요. 호박씨는 주지 마세요.",
-    "symptoms": "과다 섭취 시 묽은 변, 변색."
+    "symptoms": "과다 섭취 시 묽은 변, 변색.",
+    "verdict_en": "Seeded and cooked, in small amounts.",
+    "why_en": "Kabocha is rich in fiber and beta-carotene and is not toxic. The seeds and skin are hard to digest.",
+    "tip_en": "Remove seeds and skin, steam until soft, and give a 2-3 cm piece. Do not give pumpkin seeds.",
+    "symptoms_en": "Loose stools and color changes if eaten in excess."
    },
    "sources": [
     {
@@ -1893,7 +3007,8 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "Fruits and Vegetables Dogs Can or Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/fruits-vegetables-dogs-can-and-cant-eat/",
-     "note": "단호박(퍼킨)은 섬유질 간식이며 캔 제품은 첨가물을 확인하라고 안내"
+     "note": "단호박(퍼킨)은 섬유질 간식이며 캔 제품은 첨가물을 확인하라고 안내",
+     "note_en": "Says pumpkin is a fibrous treat and canned products require checking for additives"
     },
     {
      "key": "wsava",
@@ -1901,9 +3016,29 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Kabocha Squash",
+   "aliases_en": [
+    "kabocha",
+    "kabocha squash",
+    "korean pumpkin",
+    "sweet pumpkin"
+   ],
+   "keywords_en": [
+    "vegetable",
+    "squash",
+    "fiber"
+   ],
+   "photo": {
+    "file": "assets/img/foods/punkin.webp",
+    "title": "Red Kabocha Squash.jpg",
+    "license": "CC0",
+    "artist": "Theguy002",
+    "page": "https://commons.wikimedia.org/wiki/File%3ARed_Kabocha_Squash.jpg"
+   }
   },
   {
    "id": "cabbage",
@@ -1924,14 +3059,22 @@ window.MEOK_DATA = {
     "verdict": "익혀서 소량, 생것은 조금만.",
     "why": "독성은 없지만 생배추를 많이 먹으면 가스가 차고, 장기간 대량 급여는 갑상선 기능에 영향을 줄 수 있어요. 김치는 양념 때문에 금지예요.",
     "tip": "푹 익혀 잘게 잘라 소량 주세요. 양배추도 같은 방식으로 주세요.",
-    "symptoms": "가스, 복부 팽만, 묽은 변."
+    "symptoms": "가스, 복부 팽만, 묽은 변.",
+    "verdict_en": "Cooked in small amounts; raw only a little.",
+    "why_en": "Napa cabbage is not toxic, but a lot of raw cabbage causes gas, and long-term large amounts can affect thyroid function. Kimchi is off-limits because of the seasoning.",
+    "tip_en": "Cook until soft, chop small, and give a little. Green cabbage can be given the same way.",
+    "symptoms_en": "Gas, bloating, loose stools."
    },
    "cat": {
     "level": "safe",
     "verdict": "익혀서 소량, 생것은 조금만.",
     "why": "독성은 없지만 생배추를 많이 먹으면 가스가 차고, 장기간 대량 급여는 갑상선 기능에 영향을 줄 수 있어요. 김치는 양념 때문에 금지예요.",
     "tip": "푹 익혀 잘게 잘라 소량 주세요. 양배추도 같은 방식으로 주세요.",
-    "symptoms": "가스, 복부 팽만, 묽은 변."
+    "symptoms": "가스, 복부 팽만, 묽은 변.",
+    "verdict_en": "Cooked in small amounts; raw only a little.",
+    "why_en": "Napa cabbage is not toxic, but a lot of raw cabbage causes gas, and long-term large amounts can affect thyroid function. Kimchi is off-limits because of the seasoning.",
+    "tip_en": "Cook until soft, chop small, and give a little. Green cabbage can be given the same way.",
+    "symptoms_en": "Gas, bloating, loose stools."
    },
    "sources": [
     {
@@ -1940,7 +3083,8 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     },
     {
      "key": "aspca_plants",
@@ -1948,9 +3092,27 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants",
-     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내"
+     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내",
+     "note_en": "Notes that any plant-based food can cause vomiting and stomach upset"
     }
-   ]
+   ],
+   "name_en": "Napa Cabbage",
+   "aliases_en": [
+    "napa cabbage",
+    "chinese cabbage",
+    "cabbage"
+   ],
+   "keywords_en": [
+    "vegetable",
+    "fiber"
+   ],
+   "photo": {
+    "file": "assets/img/foods/cabbage.webp",
+    "title": "Napa Cabbage.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "SarKaLay စာကလေး",
+    "page": "https://commons.wikimedia.org/wiki/File%3ANapa_Cabbage.jpg"
+   }
   },
   {
    "id": "spinach",
@@ -1970,14 +3132,22 @@ window.MEOK_DATA = {
     "verdict": "데쳐서 물기를 짜고 소량만.",
     "why": "옥살산이 칼슘과 결합해 결석 위험을 높여요. 신장이나 방광 질환이 있는 아이는 특히 조심해야 합니다.",
     "tip": "끓는 물에 데쳐 옥살산을 줄이고 잘게 잘라 소량만 주세요.",
-    "symptoms": "구토, 설사, 결석 위험 증가."
+    "symptoms": "구토, 설사, 결석 위험 증가.",
+    "verdict_en": "Blanched, squeezed dry, and only a small amount.",
+    "why_en": "Oxalic acid binds calcium and increases the risk of stones. Pets with kidney or bladder disease need extra care.",
+    "tip_en": "Blanch in boiling water to reduce oxalates, chop small, and give only a little.",
+    "symptoms_en": "Vomiting, diarrhea, increased risk of stones."
    },
    "cat": {
     "level": "caution",
     "verdict": "데쳐서 물기를 짜고 소량만.",
     "why": "옥살산이 칼슘과 결합해 결석 위험을 높여요. 신장이나 방광 질환이 있는 아이는 특히 조심해야 합니다.",
     "tip": "끓는 물에 데쳐 옥살산을 줄이고 잘게 잘라 소량만 주세요.",
-    "symptoms": "구토, 설사, 결석 위험 증가."
+    "symptoms": "구토, 설사, 결석 위험 증가.",
+    "verdict_en": "Blanched, squeezed dry, and only a small amount.",
+    "why_en": "Oxalic acid binds calcium and increases the risk of stones. Pets with kidney or bladder disease need extra care.",
+    "tip_en": "Blanch in boiling water to reduce oxalates, chop small, and give only a little.",
+    "symptoms_en": "Vomiting, diarrhea, increased risk of stones."
    },
    "sources": [
     {
@@ -1986,7 +3156,8 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "Fruits and Vegetables Dogs Can or Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/fruits-vegetables-dogs-can-and-cant-eat/",
-     "note": "시금치는 옥살산이 칼슘 흡수를 막아 대량 급여는 부적합하다고 안내"
+     "note": "시금치는 옥살산이 칼슘 흡수를 막아 대량 급여는 부적합하다고 안내",
+     "note_en": "Says spinach oxalates block calcium absorption, so large amounts are not suitable"
     },
     {
      "key": "wsava",
@@ -1994,9 +3165,26 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Spinach",
+   "aliases_en": [
+    "spinach",
+    "spinach leaves"
+   ],
+   "keywords_en": [
+    "vegetable",
+    "oxalate"
+   ],
+   "photo": {
+    "file": "assets/img/foods/spinach.webp",
+    "title": "Spinach leaves 1.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Microrao",
+    "page": "https://commons.wikimedia.org/wiki/File%3ASpinach_leaves_1.jpg"
+   }
   },
   {
    "id": "mushroom",
@@ -2017,14 +3205,22 @@ window.MEOK_DATA = {
     "verdict": "익혀서 잘게, 소량만.",
     "why": "마트에서 파는 재배 버섯은 독성이 없어요. 단, 야생에서 딴 버섯은 절대 주지 마세요.",
     "tip": "껍질을 벗기고 푹 익혀 잘게 잘라 주세요. 날것은 소화가 어려워요.",
-    "symptoms": "과다 섭취 시 복부 불편, 묽은 변."
+    "symptoms": "과다 섭취 시 복부 불편, 묽은 변.",
+    "verdict_en": "Cooked and chopped small, in small amounts.",
+    "why_en": "Cultivated mushrooms from the store are not toxic. Never feed mushrooms picked in the wild.",
+    "tip_en": "Peel and cook thoroughly, then chop small. Raw mushrooms are hard to digest.",
+    "symptoms_en": "Abdominal discomfort, loose stools if eaten in excess."
    },
    "cat": {
     "level": "safe",
     "verdict": "익혀서 잘게, 소량만.",
     "why": "마트에서 파는 재배 버섯은 독성이 없어요. 단, 야생에서 딴 버섯은 절대 주지 마세요.",
     "tip": "껍질을 벗기고 푹 익혀 잘게 잘라 주세요. 날것은 소화가 어려워요.",
-    "symptoms": "과다 섭취 시 복부 불편, 묽은 변."
+    "symptoms": "과다 섭취 시 복부 불편, 묽은 변.",
+    "verdict_en": "Cooked and chopped small, in small amounts.",
+    "why_en": "Cultivated mushrooms from the store are not toxic. Never feed mushrooms picked in the wild.",
+    "tip_en": "Peel and cook thoroughly, then chop small. Raw mushrooms are hard to digest.",
+    "symptoms_en": "Abdominal discomfort, loose stools if eaten in excess."
    },
    "sources": [
     {
@@ -2033,7 +3229,8 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "Fruits and Vegetables Dogs Can or Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/fruits-vegetables-dogs-can-and-cant-eat/",
-     "note": "마트에서 산 버섯은 대체로 안전하고 야생 버섯은 위험하다고 안내"
+     "note": "마트에서 산 버섯은 대체로 안전하고 야생 버섯은 위험하다고 안내",
+     "note_en": "Says store-bought mushrooms are generally safe and wild mushrooms are dangerous"
     },
     {
      "key": "merck_mushrooms",
@@ -2041,9 +3238,28 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Overview of Mushrooms Toxic to Animals",
      "url": "https://www.merckvetmanual.com/toxicology/poisonous-mushrooms/overview-of-mushrooms-toxic-to-animals",
-     "note": "야생 독버섯(Amanita 등)은 치명적일 수 있다고 정리"
+     "note": "야생 독버섯(Amanita 등)은 치명적일 수 있다고 정리",
+     "note_en": "Notes that wild toxic mushrooms such as Amanita can be fatal"
     }
-   ]
+   ],
+   "name_en": "Button Mushroom",
+   "aliases_en": [
+    "button mushroom",
+    "white mushroom",
+    "cremini",
+    "champignon"
+   ],
+   "keywords_en": [
+    "vegetable",
+    "fungi"
+   ],
+   "photo": {
+    "file": "assets/img/foods/mushroom.webp",
+    "title": "2016-01 Agaricus bisporus 07.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "0x010C",
+    "page": "https://commons.wikimedia.org/wiki/File%3A2016-01_Agaricus_bisporus_07.jpg"
+   }
   },
   {
    "id": "shiitake",
@@ -2063,14 +3279,22 @@ window.MEOK_DATA = {
     "verdict": "익혀서 잘게 소량.",
     "why": "재배 표고버섯은 독성이 없지만 날것에는 열에 약한 자극 성분이 있어요. 건표고는 물에 불려 주세요.",
     "tip": "기둥을 제거하고 푹 익혀 잘게 잘라 주세요.",
-    "symptoms": "복부 불편, 묽은 변."
+    "symptoms": "복부 불편, 묽은 변.",
+    "verdict_en": "Cooked and chopped small.",
+    "why_en": "Cultivated shiitake is not toxic, but raw shiitake contains a heat-sensitive irritant. Soak dried shiitake before cooking.",
+    "tip_en": "Remove the stem, cook thoroughly, and chop small.",
+    "symptoms_en": "Abdominal discomfort, loose stools."
    },
    "cat": {
     "level": "safe",
     "verdict": "익혀서 잘게 소량.",
     "why": "재배 표고버섯은 독성이 없지만 날것에는 열에 약한 자극 성분이 있어요. 건표고는 물에 불려 주세요.",
     "tip": "기둥을 제거하고 푹 익혀 잘게 잘라 주세요.",
-    "symptoms": "복부 불편, 묽은 변."
+    "symptoms": "복부 불편, 묽은 변.",
+    "verdict_en": "Cooked and chopped small.",
+    "why_en": "Cultivated shiitake is not toxic, but raw shiitake contains a heat-sensitive irritant. Soak dried shiitake before cooking.",
+    "tip_en": "Remove the stem, cook thoroughly, and chop small.",
+    "symptoms_en": "Abdominal discomfort, loose stools."
    },
    "sources": [
     {
@@ -2079,7 +3303,8 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "Fruits and Vegetables Dogs Can or Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/fruits-vegetables-dogs-can-and-cant-eat/",
-     "note": "마트 버섯은 대체로 안전하고 야생 버섯은 피하라고 안내"
+     "note": "마트 버섯은 대체로 안전하고 야생 버섯은 피하라고 안내",
+     "note_en": "Says store mushrooms are generally safe and wild ones should be avoided"
     },
     {
      "key": "merck_mushrooms",
@@ -2087,9 +3312,27 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Overview of Mushrooms Toxic to Animals",
      "url": "https://www.merckvetmanual.com/toxicology/poisonous-mushrooms/overview-of-mushrooms-toxic-to-animals",
-     "note": "야생 독버섯 중독의 증상과 치료를 정리"
+     "note": "야생 독버섯 중독의 증상과 치료를 정리",
+     "note_en": "Reviews the symptoms and treatment of wild mushroom poisoning"
     }
-   ]
+   ],
+   "name_en": "Shiitake Mushroom",
+   "aliases_en": [
+    "shiitake",
+    "shiitake mushroom",
+    "dried shiitake"
+   ],
+   "keywords_en": [
+    "vegetable",
+    "fungi"
+   ],
+   "photo": {
+    "file": "assets/img/foods/shiitake.webp",
+    "title": "Xiitake (Lentinula edodes).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Blau de Prússia",
+    "page": "https://commons.wikimedia.org/wiki/File%3AXiitake_%28Lentinula_edodes%29.jpg"
+   }
   },
   {
    "id": "tomato",
@@ -2110,14 +3353,22 @@ window.MEOK_DATA = {
     "verdict": "완숙 토마토만, 꼭지를 빼고.",
     "why": "덜 익은 토마토와 잎, 줄기에는 솔라닌이 들어 있어요. 잘 익은 과육은 괜찮지만 산성이 강합니다.",
     "tip": "완전히 익은 빨간 과육만 꼭지와 잎을 제거해 조금 주세요. 방울토마토는 질식 위험이 있어 잘라 주세요.",
-    "symptoms": "구토, 설사, 무기력, 침 흘림."
+    "symptoms": "구토, 설사, 무기력, 침 흘림.",
+    "verdict_en": "Only fully ripe tomato, with the stem removed.",
+    "why_en": "Unripe tomatoes, leaves, and stems contain solanine. Ripe flesh is fine but quite acidic.",
+    "tip_en": "Give only fully ripe red flesh with stem and leaves removed. Cut cherry tomatoes, which are a choking hazard.",
+    "symptoms_en": "Vomiting, diarrhea, lethargy, drooling."
    },
    "cat": {
     "level": "caution",
     "verdict": "완숙 토마토만, 꼭지를 빼고.",
     "why": "덜 익은 토마토와 잎, 줄기에는 솔라닌이 들어 있어요. 잘 익은 과육은 괜찮지만 산성이 강합니다.",
     "tip": "완전히 익은 빨간 과육만 꼭지와 잎을 제거해 조금 주세요. 방울토마토는 질식 위험이 있어 잘라 주세요.",
-    "symptoms": "구토, 설사, 무기력, 침 흘림."
+    "symptoms": "구토, 설사, 무기력, 침 흘림.",
+    "verdict_en": "Only fully ripe tomato, with the stem removed.",
+    "why_en": "Unripe tomatoes, leaves, and stems contain solanine. Ripe flesh is fine but quite acidic.",
+    "tip_en": "Give only fully ripe red flesh with stem and leaves removed. Cut cherry tomatoes, which are a choking hazard.",
+    "symptoms_en": "Vomiting, diarrhea, lethargy, drooling."
    },
    "sources": [
     {
@@ -2126,7 +3377,8 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Tomato Plant",
      "url": "https://www.petpoisonhelpline.com/poison/tomato-plant/",
-     "note": "익은 토마토는 비독성이고 초록 부분·잎·줄기에 알칼로이드가 있다고 안내"
+     "note": "익은 토마토는 비독성이고 초록 부분·잎·줄기에 알칼로이드가 있다고 안내",
+     "note_en": "Says ripe tomatoes are non-toxic and the green parts, leaves, and stems contain alkaloids"
     },
     {
      "key": "akc_fruits_veg",
@@ -2134,9 +3386,27 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "Fruits and Vegetables Dogs Can or Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/fruits-vegetables-dogs-can-and-cant-eat/",
-     "note": "익은 과육은 대체로 안전하나 초록 부분은 피하라고 안내"
+     "note": "익은 과육은 대체로 안전하나 초록 부분은 피하라고 안내",
+     "note_en": "Says ripe flesh is generally safe but green parts should be avoided"
     }
-   ]
+   ],
+   "name_en": "Tomato",
+   "aliases_en": [
+    "tomato",
+    "tomatoes",
+    "cherry tomato"
+   ],
+   "keywords_en": [
+    "vegetable",
+    "solanine"
+   ],
+   "photo": {
+    "file": "assets/img/foods/tomato.webp",
+    "title": "Bangladeshi Tomato.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Jubair Bin Iqbal",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABangladeshi_Tomato.jpg"
+   }
   },
   {
    "id": "corn",
@@ -2157,14 +3427,22 @@ window.MEOK_DATA = {
     "verdict": "알갱이만 익혀서 소량.",
     "why": "알갱이는 익히면 괜찮지만 속대와 잎은 소화가 되지 않아 장폐색을 일으킬 수 있어요. 통옥수수는 질식 위험도 큽니다.",
     "tip": "알갱이만 분리해 푹 익혀 소량 주세요. 속대와 껍질은 절대 주지 마세요.",
-    "symptoms": "질식, 구토, 복통, 장폐색."
+    "symptoms": "질식, 구토, 복통, 장폐색.",
+    "verdict_en": "Kernels only, cooked, in small amounts.",
+    "why_en": "Cooked kernels are fine, but the cob and husk cannot be digested and can cause an intestinal blockage. A whole corn cob is also a choking hazard.",
+    "tip_en": "Cut the kernels off, cook until soft, and give a small amount. Never give the cob or husk.",
+    "symptoms_en": "Choking, vomiting, abdominal pain, intestinal blockage."
    },
    "cat": {
     "level": "caution",
     "verdict": "알갱이만 익혀서 소량.",
     "why": "알갱이는 익히면 괜찮지만 속대와 잎은 소화가 되지 않아 장폐색을 일으킬 수 있어요. 통옥수수는 질식 위험도 큽니다.",
     "tip": "알갱이만 분리해 푹 익혀 소량 주세요. 속대와 껍질은 절대 주지 마세요.",
-    "symptoms": "질식, 구토, 복통, 장폐색."
+    "symptoms": "질식, 구토, 복통, 장폐색.",
+    "verdict_en": "Kernels only, cooked, in small amounts.",
+    "why_en": "Cooked kernels are fine, but the cob and husk cannot be digested and can cause an intestinal blockage. A whole corn cob is also a choking hazard.",
+    "tip_en": "Cut the kernels off, cook until soft, and give a small amount. Never give the cob or husk.",
+    "symptoms_en": "Choking, vomiting, abdominal pain, intestinal blockage."
    },
    "sources": [
     {
@@ -2173,7 +3451,8 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "People Foods Dogs Can and Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/human-foods-dogs-can-and-cant-eat/",
-     "note": "옥수수 알갱이는 가능하나 옥수수대는 장 폐색을 일으킨다고 안내"
+     "note": "옥수수 알갱이는 가능하나 옥수수대는 장 폐색을 일으킨다고 안내",
+     "note_en": "Says corn kernels are acceptable but corn cobs cause intestinal blockage"
     },
     {
      "key": "wsava",
@@ -2181,9 +3460,27 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Corn",
+   "aliases_en": [
+    "corn",
+    "sweet corn",
+    "maize"
+   ],
+   "keywords_en": [
+    "vegetable",
+    "cob"
+   ],
+   "photo": {
+    "file": "assets/img/foods/corn.webp",
+    "title": "Corn on the cob (sweet corn).jpg",
+    "license": "CC0",
+    "artist": "Nutrition, Food Safety & Health",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACorn_on_the_cob_%28sweet_corn%29.jpg"
+   }
   },
   {
    "id": "soybean",
@@ -2204,14 +3501,22 @@ window.MEOK_DATA = {
     "verdict": "완전히 익힌 것만 소량.",
     "why": "생콩에는 트립신 저해제와 사포닌이 있어 구토와 설사를 일으켜요. 충분히 익히면 대부분 사라집니다.",
     "tip": "푹 삶은 콩이나 두부를 소량만 주세요. 날콩과 콩가루는 금지예요.",
-    "symptoms": "구토, 설사, 복부 팽만."
+    "symptoms": "구토, 설사, 복부 팽만.",
+    "verdict_en": "Only fully cooked, in small amounts.",
+    "why_en": "Raw soybeans contain trypsin inhibitors and saponins that cause vomiting and diarrhea. Thorough cooking removes most of them.",
+    "tip_en": "Give a small amount of well-boiled soybeans or tofu. Raw beans and soy flour are off-limits.",
+    "symptoms_en": "Vomiting, diarrhea, bloating."
    },
    "cat": {
     "level": "caution",
     "verdict": "완전히 익힌 것만 소량.",
     "why": "생콩에는 트립신 저해제와 사포닌이 있어 구토와 설사를 일으켜요. 충분히 익히면 대부분 사라집니다.",
     "tip": "푹 삶은 콩이나 두부를 소량만 주세요. 날콩과 콩가루는 금지예요.",
-    "symptoms": "구토, 설사, 복부 팽만."
+    "symptoms": "구토, 설사, 복부 팽만.",
+    "verdict_en": "Only fully cooked, in small amounts.",
+    "why_en": "Raw soybeans contain trypsin inhibitors and saponins that cause vomiting and diarrhea. Thorough cooking removes most of them.",
+    "tip_en": "Give a small amount of well-boiled soybeans or tofu. Raw beans and soy flour are off-limits.",
+    "symptoms_en": "Vomiting, diarrhea, bloating."
    },
    "sources": [
     {
@@ -2220,7 +3525,8 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     },
     {
      "key": "aspca_plants",
@@ -2228,9 +3534,28 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants",
-     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내"
+     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내",
+     "note_en": "Notes that any plant-based food can cause vomiting and stomach upset"
     }
-   ]
+   ],
+   "name_en": "Soybean",
+   "aliases_en": [
+    "soybean",
+    "soy beans",
+    "edamame",
+    "boiled soybeans"
+   ],
+   "keywords_en": [
+    "legume",
+    "protein"
+   ],
+   "photo": {
+    "file": "assets/img/foods/soybean.webp",
+    "title": "Soybeans and dried chillies.jpg",
+    "license": "CC0",
+    "artist": "ally j",
+    "page": "https://commons.wikimedia.org/wiki/File%3ASoybeans_and_dried_chillies.jpg"
+   }
   },
   {
    "id": "peas",
@@ -2250,14 +3575,22 @@ window.MEOK_DATA = {
     "verdict": "익혀서 꼬투리를 빼고 소량.",
     "why": "단백질과 섬유질이 있고 독성은 없어요. 꼬투리는 소화가 어렵고 질식 위험이 있습니다.",
     "tip": "꼬투리를 벗기고 알갱이만 푹 익혀 소량 주세요.",
-    "symptoms": "가스, 복부 팽만."
+    "symptoms": "가스, 복부 팽만.",
+    "verdict_en": "Cooked, out of the pod, in small amounts.",
+    "why_en": "Peas are a source of protein and fiber and are not toxic. The pods are hard to digest and a choking hazard.",
+    "tip_en": "Shell the peas, cook until soft, and give a small amount.",
+    "symptoms_en": "Gas, bloating."
    },
    "cat": {
     "level": "safe",
     "verdict": "익혀서 꼬투리를 빼고 소량.",
     "why": "단백질과 섬유질이 있고 독성은 없어요. 꼬투리는 소화가 어렵고 질식 위험이 있습니다.",
     "tip": "꼬투리를 벗기고 알갱이만 푹 익혀 소량 주세요.",
-    "symptoms": "가스, 복부 팽만."
+    "symptoms": "가스, 복부 팽만.",
+    "verdict_en": "Cooked, out of the pod, in small amounts.",
+    "why_en": "Peas are a source of protein and fiber and are not toxic. The pods are hard to digest and a choking hazard.",
+    "tip_en": "Shell the peas, cook until soft, and give a small amount.",
+    "symptoms_en": "Gas, bloating."
    },
    "sources": [
     {
@@ -2266,7 +3599,8 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "Fruits and Vegetables Dogs Can or Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/fruits-vegetables-dogs-can-and-cant-eat/",
-     "note": "완두콩은 개 간식으로 가능하나 캔 제품은 소금을 주의하라고 안내"
+     "note": "완두콩은 개 간식으로 가능하나 캔 제품은 소금을 주의하라고 안내",
+     "note_en": "Says peas are acceptable as a dog treat but canned peas are high in salt"
     },
     {
      "key": "wsava",
@@ -2274,9 +3608,28 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Green Peas",
+   "aliases_en": [
+    "peas",
+    "green peas",
+    "sweet peas",
+    "garden peas"
+   ],
+   "keywords_en": [
+    "vegetable",
+    "legume"
+   ],
+   "photo": {
+    "file": "assets/img/foods/peas.webp",
+    "title": "Green pea pods.jpg",
+    "license": "CC0",
+    "artist": "Fumikas Sagisavas",
+    "page": "https://commons.wikimedia.org/wiki/File%3AGreen_pea_pods.jpg"
+   }
   },
   {
    "id": "bellpepper",
@@ -2296,14 +3649,22 @@ window.MEOK_DATA = {
     "verdict": "씨를 빼고 익혀서 소량.",
     "why": "비타민C가 많고 독성은 없어요. 씨와 속심은 소화가 어렵습니다.",
     "tip": "씨와 속심을 제거하고 잘게 썰어 살짝 익혀 주세요.",
-    "symptoms": "과다 섭취 시 묽은 변."
+    "symptoms": "과다 섭취 시 묽은 변.",
+    "verdict_en": "Seeded and cooked, in small amounts.",
+    "why_en": "Bell peppers are rich in vitamin C and not toxic. The seeds and core are hard to digest.",
+    "tip_en": "Remove seeds and core, chop small, and cook lightly.",
+    "symptoms_en": "Loose stools if eaten in excess."
    },
    "cat": {
     "level": "safe",
     "verdict": "씨를 빼고 익혀서 소량.",
     "why": "비타민C가 많고 독성은 없어요. 씨와 속심은 소화가 어렵습니다.",
     "tip": "씨와 속심을 제거하고 잘게 썰어 살짝 익혀 주세요.",
-    "symptoms": "과다 섭취 시 묽은 변."
+    "symptoms": "과다 섭취 시 묽은 변.",
+    "verdict_en": "Seeded and cooked, in small amounts.",
+    "why_en": "Bell peppers are rich in vitamin C and not toxic. The seeds and core are hard to digest.",
+    "tip_en": "Remove seeds and core, chop small, and cook lightly.",
+    "symptoms_en": "Loose stools if eaten in excess."
    },
    "sources": [
     {
@@ -2312,7 +3673,8 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     },
     {
      "key": "aspca_plants",
@@ -2320,9 +3682,27 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants",
-     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내"
+     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내",
+     "note_en": "Notes that any plant-based food can cause vomiting and stomach upset"
     }
-   ]
+   ],
+   "name_en": "Green Bell Pepper",
+   "aliases_en": [
+    "green bell pepper",
+    "bell pepper",
+    "capsicum"
+   ],
+   "keywords_en": [
+    "vegetable",
+    "vitamin"
+   ],
+   "photo": {
+    "file": "assets/img/foods/bellpepper.webp",
+    "title": "Capsicum annuum fruits IMGP0049.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Nikodem Nijaki",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACapsicum_annuum_fruits_IMGP0049.jpg"
+   }
   },
   {
    "id": "paprika",
@@ -2343,14 +3723,22 @@ window.MEOK_DATA = {
     "verdict": "씨를 빼고 잘게 소량.",
     "why": "독성은 없고 비타민이 풍부해요. 씨와 속심은 제거하세요.",
     "tip": "씨와 속심을 제거하고 생으로 잘게 썰거나 살짝 익혀 주세요.",
-    "symptoms": "과다 섭취 시 묽은 변."
+    "symptoms": "과다 섭취 시 묽은 변.",
+    "verdict_en": "Seeded and chopped small.",
+    "why_en": "Red bell peppers are not toxic and are rich in vitamins. Remove the seeds and core.",
+    "tip_en": "Remove seeds and core, then chop small raw or cook lightly.",
+    "symptoms_en": "Loose stools if eaten in excess."
    },
    "cat": {
     "level": "safe",
     "verdict": "씨를 빼고 잘게 소량.",
     "why": "독성은 없고 비타민이 풍부해요. 씨와 속심은 제거하세요.",
     "tip": "씨와 속심을 제거하고 생으로 잘게 썰거나 살짝 익혀 주세요.",
-    "symptoms": "과다 섭취 시 묽은 변."
+    "symptoms": "과다 섭취 시 묽은 변.",
+    "verdict_en": "Seeded and chopped small.",
+    "why_en": "Red bell peppers are not toxic and are rich in vitamins. Remove the seeds and core.",
+    "tip_en": "Remove seeds and core, then chop small raw or cook lightly.",
+    "symptoms_en": "Loose stools if eaten in excess."
    },
    "sources": [
     {
@@ -2359,7 +3747,8 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     },
     {
      "key": "aspca_plants",
@@ -2367,9 +3756,27 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants",
-     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내"
+     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내",
+     "note_en": "Notes that any plant-based food can cause vomiting and stomach upset"
     }
-   ]
+   ],
+   "name_en": "Red Bell Pepper (Paprika)",
+   "aliases_en": [
+    "paprika",
+    "red bell pepper",
+    "sweet pepper"
+   ],
+   "keywords_en": [
+    "vegetable",
+    "vitamin"
+   ],
+   "photo": {
+    "file": "assets/img/foods/paprika.webp",
+    "title": "Baby Bell pepper Capsicum annuum 3.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "W.Rebel",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABaby_Bell_pepper_Capsicum_annuum_3.jpg"
+   }
   },
   {
    "id": "radish",
@@ -2390,14 +3797,22 @@ window.MEOK_DATA = {
     "verdict": "익혀서 잘게 소량.",
     "why": "독성은 없지만 생무는 매운맛 성분이 위를 자극하고 소화가 어려워요. 깍두기와 무말랭이는 양념 때문에 금지예요.",
     "tip": "푹 익혀 잘게 잘라 소량만 주세요.",
-    "symptoms": "가스, 묽은 변, 복부 불편."
+    "symptoms": "가스, 묽은 변, 복부 불편.",
+    "verdict_en": "Cooked and chopped small, in small amounts.",
+    "why_en": "Radish is not toxic, but raw radish is pungent and irritates the stomach and is hard to digest. Kimchi radish and dried radish are off-limits because of the seasoning.",
+    "tip_en": "Cook until soft, chop small, and give a small amount.",
+    "symptoms_en": "Gas, loose stools, abdominal discomfort."
    },
    "cat": {
     "level": "safe",
     "verdict": "익혀서 잘게 소량.",
     "why": "독성은 없지만 생무는 매운맛 성분이 위를 자극하고 소화가 어려워요. 깍두기와 무말랭이는 양념 때문에 금지예요.",
     "tip": "푹 익혀 잘게 잘라 소량만 주세요.",
-    "symptoms": "가스, 묽은 변, 복부 불편."
+    "symptoms": "가스, 묽은 변, 복부 불편.",
+    "verdict_en": "Cooked and chopped small, in small amounts.",
+    "why_en": "Radish is not toxic, but raw radish is pungent and irritates the stomach and is hard to digest. Kimchi radish and dried radish are off-limits because of the seasoning.",
+    "tip_en": "Cook until soft, chop small, and give a small amount.",
+    "symptoms_en": "Gas, loose stools, abdominal discomfort."
    },
    "sources": [
     {
@@ -2406,7 +3821,8 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     },
     {
      "key": "aspca_plants",
@@ -2414,9 +3830,28 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants",
-     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내"
+     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내",
+     "note_en": "Notes that any plant-based food can cause vomiting and stomach upset"
     }
-   ]
+   ],
+   "name_en": "Daikon Radish",
+   "aliases_en": [
+    "radish",
+    "daikon",
+    "white radish",
+    "korean radish"
+   ],
+   "keywords_en": [
+    "vegetable",
+    "root"
+   ],
+   "photo": {
+    "file": "assets/img/foods/radish.webp",
+    "title": "Daikon-pakistani.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Obaid Raza",
+    "page": "https://commons.wikimedia.org/wiki/File%3ADaikon-pakistani.jpg"
+   }
   },
   {
    "id": "celery",
@@ -2435,14 +3870,22 @@ window.MEOK_DATA = {
     "verdict": "잘게 썰어 소량만.",
     "why": "수분과 섬유질이 많고 독성은 없어요. 섬유질이 질겨 큰 조각은 목에 걸릴 수 있습니다.",
     "tip": "줄기의 섬유질을 제거하고 잘게 썰어 1~2조각 주세요.",
-    "symptoms": "가스, 묽은 변."
+    "symptoms": "가스, 묽은 변.",
+    "verdict_en": "Chopped small, in small amounts.",
+    "why_en": "Celery is watery and fibrous and not toxic. The fibers are stringy, so large pieces can lodge in the throat.",
+    "tip_en": "Remove the stringy fibers and chop small; give one or two pieces.",
+    "symptoms_en": "Gas, loose stools."
    },
    "cat": {
     "level": "safe",
     "verdict": "잘게 썰어 소량만.",
     "why": "수분과 섬유질이 많고 독성은 없어요. 섬유질이 질겨 큰 조각은 목에 걸릴 수 있습니다.",
     "tip": "줄기의 섬유질을 제거하고 잘게 썰어 1~2조각 주세요.",
-    "symptoms": "가스, 묽은 변."
+    "symptoms": "가스, 묽은 변.",
+    "verdict_en": "Chopped small, in small amounts.",
+    "why_en": "Celery is watery and fibrous and not toxic. The fibers are stringy, so large pieces can lodge in the throat.",
+    "tip_en": "Remove the stringy fibers and chop small; give one or two pieces.",
+    "symptoms_en": "Gas, loose stools."
    },
    "sources": [
     {
@@ -2451,7 +3894,8 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "Fruits and Vegetables Dogs Can or Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/fruits-vegetables-dogs-can-and-cant-eat/",
-     "note": "셀러리는 저열량 간식이며 잘게 썰어 주라고 안내"
+     "note": "셀러리는 저열량 간식이며 잘게 썰어 주라고 안내",
+     "note_en": "Says celery is a low-calorie treat and should be chopped small"
     },
     {
      "key": "wsava",
@@ -2459,9 +3903,27 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Celery",
+   "aliases_en": [
+    "celery",
+    "celery stalk",
+    "celery sticks"
+   ],
+   "keywords_en": [
+    "vegetable",
+    "fiber"
+   ],
+   "photo": {
+    "file": "assets/img/foods/celery.webp",
+    "title": "Celery sticks - Massachusetts.jpg",
+    "license": "CC0",
+    "artist": "Daderot",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACelery_sticks_-_Massachusetts.jpg"
+   }
   },
   {
    "id": "asparagus",
@@ -2479,14 +3941,22 @@ window.MEOK_DATA = {
     "verdict": "익혀서 잘게 소량.",
     "why": "독성은 없고 섬유질과 비타민이 많아요. 날것은 소화가 어렵습니다.",
     "tip": "끓는 물에 데쳐 잘게 잘라 주세요.",
-    "symptoms": "묽은 변, 복부 불편."
+    "symptoms": "묽은 변, 복부 불편.",
+    "verdict_en": "Cooked and chopped small, in small amounts.",
+    "why_en": "Asparagus is not toxic and provides fiber and vitamins. Raw asparagus is hard to digest.",
+    "tip_en": "Blanch in boiling water and chop small.",
+    "symptoms_en": "Loose stools, abdominal discomfort."
    },
    "cat": {
     "level": "safe",
     "verdict": "익혀서 잘게 소량.",
     "why": "독성은 없고 섬유질과 비타민이 많아요. 날것은 소화가 어렵습니다.",
     "tip": "끓는 물에 데쳐 잘게 잘라 주세요.",
-    "symptoms": "묽은 변, 복부 불편."
+    "symptoms": "묽은 변, 복부 불편.",
+    "verdict_en": "Cooked and chopped small, in small amounts.",
+    "why_en": "Asparagus is not toxic and provides fiber and vitamins. Raw asparagus is hard to digest.",
+    "tip_en": "Blanch in boiling water and chop small.",
+    "symptoms_en": "Loose stools, abdominal discomfort."
    },
    "sources": [
     {
@@ -2495,7 +3965,8 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "Fruits and Vegetables Dogs Can or Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/fruits-vegetables-dogs-can-and-cant-eat/",
-     "note": "아스파라거스는 독성은 아니나 급여 이점이 적다고 안내"
+     "note": "아스파라거스는 독성은 아니나 급여 이점이 적다고 안내",
+     "note_en": "Says asparagus is not toxic but offers little feeding benefit"
     },
     {
      "key": "wsava",
@@ -2503,9 +3974,26 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Asparagus",
+   "aliases_en": [
+    "asparagus",
+    "asparagus spears"
+   ],
+   "keywords_en": [
+    "vegetable",
+    "fiber"
+   ],
+   "photo": {
+    "file": "assets/img/foods/asparagus.webp",
+    "title": "Fresh asparagus spears for pickling.jpg",
+    "license": "CC0",
+    "artist": "Nutrition, Food Safety & Health",
+    "page": "https://commons.wikimedia.org/wiki/File%3AFresh_asparagus_spears_for_pickling.jpg"
+   }
   },
   {
    "id": "eggplant",
@@ -2524,14 +4012,22 @@ window.MEOK_DATA = {
     "verdict": "익혀서 소량만.",
     "why": "익힌 과육은 괜찮지만 생가지와 잎, 줄기에는 솔라닌이 있어요.",
     "tip": "껍질째 푹 익혀 잘게 잘라 소량 주세요. 날가지는 주지 마세요.",
-    "symptoms": "구토, 묽은 변."
+    "symptoms": "구토, 묽은 변.",
+    "verdict_en": "Cooked, in small amounts.",
+    "why_en": "Cooked flesh is fine, but raw eggplant, leaves, and stems contain solanine.",
+    "tip_en": "Cook with the skin until soft and chop small. Do not feed raw eggplant.",
+    "symptoms_en": "Vomiting, loose stools."
    },
    "cat": {
     "level": "safe",
     "verdict": "익혀서 소량만.",
     "why": "익힌 과육은 괜찮지만 생가지와 잎, 줄기에는 솔라닌이 있어요.",
     "tip": "껍질째 푹 익혀 잘게 잘라 소량 주세요. 날가지는 주지 마세요.",
-    "symptoms": "구토, 묽은 변."
+    "symptoms": "구토, 묽은 변.",
+    "verdict_en": "Cooked, in small amounts.",
+    "why_en": "Cooked flesh is fine, but raw eggplant, leaves, and stems contain solanine.",
+    "tip_en": "Cook with the skin until soft and chop small. Do not feed raw eggplant.",
+    "symptoms_en": "Vomiting, loose stools."
    },
    "sources": [
     {
@@ -2540,7 +4036,8 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     },
     {
      "key": "aspca_plants",
@@ -2548,9 +4045,27 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants",
-     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내"
+     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내",
+     "note_en": "Notes that any plant-based food can cause vomiting and stomach upset"
     }
-   ]
+   ],
+   "name_en": "Eggplant",
+   "aliases_en": [
+    "eggplant",
+    "aubergine",
+    "brinjal"
+   ],
+   "keywords_en": [
+    "vegetable",
+    "solanine"
+   ],
+   "photo": {
+    "file": "assets/img/foods/eggplant.webp",
+    "title": "Aubergine-Varianten.JPG",
+    "license": "CC BY-SA 3.0",
+    "artist": "Grey Geezer",
+    "page": "https://commons.wikimedia.org/wiki/File%3AAubergine-Varianten.JPG"
+   }
   },
   {
    "id": "lettuce",
@@ -2570,14 +4085,22 @@ window.MEOK_DATA = {
     "verdict": "씻어서 한두 장만.",
     "why": "수분이 많고 독성이 없어요. 다만 양이 많으면 가스가 차고, 상추쌈에 곁들인 양념은 금지입니다.",
     "tip": "잘 씻어 물기를 빼고 한두 장만 주세요. 양념이나 기름은 묻히지 마세요.",
-    "symptoms": "가스, 묽은 변."
+    "symptoms": "가스, 묽은 변.",
+    "verdict_en": "Washed, one or two leaves.",
+    "why_en": "Lettuce is watery and non-toxic. Too much causes gas, and any dressing served with lettuce wraps is off-limits.",
+    "tip_en": "Wash and drain, and give one or two leaves. Do not add seasoning or oil.",
+    "symptoms_en": "Gas, loose stools."
    },
    "cat": {
     "level": "safe",
     "verdict": "씻어서 한두 장만.",
     "why": "수분이 많고 독성이 없어요. 다만 양이 많으면 가스가 차고, 상추쌈에 곁들인 양념은 금지입니다.",
     "tip": "잘 씻어 물기를 빼고 한두 장만 주세요. 양념이나 기름은 묻히지 마세요.",
-    "symptoms": "가스, 묽은 변."
+    "symptoms": "가스, 묽은 변.",
+    "verdict_en": "Washed, one or two leaves.",
+    "why_en": "Lettuce is watery and non-toxic. Too much causes gas, and any dressing served with lettuce wraps is off-limits.",
+    "tip_en": "Wash and drain, and give one or two leaves. Do not add seasoning or oil.",
+    "symptoms_en": "Gas, loose stools."
    },
    "sources": [
     {
@@ -2586,7 +4109,8 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     },
     {
      "key": "aspca_plants",
@@ -2594,9 +4118,27 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants",
-     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내"
+     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내",
+     "note_en": "Notes that any plant-based food can cause vomiting and stomach upset"
     }
-   ]
+   ],
+   "name_en": "Lettuce",
+   "aliases_en": [
+    "lettuce",
+    "romaine",
+    "leaf lettuce"
+   ],
+   "keywords_en": [
+    "vegetable",
+    "leafy green"
+   ],
+   "photo": {
+    "file": "assets/img/foods/lettuce.webp",
+    "title": "Lettuce in a stack.jpg",
+    "license": "CC0",
+    "artist": "Jeffery Martin",
+    "page": "https://commons.wikimedia.org/wiki/File%3ALettuce_in_a_stack.jpg"
+   }
   },
   {
    "id": "perilla",
@@ -2616,14 +4158,22 @@ window.MEOK_DATA = {
     "verdict": "생잎 한 장 정도만.",
     "why": "독성은 없지만 향이 강해 위장을 자극할 수 있어요. 장아찌와 절임은 염분 때문에 금지입니다.",
     "tip": "씻어서 한 장 정도 잘게 찢어 밥이나 사료에 섞어 주세요.",
-    "symptoms": "복부 불편, 묽은 변."
+    "symptoms": "복부 불편, 묽은 변.",
+    "verdict_en": "About one fresh leaf.",
+    "why_en": "Perilla is not toxic, but its strong aroma can irritate the stomach. Pickles and salted perilla are off-limits because of the salt.",
+    "tip_en": "Wash, tear one leaf into small pieces, and mix into food.",
+    "symptoms_en": "Abdominal discomfort, loose stools."
    },
    "cat": {
     "level": "safe",
     "verdict": "생잎 한 장 정도만.",
     "why": "독성은 없지만 향이 강해 위장을 자극할 수 있어요. 장아찌와 절임은 염분 때문에 금지입니다.",
     "tip": "씻어서 한 장 정도 잘게 찢어 밥이나 사료에 섞어 주세요.",
-    "symptoms": "복부 불편, 묽은 변."
+    "symptoms": "복부 불편, 묽은 변.",
+    "verdict_en": "About one fresh leaf.",
+    "why_en": "Perilla is not toxic, but its strong aroma can irritate the stomach. Pickles and salted perilla are off-limits because of the salt.",
+    "tip_en": "Wash, tear one leaf into small pieces, and mix into food.",
+    "symptoms_en": "Abdominal discomfort, loose stools."
    },
    "sources": [
     {
@@ -2632,7 +4182,8 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     },
     {
      "key": "aspca_plants",
@@ -2640,9 +4191,28 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants",
-     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내"
+     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내",
+     "note_en": "Notes that any plant-based food can cause vomiting and stomach upset"
     }
-   ]
+   ],
+   "name_en": "Perilla Leaf",
+   "aliases_en": [
+    "perilla",
+    "perilla leaf",
+    "shiso",
+    "sesame leaf"
+   ],
+   "keywords_en": [
+    "vegetable",
+    "leafy green"
+   ],
+   "photo": {
+    "file": "assets/img/foods/perilla.webp",
+    "title": "Shiso detail.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "No machine-readable author provided. ChrisRuvolo assumed (based on copyright claims).",
+    "page": "https://commons.wikimedia.org/wiki/File%3AShiso_detail.jpg"
+   }
   },
   {
    "id": "minari",
@@ -2662,14 +4232,22 @@ window.MEOK_DATA = {
     "verdict": "데쳐서 아주 소량만.",
     "why": "독성은 크지 않지만 향과 정유 성분이 강해 위장을 자극할 수 있어요. 미나리 즙을 억지로 먹이는 것은 금지입니다.",
     "tip": "끓는 물에 데쳐 잘게 잘라 아주 소량만 주세요.",
-    "symptoms": "설사, 구토, 복부 불편."
+    "symptoms": "설사, 구토, 복부 불편.",
+    "verdict_en": "Blanched, only a tiny amount.",
+    "why_en": "Minari is not strongly toxic, but its aroma and essential oils can irritate the stomach. Do not force-feed minari juice.",
+    "tip_en": "Blanch in boiling water, chop small, and give only a tiny amount.",
+    "symptoms_en": "Diarrhea, vomiting, abdominal discomfort."
    },
    "cat": {
     "level": "caution",
     "verdict": "데쳐서 아주 소량만.",
     "why": "독성은 크지 않지만 향과 정유 성분이 강해 위장을 자극할 수 있어요. 미나리 즙을 억지로 먹이는 것은 금지입니다.",
     "tip": "끓는 물에 데쳐 잘게 잘라 아주 소량만 주세요.",
-    "symptoms": "설사, 구토, 복부 불편."
+    "symptoms": "설사, 구토, 복부 불편.",
+    "verdict_en": "Blanched, only a tiny amount.",
+    "why_en": "Minari is not strongly toxic, but its aroma and essential oils can irritate the stomach. Do not force-feed minari juice.",
+    "tip_en": "Blanch in boiling water, chop small, and give only a tiny amount.",
+    "symptoms_en": "Diarrhea, vomiting, abdominal discomfort."
    },
    "sources": [
     {
@@ -2678,7 +4256,8 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     },
     {
      "key": "aspca_plants",
@@ -2686,9 +4265,27 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants",
-     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내"
+     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내",
+     "note_en": "Notes that any plant-based food can cause vomiting and stomach upset"
     }
-   ]
+   ],
+   "name_en": "Water Dropwort (Minari)",
+   "aliases_en": [
+    "minari",
+    "water dropwort",
+    "korean water parsley"
+   ],
+   "keywords_en": [
+    "vegetable",
+    "leafy green"
+   ],
+   "photo": {
+    "file": "assets/img/foods/minari.webp",
+    "title": "Java water dropwort 20231115 054107905.jpg",
+    "license": "CC BY 4.0",
+    "artist": "Qon Kua",
+    "page": "https://commons.wikimedia.org/wiki/File%3AJava_water_dropwort_20231115_054107905.jpg"
+   }
   },
   {
    "id": "chili",
@@ -2711,14 +4308,22 @@ window.MEOK_DATA = {
     "verdict": "매운 고추는 주지 마세요.",
     "why": "캡사이신이 입과 위 점막을 강하게 자극해 심한 통증과 구토를 일으켜요. 독성보다 통증과 위장 자극이 문제입니다.",
     "tip": "고춧가루와 매운 양념이 든 음식은 모두 피하세요. 피망처럼 매운맛 없는 것만 주세요.",
-    "symptoms": "침 흘림, 구토, 설사, 복통, 눈물."
+    "symptoms": "침 흘림, 구토, 설사, 복통, 눈물.",
+    "verdict_en": "Do not give hot chili peppers.",
+    "why_en": "Capsaicin strongly irritates the mouth and stomach lining, causing intense pain and vomiting. The issue is pain and irritation rather than toxicity.",
+    "tip_en": "Avoid chili powder and any spicy dish. Offer only non-spicy peppers such as bell peppers.",
+    "symptoms_en": "Drooling, vomiting, diarrhea, abdominal pain, tearing."
    },
    "cat": {
     "level": "caution",
     "verdict": "매운 고추는 주지 마세요.",
     "why": "캡사이신이 입과 위 점막을 강하게 자극해 심한 통증과 구토를 일으켜요. 독성보다 통증과 위장 자극이 문제입니다.",
     "tip": "고춧가루와 매운 양념이 든 음식은 모두 피하세요. 피망처럼 매운맛 없는 것만 주세요.",
-    "symptoms": "침 흘림, 구토, 설사, 복통, 눈물."
+    "symptoms": "침 흘림, 구토, 설사, 복통, 눈물.",
+    "verdict_en": "Do not give hot chili peppers.",
+    "why_en": "Capsaicin strongly irritates the mouth and stomach lining, causing intense pain and vomiting. The issue is pain and irritation rather than toxicity.",
+    "tip_en": "Avoid chili powder and any spicy dish. Offer only non-spicy peppers such as bell peppers.",
+    "symptoms_en": "Drooling, vomiting, diarrhea, abdominal pain, tearing."
    },
    "sources": [
     {
@@ -2727,7 +4332,8 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     },
     {
      "key": "aspca_plants",
@@ -2735,9 +4341,28 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants",
-     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내"
+     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내",
+     "note_en": "Notes that any plant-based food can cause vomiting and stomach upset"
     }
-   ]
+   ],
+   "name_en": "Chili Pepper",
+   "aliases_en": [
+    "chili",
+    "chilli",
+    "hot pepper",
+    "red chili"
+   ],
+   "keywords_en": [
+    "spicy",
+    "capsaicin"
+   ],
+   "photo": {
+    "file": "assets/img/foods/chili.webp",
+    "title": "Man turns drying chili peppers, Turkey.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Rotadefterim",
+    "page": "https://commons.wikimedia.org/wiki/File%3AMan_turns_drying_chili_peppers%2C_Turkey.jpg"
+   }
   },
   {
    "id": "beansprout",
@@ -2757,14 +4382,22 @@ window.MEOK_DATA = {
     "verdict": "완전히 익혀서 소량.",
     "why": "생콩나물에는 사포닌과 소화 저해 성분이 있어요. 콩나물국은 염분과 양념이 문제입니다.",
     "tip": "끓는 물에 충분히 익혀 머리와 꼬리를 떼고 소량만 주세요.",
-    "symptoms": "구토, 설사, 복부 팽만."
+    "symptoms": "구토, 설사, 복부 팽만.",
+    "verdict_en": "Fully cooked, in small amounts.",
+    "why_en": "Raw soybean sprouts contain saponins and digestion inhibitors. Soybean sprout soup is a problem because of the salt and seasoning.",
+    "tip_en": "Boil thoroughly, remove the heads and tails, and give a small amount.",
+    "symptoms_en": "Vomiting, diarrhea, bloating."
    },
    "cat": {
     "level": "caution",
     "verdict": "완전히 익혀서 소량.",
     "why": "생콩나물에는 사포닌과 소화 저해 성분이 있어요. 콩나물국은 염분과 양념이 문제입니다.",
     "tip": "끓는 물에 충분히 익혀 머리와 꼬리를 떼고 소량만 주세요.",
-    "symptoms": "구토, 설사, 복부 팽만."
+    "symptoms": "구토, 설사, 복부 팽만.",
+    "verdict_en": "Fully cooked, in small amounts.",
+    "why_en": "Raw soybean sprouts contain saponins and digestion inhibitors. Soybean sprout soup is a problem because of the salt and seasoning.",
+    "tip_en": "Boil thoroughly, remove the heads and tails, and give a small amount.",
+    "symptoms_en": "Vomiting, diarrhea, bloating."
    },
    "sources": [
     {
@@ -2773,7 +4406,8 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     },
     {
      "key": "aspca_plants",
@@ -2781,9 +4415,27 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants",
-     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내"
+     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내",
+     "note_en": "Notes that any plant-based food can cause vomiting and stomach upset"
     }
-   ]
+   ],
+   "name_en": "Soybean Sprouts",
+   "aliases_en": [
+    "soybean sprouts",
+    "bean sprouts",
+    "kongnamul"
+   ],
+   "keywords_en": [
+    "vegetable",
+    "sprout"
+   ],
+   "photo": {
+    "file": "assets/img/foods/beansprout.webp",
+    "title": "Kongnamul(soybean sprouts).jpg",
+    "license": "CC0",
+    "artist": "milivanily",
+    "page": "https://commons.wikimedia.org/wiki/File%3AKongnamul%28soybean_sprouts%29.jpg"
+   }
   },
   {
    "id": "chicken_breast",
@@ -2805,14 +4457,22 @@ window.MEOK_DATA = {
     "verdict": "완전히 익혀 무염으로 소량.",
     "why": "고단백 저지방이라 간식으로 좋아요. 덜 익히면 살모넬라와 캄필로박터 위험이 있고, 양념과 뼈는 금지입니다.",
     "tip": "속까지 완전히 익히고 양념 없이 한입 크기로 주세요. 하루 사료량의 10%를 넘기지 마세요.",
-    "symptoms": "과다 섭취 시 묽은 변과 복부 팽만."
+    "symptoms": "과다 섭취 시 묽은 변과 복부 팽만.",
+    "verdict_en": "Fully cooked, unseasoned, in small amounts.",
+    "why_en": "Chicken breast is high in protein and low in fat, so it makes a good treat. Undercooking risks Salmonella and Campylobacter, and seasoning or bones are off-limits.",
+    "tip_en": "Cook all the way through and give bite-size pieces with no seasoning. Keep it under 10% of the daily diet.",
+    "symptoms_en": "Loose stools and bloating if eaten in excess."
    },
    "cat": {
     "level": "safe",
     "verdict": "완전히 익혀 무염으로 소량.",
     "why": "고단백 저지방이라 간식으로 좋아요. 덜 익히면 살모넬라와 캄필로박터 위험이 있고, 양념과 뼈는 금지입니다.",
     "tip": "속까지 완전히 익히고 양념 없이 한입 크기로 주세요. 하루 사료량의 10%를 넘기지 마세요.",
-    "symptoms": "과다 섭취 시 묽은 변과 복부 팽만."
+    "symptoms": "과다 섭취 시 묽은 변과 복부 팽만.",
+    "verdict_en": "Fully cooked, unseasoned, in small amounts.",
+    "why_en": "Chicken breast is high in protein and low in fat, so it makes a good treat. Undercooking risks Salmonella and Campylobacter, and seasoning or bones are off-limits.",
+    "tip_en": "Cook all the way through and give bite-size pieces with no seasoning. Keep it under 10% of the daily diet.",
+    "symptoms_en": "Loose stools and bloating if eaten in excess."
    },
    "sources": [
     {
@@ -2821,7 +4481,8 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     },
     {
      "key": "aspca_foods",
@@ -2829,9 +4490,28 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "생고기와 덜 익힌 고기는 살모넬라·대장균 위험이 있다고 안내"
+     "note": "생고기와 덜 익힌 고기는 살모넬라·대장균 위험이 있다고 안내",
+     "note_en": "Notes the Salmonella and E. coli risk of raw and undercooked meat"
     }
-   ]
+   ],
+   "name_en": "Chicken Breast",
+   "aliases_en": [
+    "chicken breast",
+    "chicken",
+    "boiled chicken",
+    "chicken meat"
+   ],
+   "keywords_en": [
+    "protein",
+    "lean meat"
+   ],
+   "photo": {
+    "file": "assets/img/foods/chicken_breast.webp",
+    "title": "Raw chicken slices.jpg",
+    "license": "CC0",
+    "artist": "kakyusei",
+    "page": "https://commons.wikimedia.org/wiki/File%3ARaw_chicken_slices.jpg"
+   }
   },
   {
    "id": "chicken_bone",
@@ -2854,14 +4534,22 @@ window.MEOK_DATA = {
     "verdict": "익힌 닭뼈는 절대 금지예요.",
     "why": "익힌 닭뼈는 쉽게 부러지고 파편이 날카로워 식도와 장을 뚫을 수 있어요. 생뼈도 크기와 모양에 따라 위험합니다.",
     "tip": "닭발, 닭날개, 삼계탕 뼈를 모두 치우세요. 뼈 있는 치킨은 먹인 뒤 반드시 남은 뼈를 확인하세요.",
-    "symptoms": "구토, 혈변, 복통, 무기력, 발열. 장 천공은 응급입니다."
+    "symptoms": "구토, 혈변, 복통, 무기력, 발열. 장 천공은 응급입니다.",
+    "verdict_en": "Cooked chicken bones are absolutely off-limits.",
+    "why_en": "Cooked chicken bones break easily into sharp splinters that can puncture the esophagus and intestines. Raw bones can also be dangerous depending on size and shape.",
+    "tip_en": "Clear away chicken feet, wings, and samgyetang bones. After serving bone-in chicken, always check for leftover bones.",
+    "symptoms_en": "Vomiting, bloody stool, abdominal pain, lethargy, fever. An intestinal puncture is an emergency."
    },
    "cat": {
     "level": "danger",
     "verdict": "익힌 닭뼈는 절대 금지예요.",
     "why": "익힌 닭뼈는 쉽게 부러지고 파편이 날카로워 식도와 장을 뚫을 수 있어요. 생뼈도 크기와 모양에 따라 위험합니다.",
     "tip": "닭발, 닭날개, 삼계탕 뼈를 모두 치우세요. 뼈 있는 치킨은 먹인 뒤 반드시 남은 뼈를 확인하세요.",
-    "symptoms": "구토, 혈변, 복통, 무기력, 발열. 장 천공은 응급입니다."
+    "symptoms": "구토, 혈변, 복통, 무기력, 발열. 장 천공은 응급입니다.",
+    "verdict_en": "Cooked chicken bones are absolutely off-limits.",
+    "why_en": "Cooked chicken bones break easily into sharp splinters that can puncture the esophagus and intestines. Raw bones can also be dangerous depending on size and shape.",
+    "tip_en": "Clear away chicken feet, wings, and samgyetang bones. After serving bone-in chicken, always check for leftover bones.",
+    "symptoms_en": "Vomiting, bloody stool, abdominal pain, lethargy, fever. An intestinal puncture is an emergency."
    },
    "sources": [
     {
@@ -2870,7 +4558,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "뼈는 소화기 손상과 폐색을 일으킬 수 있다고 명시"
+     "note": "뼈는 소화기 손상과 폐색을 일으킬 수 있다고 명시",
+     "note_en": "States that bones can cause digestive injury and obstruction"
     },
     {
      "key": "akc_human_foods",
@@ -2878,9 +4567,29 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "People Foods Dogs Can and Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/human-foods-dogs-can-and-cant-eat/",
-     "note": "익힌 가금류 뼈는 절대 주지 말라고 안내"
+     "note": "익힌 가금류 뼈는 절대 주지 말라고 안내",
+     "note_en": "Says cooked poultry bones should never be given"
     }
-   ]
+   ],
+   "name_en": "Chicken Bone",
+   "aliases_en": [
+    "chicken bone",
+    "chicken bones",
+    "chicken wing bone",
+    "drumstick bone"
+   ],
+   "keywords_en": [
+    "bone",
+    "splinter",
+    "choking"
+   ],
+   "photo": {
+    "file": "assets/img/foods/chicken_bone.webp",
+    "title": "Fried chicken bones (409220449).jpg",
+    "license": "CC BY 2.0",
+    "artist": "istolethetv from Hong Kong, China",
+    "page": "https://commons.wikimedia.org/wiki/File%3AFried_chicken_bones_%28409220449%29.jpg"
+   }
   },
   {
    "id": "beef",
@@ -2901,14 +4610,22 @@ window.MEOK_DATA = {
     "verdict": "기름과 양념을 빼고 익혀서.",
     "why": "잘 익힌 살코기는 단백질과 철분이 풍부해요. 기름진 부위와 양념은 췌장과 위장에 부담이 됩니다.",
     "tip": "기름과 힘줄을 제거하고 완전히 익혀 한입 크기로 주세요. 불고기 양념은 금지예요.",
-    "symptoms": "과다 섭취 시 설사, 구토."
+    "symptoms": "과다 섭취 시 설사, 구토.",
+    "verdict_en": "Trimmed of fat and seasoning, cooked.",
+    "why_en": "Well-cooked lean beef is rich in protein and iron. Fatty cuts and seasoning burden the pancreas and stomach.",
+    "tip_en": "Remove fat and sinew, cook completely, and cut into bite-size pieces. Bulgogi marinade is off-limits.",
+    "symptoms_en": "Diarrhea, vomiting if eaten in excess."
    },
    "cat": {
     "level": "safe",
     "verdict": "기름과 양념을 빼고 익혀서.",
     "why": "잘 익힌 살코기는 단백질과 철분이 풍부해요. 기름진 부위와 양념은 췌장과 위장에 부담이 됩니다.",
     "tip": "기름과 힘줄을 제거하고 완전히 익혀 한입 크기로 주세요. 불고기 양념은 금지예요.",
-    "symptoms": "과다 섭취 시 설사, 구토."
+    "symptoms": "과다 섭취 시 설사, 구토.",
+    "verdict_en": "Trimmed of fat and seasoning, cooked.",
+    "why_en": "Well-cooked lean beef is rich in protein and iron. Fatty cuts and seasoning burden the pancreas and stomach.",
+    "tip_en": "Remove fat and sinew, cook completely, and cut into bite-size pieces. Bulgogi marinade is off-limits.",
+    "symptoms_en": "Diarrhea, vomiting if eaten in excess."
    },
    "sources": [
     {
@@ -2917,7 +4634,8 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     },
     {
      "key": "aspca_foods",
@@ -2925,9 +4643,28 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "생고기·덜 익힌 고기의 세균 위험을 경고"
+     "note": "생고기·덜 익힌 고기의 세균 위험을 경고",
+     "note_en": "Warns about the bacterial risk of raw and undercooked meat"
     }
-   ]
+   ],
+   "name_en": "Beef",
+   "aliases_en": [
+    "beef",
+    "steak",
+    "lean beef",
+    "boiled beef"
+   ],
+   "keywords_en": [
+    "protein",
+    "iron"
+   ],
+   "photo": {
+    "file": "assets/img/foods/beef.webp",
+    "title": "Raw beef steak, 2011.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Jellaluna",
+    "page": "https://commons.wikimedia.org/wiki/File%3ARaw_beef_steak%2C_2011.jpg"
+   }
   },
   {
    "id": "pork",
@@ -2948,14 +4685,22 @@ window.MEOK_DATA = {
     "verdict": "기름을 빼고 완전히 익혀서.",
     "why": "잘 익힌 살코기는 괜찮아요. 덜 익은 돼지고기는 세균 위험이 있고, 기름진 부위는 췌장염을 부를 수 있어요.",
     "tip": "기름기와 뼈를 제거하고 속까지 익혀 소량만 주세요.",
-    "symptoms": "과다 섭취 시 설사, 구토, 복통."
+    "symptoms": "과다 섭취 시 설사, 구토, 복통.",
+    "verdict_en": "Fat trimmed, fully cooked.",
+    "why_en": "Well-cooked lean pork is fine. Undercooked pork carries a bacterial risk, and fatty cuts can trigger pancreatitis.",
+    "tip_en": "Remove fat and bone, cook through, and give only a small amount.",
+    "symptoms_en": "Diarrhea, vomiting, abdominal pain if eaten in excess."
    },
    "cat": {
     "level": "safe",
     "verdict": "기름을 빼고 완전히 익혀서.",
     "why": "잘 익힌 살코기는 괜찮아요. 덜 익은 돼지고기는 세균 위험이 있고, 기름진 부위는 췌장염을 부를 수 있어요.",
     "tip": "기름기와 뼈를 제거하고 속까지 익혀 소량만 주세요.",
-    "symptoms": "과다 섭취 시 설사, 구토, 복통."
+    "symptoms": "과다 섭취 시 설사, 구토, 복통.",
+    "verdict_en": "Fat trimmed, fully cooked.",
+    "why_en": "Well-cooked lean pork is fine. Undercooked pork carries a bacterial risk, and fatty cuts can trigger pancreatitis.",
+    "tip_en": "Remove fat and bone, cook through, and give only a small amount.",
+    "symptoms_en": "Diarrhea, vomiting, abdominal pain if eaten in excess."
    },
    "sources": [
     {
@@ -2964,7 +4709,8 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "People Foods Dogs Can and Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/human-foods-dogs-can-and-cant-eat/",
-     "note": "돼지고기는 완전히 익혀 지방과 뼈를 제거하고 소량만 주라고 안내"
+     "note": "돼지고기는 완전히 익혀 지방과 뼈를 제거하고 소량만 주라고 안내",
+     "note_en": "Says pork should be fully cooked with fat and bone removed, in small amounts"
     },
     {
      "key": "wsava",
@@ -2972,9 +4718,26 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Pork",
+   "aliases_en": [
+    "pork",
+    "pork loin",
+    "lean pork"
+   ],
+   "keywords_en": [
+    "protein"
+   ],
+   "photo": {
+    "file": "assets/img/foods/pork.webp",
+    "title": "HK food ingredient red meat frozen pork chop raw butt steak October 2021 SS2 011.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Presixlla MOON",
+    "page": "https://commons.wikimedia.org/wiki/File%3AHK_food_ingredient_red_meat_frozen_pork_chop_raw_butt_steak_October_2021_SS2_011.jpg"
+   }
   },
   {
    "id": "pork_belly",
@@ -2994,14 +4757,22 @@ window.MEOK_DATA = {
     "verdict": "기름 때문에 주지 않는 게 좋아요.",
     "why": "지방이 매우 많아 췌장염과 비만 위험을 높여요. 구이 양념과 소금도 문제입니다.",
     "tip": "굽기 전 기름을 제거한 살코기 부분만 아주 소량, 양념 없이 주세요.",
-    "symptoms": "구토, 설사, 복통, 무기력(췌장염)."
+    "symptoms": "구토, 설사, 복통, 무기력(췌장염).",
+    "verdict_en": "Better not - it is far too fatty.",
+    "why_en": "Pork belly is extremely high in fat, which raises the risk of pancreatitis and obesity. Grilling marinade and salt are problems too.",
+    "tip_en": "At most a tiny piece of the lean part with the fat removed before cooking, and no seasoning.",
+    "symptoms_en": "Vomiting, diarrhea, abdominal pain, lethargy (pancreatitis)."
    },
    "cat": {
     "level": "caution",
     "verdict": "기름 때문에 주지 않는 게 좋아요.",
     "why": "지방이 매우 많아 췌장염과 비만 위험을 높여요. 구이 양념과 소금도 문제입니다.",
     "tip": "굽기 전 기름을 제거한 살코기 부분만 아주 소량, 양념 없이 주세요.",
-    "symptoms": "구토, 설사, 복통, 무기력(췌장염)."
+    "symptoms": "구토, 설사, 복통, 무기력(췌장염).",
+    "verdict_en": "Better not - it is far too fatty.",
+    "why_en": "Pork belly is extremely high in fat, which raises the risk of pancreatitis and obesity. Grilling marinade and salt are problems too.",
+    "tip_en": "At most a tiny piece of the lean part with the fat removed before cooking, and no seasoning.",
+    "symptoms_en": "Vomiting, diarrhea, abdominal pain, lethargy (pancreatitis)."
    },
    "sources": [
     {
@@ -3010,7 +4781,8 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "People Foods Dogs Can and Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/human-foods-dogs-can-and-cant-eat/",
-     "note": "고지방 부위는 췌장염 위험이 있어 피하라고 안내"
+     "note": "고지방 부위는 췌장염 위험이 있어 피하라고 안내",
+     "note_en": "Says high-fat cuts should be avoided because of the pancreatitis risk"
     },
     {
      "key": "aspca_foods",
@@ -3018,9 +4790,27 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "지방이 많은 음식은 췌장염을 일으킬 수 있다고 안내"
+     "note": "지방이 많은 음식은 췌장염을 일으킬 수 있다고 안내",
+     "note_en": "Notes that fatty food can cause pancreatitis"
     }
-   ]
+   ],
+   "name_en": "Pork Belly (Samgyeopsal)",
+   "aliases_en": [
+    "pork belly",
+    "samgyeopsal",
+    "grilled pork belly"
+   ],
+   "keywords_en": [
+    "fat",
+    "pancreatitis"
+   ],
+   "photo": {
+    "file": "assets/img/foods/pork_belly.webp",
+    "title": "Schweinebauch-2.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Rainer Zenz",
+    "page": "https://commons.wikimedia.org/wiki/File%3ASchweinebauch-2.jpg"
+   }
   },
   {
    "id": "ham",
@@ -3042,14 +4832,22 @@ window.MEOK_DATA = {
     "verdict": "가공육은 권하지 않아요.",
     "why": "나트륨과 아질산염, 첨가물이 많아요. 특히 소시지는 통째로 주면 질식 위험이 큽니다.",
     "tip": "데쳐서 염분을 빼고 아주 작게 잘라 소량만 주세요. 자주 주지 마세요.",
-    "symptoms": "구토, 설사, 갈증, 복부 불편."
+    "symptoms": "구토, 설사, 갈증, 복부 불편.",
+    "verdict_en": "Processed meat is not recommended.",
+    "why_en": "Ham and sausage are high in sodium, nitrites, and additives. Sausages in particular are a serious choking hazard if given whole.",
+    "tip_en": "If you must, blanch to reduce the salt, chop very small, and give only a little. Do not make it a habit.",
+    "symptoms_en": "Vomiting, diarrhea, thirst, abdominal discomfort."
    },
    "cat": {
     "level": "caution",
     "verdict": "가공육은 권하지 않아요.",
     "why": "나트륨과 아질산염, 첨가물이 많아요. 특히 소시지는 통째로 주면 질식 위험이 큽니다.",
     "tip": "데쳐서 염분을 빼고 아주 작게 잘라 소량만 주세요. 자주 주지 마세요.",
-    "symptoms": "구토, 설사, 갈증, 복부 불편."
+    "symptoms": "구토, 설사, 갈증, 복부 불편.",
+    "verdict_en": "Processed meat is not recommended.",
+    "why_en": "Ham and sausage are high in sodium, nitrites, and additives. Sausages in particular are a serious choking hazard if given whole.",
+    "tip_en": "If you must, blanch to reduce the salt, chop very small, and give only a little. Do not make it a habit.",
+    "symptoms_en": "Vomiting, diarrhea, thirst, abdominal discomfort."
    },
    "sources": [
     {
@@ -3058,7 +4856,8 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "People Foods Dogs Can and Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/human-foods-dogs-can-and-cant-eat/",
-     "note": "햄은 독성은 아니나 지방과 나트륨이 높다고 안내"
+     "note": "햄은 독성은 아니나 지방과 나트륨이 높다고 안내",
+     "note_en": "Says ham is not toxic but is high in fat and sodium"
     },
     {
      "key": "aspca_foods",
@@ -3066,9 +4865,29 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "소금 과다 섭취의 위험을 경고"
+     "note": "소금 과다 섭취의 위험을 경고",
+     "note_en": "Warns about the risks of too much salt"
     }
-   ]
+   ],
+   "name_en": "Ham & Sausage",
+   "aliases_en": [
+    "ham",
+    "sausage",
+    "deli meat",
+    "processed meat"
+   ],
+   "keywords_en": [
+    "processed",
+    "sodium",
+    "nitrite"
+   ],
+   "photo": {
+    "file": "assets/img/foods/ham.webp",
+    "title": "Sliced cooked ham.jpg",
+    "license": "CC BY 4.0",
+    "artist": "Anna.Massini",
+    "page": "https://commons.wikimedia.org/wiki/File%3ASliced_cooked_ham.jpg"
+   }
   },
   {
    "id": "bacon",
@@ -3087,14 +4906,22 @@ window.MEOK_DATA = {
     "verdict": "염분과 지방이 너무 많아요.",
     "why": "짠맛과 지방이 강해 나트륨 섭취와 췌장 부담을 높여요. 바삭하게 구운 베이컨은 파편처럼 부서져 자극적입니다.",
     "tip": "주지 않는 편이 좋아요. 불가피하면 물에 데쳐 기름과 염분을 빼고 아주 소량만.",
-    "symptoms": "구토, 설사, 갈증, 복통."
+    "symptoms": "구토, 설사, 갈증, 복통.",
+    "verdict_en": "Far too much salt and fat.",
+    "why_en": "Bacon is very salty and fatty, which increases sodium intake and burdens the pancreas. Crisply fried bacon also breaks into sharp, irritating fragments.",
+    "tip_en": "Best not to feed it. If unavoidable, blanch to remove fat and salt and give only a tiny amount.",
+    "symptoms_en": "Vomiting, diarrhea, thirst, abdominal pain."
    },
    "cat": {
     "level": "caution",
     "verdict": "염분과 지방이 너무 많아요.",
     "why": "짠맛과 지방이 강해 나트륨 섭취와 췌장 부담을 높여요. 바삭하게 구운 베이컨은 파편처럼 부서져 자극적입니다.",
     "tip": "주지 않는 편이 좋아요. 불가피하면 물에 데쳐 기름과 염분을 빼고 아주 소량만.",
-    "symptoms": "구토, 설사, 갈증, 복통."
+    "symptoms": "구토, 설사, 갈증, 복통.",
+    "verdict_en": "Far too much salt and fat.",
+    "why_en": "Bacon is very salty and fatty, which increases sodium intake and burdens the pancreas. Crisply fried bacon also breaks into sharp, irritating fragments.",
+    "tip_en": "Best not to feed it. If unavoidable, blanch to remove fat and salt and give only a tiny amount.",
+    "symptoms_en": "Vomiting, diarrhea, thirst, abdominal pain."
    },
    "sources": [
     {
@@ -3103,7 +4930,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "소금과 지방 과다 섭취를 경고"
+     "note": "소금과 지방 과다 섭취를 경고",
+     "note_en": "Warns about excessive salt and fat intake"
     },
     {
      "key": "merck_salt",
@@ -3111,9 +4939,27 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Salt Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/salt-toxicosis/salt-toxicosis-in-animals",
-     "note": "소금(나트륨) 과다 섭취가 구토·경련·사망으로 이어질 수 있다고 정리"
+     "note": "소금(나트륨) 과다 섭취가 구토·경련·사망으로 이어질 수 있다고 정리",
+     "note_en": "Notes that too much salt (sodium) can lead to vomiting, seizures, and death"
     }
-   ]
+   ],
+   "name_en": "Bacon",
+   "aliases_en": [
+    "bacon",
+    "bacon strips"
+   ],
+   "keywords_en": [
+    "fat",
+    "sodium",
+    "processed"
+   ],
+   "photo": {
+    "file": "assets/img/foods/bacon.webp",
+    "title": "Close-up of the piled slices of raw bacon.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Shixart1985",
+    "page": "https://commons.wikimedia.org/wiki/File%3AClose-up_of_the_piled_slices_of_raw_bacon.jpg"
+   }
   },
   {
    "id": "salmon",
@@ -3134,14 +4980,22 @@ window.MEOK_DATA = {
     "verdict": "완전히 익혀 가시를 빼고.",
     "why": "오메가3가 많고 단백질이 풍부해요. 생연어는 기생충과 세균 위험이 있어 금지입니다.",
     "tip": "속까지 익히고 가시와 껍질을 제거해 잘게 찢어 주세요. 훈제연어는 염분이 높아요.",
-    "symptoms": "과다 섭취 시 묽은 변. 생연어를 먹으면 구토와 설사."
+    "symptoms": "과다 섭취 시 묽은 변. 생연어를 먹으면 구토와 설사.",
+    "verdict_en": "Fully cooked, with the bones removed.",
+    "why_en": "Salmon is rich in omega-3 and protein. Raw salmon carries parasite and bacterial risks, so it is off-limits.",
+    "tip_en": "Cook through, remove bones and skin, and flake small. Smoked salmon is high in salt.",
+    "symptoms_en": "Loose stools if eaten in excess. Raw salmon can cause vomiting and diarrhea."
    },
    "cat": {
     "level": "safe",
     "verdict": "완전히 익혀 가시를 빼고.",
     "why": "오메가3가 많고 단백질이 풍부해요. 생연어는 기생충과 세균 위험이 있어 금지입니다.",
     "tip": "속까지 익히고 가시와 껍질을 제거해 잘게 찢어 주세요. 훈제연어는 염분이 높아요.",
-    "symptoms": "과다 섭취 시 묽은 변. 생연어를 먹으면 구토와 설사."
+    "symptoms": "과다 섭취 시 묽은 변. 생연어를 먹으면 구토와 설사.",
+    "verdict_en": "Fully cooked, with the bones removed.",
+    "why_en": "Salmon is rich in omega-3 and protein. Raw salmon carries parasite and bacterial risks, so it is off-limits.",
+    "tip_en": "Cook through, remove bones and skin, and flake small. Smoked salmon is high in salt.",
+    "symptoms_en": "Loose stools if eaten in excess. Raw salmon can cause vomiting and diarrhea."
    },
    "sources": [
     {
@@ -3150,7 +5004,8 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "People Foods Dogs Can and Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/human-foods-dogs-can-and-cant-eat/",
-     "note": "완전히 익히고 뼈를 제거한 연어만 주라고 안내"
+     "note": "완전히 익히고 뼈를 제거한 연어만 주라고 안내",
+     "note_en": "Says only fully cooked salmon with the bones removed should be given"
     },
     {
      "key": "aspca_foods",
@@ -3158,9 +5013,28 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "생선 생식은 기생충과 세균 위험이 있다고 안내"
+     "note": "생선 생식은 기생충과 세균 위험이 있다고 안내",
+     "note_en": "Notes the parasite and bacterial risk of raw fish"
     }
-   ]
+   ],
+   "name_en": "Salmon",
+   "aliases_en": [
+    "salmon",
+    "salmon fillet",
+    "cooked salmon"
+   ],
+   "keywords_en": [
+    "fish",
+    "omega-3",
+    "protein"
+   ],
+   "photo": {
+    "file": "assets/img/foods/salmon.webp",
+    "title": "Raw salmon fillets.jpg",
+    "license": "CC0",
+    "artist": "FULVIO_TOGNON",
+    "page": "https://commons.wikimedia.org/wiki/File%3ARaw_salmon_fillets.jpg"
+   }
   },
   {
    "id": "mackerel",
@@ -3180,14 +5054,22 @@ window.MEOK_DATA = {
     "verdict": "익혀서 가시를 빼고 소량.",
     "why": "오메가3가 풍부하지만 지방이 많아 많이 주면 설사와 흑색변이 나올 수 있어요. 가시가 단단해 위험합니다.",
     "tip": "완전히 익혀 살만 발라 소량 주세요. 매일 급여하지 마세요.",
-    "symptoms": "묽은 변, 흑색변, 구토(가시)."
+    "symptoms": "묽은 변, 흑색변, 구토(가시).",
+    "verdict_en": "Cooked, deboned, in small amounts.",
+    "why_en": "Mackerel is rich in omega-3 but also high in fat, so too much can cause diarrhea and dark stools. The bones are hard and dangerous.",
+    "tip_en": "Cook completely, flake only the flesh, and give a small amount. Do not feed it every day.",
+    "symptoms_en": "Loose stools, dark stools, vomiting (bones)."
    },
    "cat": {
     "level": "safe",
     "verdict": "익혀서 가시를 빼고 소량.",
     "why": "오메가3가 풍부하지만 지방이 많아 많이 주면 설사와 흑색변이 나올 수 있어요. 가시가 단단해 위험합니다.",
     "tip": "완전히 익혀 살만 발라 소량 주세요. 매일 급여하지 마세요.",
-    "symptoms": "묽은 변, 흑색변, 구토(가시)."
+    "symptoms": "묽은 변, 흑색변, 구토(가시).",
+    "verdict_en": "Cooked, deboned, in small amounts.",
+    "why_en": "Mackerel is rich in omega-3 but also high in fat, so too much can cause diarrhea and dark stools. The bones are hard and dangerous.",
+    "tip_en": "Cook completely, flake only the flesh, and give a small amount. Do not feed it every day.",
+    "symptoms_en": "Loose stools, dark stools, vomiting (bones)."
    },
    "sources": [
     {
@@ -3196,7 +5078,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "생선 생식의 기생충·세균 위험을 경고"
+     "note": "생선 생식의 기생충·세균 위험을 경고",
+     "note_en": "Warns about the parasite and bacterial risk of raw fish"
     },
     {
      "key": "wsava",
@@ -3204,9 +5087,27 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Mackerel",
+   "aliases_en": [
+    "mackerel",
+    "chub mackerel",
+    "grilled mackerel"
+   ],
+   "keywords_en": [
+    "fish",
+    "omega-3"
+   ],
+   "photo": {
+    "file": "assets/img/foods/mackerel.webp",
+    "title": "Atlantic mackerel (Scomber scombrus).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Petar Milošević",
+    "page": "https://commons.wikimedia.org/wiki/File%3AAtlantic_mackerel_%28Scomber_scombrus%29.jpg"
+   }
   },
   {
    "id": "tuna_can",
@@ -3227,14 +5128,22 @@ window.MEOK_DATA = {
     "verdict": "물에 헹궈 아주 소량만.",
     "why": "기름과 염분, 수은이 문제예요. 참치만 계속 먹이면 영양 불균형이 생깁니다.",
     "tip": "기름을 뺀 참치를 물에 헹궈 간식으로 아주 조금만, 자주 주지 마세요.",
-    "symptoms": "설사, 구토, 갈증."
+    "symptoms": "설사, 구토, 갈증.",
+    "verdict_en": "Rinse it and give only a tiny amount.",
+    "why_en": "The problems are oil, salt, and mercury. Feeding only tuna causes nutritional imbalance.",
+    "tip_en": "Drain the oil, rinse in water, and give a very small amount as an occasional treat. Do not make it routine.",
+    "symptoms_en": "Diarrhea, vomiting, thirst."
    },
    "cat": {
     "level": "caution",
     "verdict": "간식으로 아주 가끔만.",
     "why": "고양이가 참치캔만 먹으면 타우린과 비타민E가 부족해 심장과 눈에 문제가 생길 수 있어요. 수은 축적과 염분도 신경 써야 합니다.",
     "tip": "물에 헹군 살코기만 주 1~2회 이하로 주고, 주식은 반드시 고양이 사료로 채우세요.",
-    "symptoms": "설사, 구토, 식욕 저하. 장기간 편식 시 영양 불균형."
+    "symptoms": "설사, 구토, 식욕 저하. 장기간 편식 시 영양 불균형.",
+    "verdict_en": "Only very occasionally, as a treat.",
+    "why_en": "A cat fed only canned tuna can become deficient in taurine and vitamin E, leading to heart and eye problems. Mercury accumulation and salt also matter.",
+    "tip_en": "Give rinsed flaked tuna no more than once or twice a week, and always keep cat food as the main diet.",
+    "symptoms_en": "Diarrhea, vomiting, poor appetite. Nutritional imbalance with long-term selective feeding."
    },
    "sources": [
     {
@@ -3243,7 +5152,8 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "People Foods Dogs Can and Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/human-foods-dogs-can-and-cant-eat/",
-     "note": "참치는 익힌 것만 소량, 수은이 축적되는 종은 피하라고 안내"
+     "note": "참치는 익힌 것만 소량, 수은이 축적되는 종은 피하라고 안내",
+     "note_en": "Says tuna should be cooked and given only in small amounts, avoiding high-mercury species"
     },
     {
      "key": "wsava",
@@ -3251,9 +5161,28 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Canned Tuna",
+   "aliases_en": [
+    "canned tuna",
+    "tuna can",
+    "tuna"
+   ],
+   "keywords_en": [
+    "fish",
+    "sodium",
+    "mercury"
+   ],
+   "photo": {
+    "file": "assets/img/foods/tuna_can.webp",
+    "title": "Pirkka Sweet Chili canned tuna.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "JIP",
+    "page": "https://commons.wikimedia.org/wiki/File%3APirkka_Sweet_Chili_canned_tuna.jpg"
+   }
   },
   {
    "id": "squid",
@@ -3274,14 +5203,22 @@ window.MEOK_DATA = {
     "verdict": "말린 오징어는 금지예요.",
     "why": "질겨서 소화가 어렵고 목에 걸릴 수 있어요. 말린 오징어와 진미채는 염분과 당분이 많습니다.",
     "tip": "익혀서 아주 잘게 썰어 소량만 주세요. 말린 오징어는 절대 주지 마세요.",
-    "symptoms": "구토, 소화 불량, 질식."
+    "symptoms": "구토, 소화 불량, 질식.",
+    "verdict_en": "Dried squid is off-limits.",
+    "why_en": "Squid is tough and hard to digest and can lodge in the throat. Dried squid and shredded squid snacks are high in salt and sugar.",
+    "tip_en": "Cook and chop very small, and give only a little. Never give dried squid.",
+    "symptoms_en": "Vomiting, indigestion, choking."
    },
    "cat": {
     "level": "caution",
     "verdict": "말린 오징어는 금지예요.",
     "why": "질겨서 소화가 어렵고 목에 걸릴 수 있어요. 말린 오징어와 진미채는 염분과 당분이 많습니다.",
     "tip": "익혀서 아주 잘게 썰어 소량만 주세요. 말린 오징어는 절대 주지 마세요.",
-    "symptoms": "구토, 소화 불량, 질식."
+    "symptoms": "구토, 소화 불량, 질식.",
+    "verdict_en": "Dried squid is off-limits.",
+    "why_en": "Squid is tough and hard to digest and can lodge in the throat. Dried squid and shredded squid snacks are high in salt and sugar.",
+    "tip_en": "Cook and chop very small, and give only a little. Never give dried squid.",
+    "symptoms_en": "Vomiting, indigestion, choking."
    },
    "sources": [
     {
@@ -3290,7 +5227,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "생 해산물 생식의 세균 위험을 경고"
+     "note": "생 해산물 생식의 세균 위험을 경고",
+     "note_en": "Warns about the bacterial risk of eating raw seafood"
     },
     {
      "key": "wsava",
@@ -3298,9 +5236,27 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Squid",
+   "aliases_en": [
+    "squid",
+    "dried squid",
+    "calamari"
+   ],
+   "keywords_en": [
+    "seafood",
+    "chewy"
+   ],
+   "photo": {
+    "file": "assets/img/foods/squid.webp",
+    "title": "Loligo vulgaris.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Hans Hillewaert",
+    "page": "https://commons.wikimedia.org/wiki/File%3ALoligo_vulgaris.jpg"
+   }
   },
   {
    "id": "shrimp",
@@ -3320,14 +5276,22 @@ window.MEOK_DATA = {
     "verdict": "껍질을 벗기고 완전히 익혀서.",
     "why": "새우살은 단백질이 많고 독성이 없어요. 껍질과 머리, 꼬리는 질식과 소화 장애를 일으킵니다.",
     "tip": "껍질과 머리, 꼬리를 완전히 제거하고 속까지 익혀 잘게 잘라 주세요.",
-    "symptoms": "껍질을 먹으면 구토. 과다 섭취 시 설사."
+    "symptoms": "껍질을 먹으면 구토. 과다 섭취 시 설사.",
+    "verdict_en": "Peeled and fully cooked.",
+    "why_en": "Shrimp meat is high in protein and not toxic. The shell, head, and tail cause choking and digestive problems.",
+    "tip_en": "Remove the shell, head, and tail completely, cook through, and chop small.",
+    "symptoms_en": "Vomiting if the shell is eaten. Diarrhea if eaten in excess."
    },
    "cat": {
     "level": "safe",
     "verdict": "껍질을 벗기고 완전히 익혀서.",
     "why": "새우살은 단백질이 많고 독성이 없어요. 껍질과 머리, 꼬리는 질식과 소화 장애를 일으킵니다.",
     "tip": "껍질과 머리, 꼬리를 완전히 제거하고 속까지 익혀 잘게 잘라 주세요.",
-    "symptoms": "껍질을 먹으면 구토. 과다 섭취 시 설사."
+    "symptoms": "껍질을 먹으면 구토. 과다 섭취 시 설사.",
+    "verdict_en": "Peeled and fully cooked.",
+    "why_en": "Shrimp meat is high in protein and not toxic. The shell, head, and tail cause choking and digestive problems.",
+    "tip_en": "Remove the shell, head, and tail completely, cook through, and chop small.",
+    "symptoms_en": "Vomiting if the shell is eaten. Diarrhea if eaten in excess."
    },
    "sources": [
     {
@@ -3336,7 +5300,8 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "People Foods Dogs Can and Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/human-foods-dogs-can-and-cant-eat/",
-     "note": "새우는 완전히 익혀 껍질·머리·꼬리를 제거하라고 안내"
+     "note": "새우는 완전히 익혀 껍질·머리·꼬리를 제거하라고 안내",
+     "note_en": "Says shrimp should be fully cooked with shell, head, and tail removed"
     },
     {
      "key": "wsava",
@@ -3344,9 +5309,27 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Shrimp",
+   "aliases_en": [
+    "shrimp",
+    "prawn",
+    "prawns"
+   ],
+   "keywords_en": [
+    "seafood",
+    "protein"
+   ],
+   "photo": {
+    "file": "assets/img/foods/shrimp.webp",
+    "title": "Raw Shrimp on Plate 1 2017-01-22.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "F ASTILY",
+    "page": "https://commons.wikimedia.org/wiki/File%3ARaw_Shrimp_on_Plate_1_2017-01-22.jpg"
+   }
   },
   {
    "id": "crab",
@@ -3367,14 +5350,22 @@ window.MEOK_DATA = {
     "verdict": "껍질을 완전히 제거한 살만.",
     "why": "게 껍질은 날카로워 입과 장을 다칠 수 있어요. 살은 익혀서 소량만 주세요.",
     "tip": "껍질을 완전히 제거하고 속까지 익힌 살만 아주 조금 주세요. 양념된 게장은 금지예요.",
-    "symptoms": "구토, 설사, 입 안 상처."
+    "symptoms": "구토, 설사, 입 안 상처.",
+    "verdict_en": "Only the meat, with the shell completely removed.",
+    "why_en": "Crab shell is sharp and can injure the mouth and intestines. The meat should be cooked and given in small amounts.",
+    "tip_en": "Remove all shell and give a very small amount of cooked meat. Seasoned crab (gejang) is off-limits.",
+    "symptoms_en": "Vomiting, diarrhea, mouth injuries."
    },
    "cat": {
     "level": "caution",
     "verdict": "껍질을 완전히 제거한 살만.",
     "why": "게 껍질은 날카로워 입과 장을 다칠 수 있어요. 살은 익혀서 소량만 주세요.",
     "tip": "껍질을 완전히 제거하고 속까지 익힌 살만 아주 조금 주세요. 양념된 게장은 금지예요.",
-    "symptoms": "구토, 설사, 입 안 상처."
+    "symptoms": "구토, 설사, 입 안 상처.",
+    "verdict_en": "Only the meat, with the shell completely removed.",
+    "why_en": "Crab shell is sharp and can injure the mouth and intestines. The meat should be cooked and given in small amounts.",
+    "tip_en": "Remove all shell and give a very small amount of cooked meat. Seasoned crab (gejang) is off-limits.",
+    "symptoms_en": "Vomiting, diarrhea, mouth injuries."
    },
    "sources": [
     {
@@ -3383,7 +5374,8 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     },
     {
      "key": "aspca_foods",
@@ -3391,9 +5383,27 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "생 해산물의 세균 위험을 경고"
+     "note": "생 해산물의 세균 위험을 경고",
+     "note_en": "Warns about the bacterial risk of raw seafood"
     }
-   ]
+   ],
+   "name_en": "Crab",
+   "aliases_en": [
+    "crab",
+    "crab meat",
+    "blue crab"
+   ],
+   "keywords_en": [
+    "seafood",
+    "shell"
+   ],
+   "photo": {
+    "file": "assets/img/foods/crab.webp",
+    "title": "Baked Whole Dungeness Crab (13328993305).jpg",
+    "license": "CC BY 2.0",
+    "artist": "Prayitno / Thank you for (12 millions +) view from Los Angeles, USA",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABaked_Whole_Dungeness_Crab_%2813328993305%29.jpg"
+   }
   },
   {
    "id": "shellfish",
@@ -3414,14 +5424,22 @@ window.MEOK_DATA = {
     "verdict": "완전히 익힌 살만 아주 소량.",
     "why": "패류는 익히지 않으면 세균과 패류 독소 위험이 있어요. 염분도 높습니다.",
     "tip": "껍질을 제거하고 속까지 완전히 익힌 살만 아주 소량 주세요. 조갯국은 염분 때문에 금지예요.",
-    "symptoms": "구토, 설사, 복통."
+    "symptoms": "구토, 설사, 복통.",
+    "verdict_en": "Only fully cooked meat, in very small amounts.",
+    "why_en": "Uncooked shellfish carries bacterial and shellfish toxin risks. They are also high in salt.",
+    "tip_en": "Remove the shell and give only a very small amount of fully cooked meat. Clam soup is off-limits because of the salt.",
+    "symptoms_en": "Vomiting, diarrhea, abdominal pain."
    },
    "cat": {
     "level": "caution",
     "verdict": "완전히 익힌 살만 아주 소량.",
     "why": "패류는 익히지 않으면 세균과 패류 독소 위험이 있어요. 염분도 높습니다.",
     "tip": "껍질을 제거하고 속까지 완전히 익힌 살만 아주 소량 주세요. 조갯국은 염분 때문에 금지예요.",
-    "symptoms": "구토, 설사, 복통."
+    "symptoms": "구토, 설사, 복통.",
+    "verdict_en": "Only fully cooked meat, in very small amounts.",
+    "why_en": "Uncooked shellfish carries bacterial and shellfish toxin risks. They are also high in salt.",
+    "tip_en": "Remove the shell and give only a very small amount of fully cooked meat. Clam soup is off-limits because of the salt.",
+    "symptoms_en": "Vomiting, diarrhea, abdominal pain."
    },
    "sources": [
     {
@@ -3430,7 +5448,8 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     },
     {
      "key": "aspca_foods",
@@ -3438,9 +5457,29 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "생 해산물의 세균 위험을 경고"
+     "note": "생 해산물의 세균 위험을 경고",
+     "note_en": "Warns about the bacterial risk of raw seafood"
     }
-   ]
+   ],
+   "name_en": "Clams",
+   "aliases_en": [
+    "clam",
+    "clams",
+    "shellfish",
+    "mussel",
+    "scallop"
+   ],
+   "keywords_en": [
+    "seafood",
+    "shell"
+   ],
+   "photo": {
+    "file": "assets/img/foods/shellfish.webp",
+    "title": "Ikoro ( Clams in shell).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Dappasolomon001",
+    "page": "https://commons.wikimedia.org/wiki/File%3AIkoro_%28_Clams_in_shell%29.jpg"
+   }
   },
   {
    "id": "anchovy",
@@ -3461,14 +5500,22 @@ window.MEOK_DATA = {
     "verdict": "저염 멸치를 잘게 소량.",
     "why": "칼슘과 단백질이 많아요. 하지만 멸치볶음은 물엿과 간장, 염분이 많아 간식으로 부적합합니다.",
     "tip": "무염·저염 멸치를 머리와 내장을 떼고 잘게 부숴 소량 주세요. 볶은 멸치는 주지 마세요.",
-    "symptoms": "과다 섭취 시 갈증, 설사."
+    "symptoms": "과다 섭취 시 갈증, 설사.",
+    "verdict_en": "Low-salt anchovies, chopped small, in small amounts.",
+    "why_en": "Anchovies are rich in calcium and protein. Stir-fried anchovies, however, are full of syrup, soy sauce, and salt, so they are not a suitable treat.",
+    "tip_en": "Use unsalted or low-salt anchovies, remove heads and innards, crush small, and give a little. Do not give stir-fried anchovies.",
+    "symptoms_en": "Thirst and diarrhea if eaten in excess."
    },
    "cat": {
     "level": "safe",
     "verdict": "저염 멸치를 잘게 소량.",
     "why": "칼슘과 단백질이 많아요. 하지만 멸치볶음은 물엿과 간장, 염분이 많아 간식으로 부적합합니다.",
     "tip": "무염·저염 멸치를 머리와 내장을 떼고 잘게 부숴 소량 주세요. 볶은 멸치는 주지 마세요.",
-    "symptoms": "과다 섭취 시 갈증, 설사."
+    "symptoms": "과다 섭취 시 갈증, 설사.",
+    "verdict_en": "Low-salt anchovies, chopped small, in small amounts.",
+    "why_en": "Anchovies are rich in calcium and protein. Stir-fried anchovies, however, are full of syrup, soy sauce, and salt, so they are not a suitable treat.",
+    "tip_en": "Use unsalted or low-salt anchovies, remove heads and innards, crush small, and give a little. Do not give stir-fried anchovies.",
+    "symptoms_en": "Thirst and diarrhea if eaten in excess."
    },
    "sources": [
     {
@@ -3477,7 +5524,8 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     },
     {
      "key": "merck_salt",
@@ -3485,9 +5533,28 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Salt Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/salt-toxicosis/salt-toxicosis-in-animals",
-     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리"
+     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리",
+     "note_en": "Reviews the mechanism and treatment of salt poisoning from excess sodium"
     }
-   ]
+   ],
+   "name_en": "Anchovy",
+   "aliases_en": [
+    "anchovy",
+    "dried anchovy",
+    "myeolchi"
+   ],
+   "keywords_en": [
+    "fish",
+    "calcium",
+    "salt"
+   ],
+   "photo": {
+    "file": "assets/img/foods/anchovy.webp",
+    "title": "Dried anchovies in Yeosu2.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "hyolee2",
+    "page": "https://commons.wikimedia.org/wiki/File%3ADried_anchovies_in_Yeosu2.jpg"
+   }
   },
   {
    "id": "pollack",
@@ -3508,14 +5575,22 @@ window.MEOK_DATA = {
     "verdict": "불려서 잘게, 무염으로만.",
     "why": "말린 생선은 질기고 염분이 높아요. 북엇국은 염분과 양념 때문에 부적합합니다.",
     "tip": "물에 충분히 불려 염분을 빼고 잘게 찢어 소량만 주세요.",
-    "symptoms": "구토, 갈증, 소화 불량."
+    "symptoms": "구토, 갈증, 소화 불량.",
+    "verdict_en": "Soaked, shredded small, unsalted only.",
+    "why_en": "Dried fish is tough and high in salt. Pollack soup is unsuitable because of the salt and seasoning.",
+    "tip_en": "Soak thoroughly to remove salt, shred small, and give only a little.",
+    "symptoms_en": "Vomiting, thirst, indigestion."
    },
    "cat": {
     "level": "caution",
     "verdict": "불려서 잘게, 무염으로만.",
     "why": "말린 생선은 질기고 염분이 높아요. 북엇국은 염분과 양념 때문에 부적합합니다.",
     "tip": "물에 충분히 불려 염분을 빼고 잘게 찢어 소량만 주세요.",
-    "symptoms": "구토, 갈증, 소화 불량."
+    "symptoms": "구토, 갈증, 소화 불량.",
+    "verdict_en": "Soaked, shredded small, unsalted only.",
+    "why_en": "Dried fish is tough and high in salt. Pollack soup is unsuitable because of the salt and seasoning.",
+    "tip_en": "Soak thoroughly to remove salt, shred small, and give only a little.",
+    "symptoms_en": "Vomiting, thirst, indigestion."
    },
    "sources": [
     {
@@ -3524,7 +5599,8 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Salt Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/salt-toxicosis/salt-toxicosis-in-animals",
-     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리"
+     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리",
+     "note_en": "Reviews the mechanism and treatment of salt poisoning from excess sodium"
     },
     {
      "key": "wsava",
@@ -3532,9 +5608,29 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Dried Pollack",
+   "aliases_en": [
+    "dried pollack",
+    "pollack",
+    "hwangtae",
+    "dried fish"
+   ],
+   "keywords_en": [
+    "fish",
+    "salt",
+    "dried"
+   ],
+   "photo": {
+    "file": "assets/img/foods/pollack.webp",
+    "title": "Typical North Korean snack (안주) at the Rakwon Paradise Microbrewery (11416187434).jpg",
+    "license": "CC BY-SA 2.0",
+    "artist": "Uri Tours",
+    "page": "https://commons.wikimedia.org/wiki/File%3ATypical_North_Korean_snack_%28%EC%95%88%EC%A3%BC%29_at_the_Rakwon_Paradise_Microbrewery_%2811416187434%29.jpg"
+   }
   },
   {
    "id": "egg",
@@ -3556,14 +5652,22 @@ window.MEOK_DATA = {
     "verdict": "완전히 익혀서 노른자부터 조금씩.",
     "why": "잘 익힌 달걀은 좋은 단백질 공급원이에요. 껍질은 제거하고, 처음 줄 때는 노른자 소량으로 시작하세요.",
     "tip": "완전히 삶거나 익힌 달걀을 잘게 잘라 주세요. 하루 1개를 넘기지 마세요.",
-    "symptoms": "처음 먹이고 구토나 가려움이 있으면 알레르기를 의심하세요. 과다 섭취 시 설사."
+    "symptoms": "처음 먹이고 구토나 가려움이 있으면 알레르기를 의심하세요. 과다 섭취 시 설사.",
+    "verdict_en": "Fully cooked, starting with a little yolk.",
+    "why_en": "Well-cooked egg is a good protein source. Remove the shell, and start with a small amount of yolk the first time.",
+    "tip_en": "Hard-boil or cook through and chop small. No more than one egg a day.",
+    "symptoms_en": "If vomiting or itching appears the first time, suspect an allergy. Diarrhea if eaten in excess."
    },
    "cat": {
     "level": "safe",
     "verdict": "완전히 익혀서 노른자부터 조금씩.",
     "why": "잘 익힌 달걀은 좋은 단백질 공급원이에요. 껍질은 제거하고, 처음 줄 때는 노른자 소량으로 시작하세요.",
     "tip": "완전히 삶거나 익힌 달걀을 잘게 잘라 주세요. 하루 1개를 넘기지 마세요.",
-    "symptoms": "처음 먹이고 구토나 가려움이 있으면 알레르기를 의심하세요. 과다 섭취 시 설사."
+    "symptoms": "처음 먹이고 구토나 가려움이 있으면 알레르기를 의심하세요. 과다 섭취 시 설사.",
+    "verdict_en": "Fully cooked, starting with a little yolk.",
+    "why_en": "Well-cooked egg is a good protein source. Remove the shell, and start with a small amount of yolk the first time.",
+    "tip_en": "Hard-boil or cook through and chop small. No more than one egg a day.",
+    "symptoms_en": "If vomiting or itching appears the first time, suspect an allergy. Diarrhea if eaten in excess."
    },
    "sources": [
     {
@@ -3572,7 +5676,8 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "People Foods Dogs Can and Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/human-foods-dogs-can-and-cant-eat/",
-     "note": "달걀은 완전히 익혀 소금·버터 없이 주라고 안내"
+     "note": "달걀은 완전히 익혀 소금·버터 없이 주라고 안내",
+     "note_en": "Says eggs should be fully cooked and served without salt or butter"
     },
     {
      "key": "aspca_foods",
@@ -3580,9 +5685,27 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "생달걀은 세균과 비오틴 흡수 방해 위험이 있다고 안내"
+     "note": "생달걀은 세균과 비오틴 흡수 방해 위험이 있다고 안내",
+     "note_en": "Notes that raw eggs carry bacteria and can interfere with biotin absorption"
     }
-   ]
+   ],
+   "name_en": "Egg",
+   "aliases_en": [
+    "egg",
+    "eggs",
+    "boiled egg",
+    "cooked egg"
+   ],
+   "keywords_en": [
+    "protein"
+   ],
+   "photo": {
+    "file": "assets/img/foods/egg.webp",
+    "title": "Egg cartons with chicken eggs 03.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Krzysztof Golik",
+    "page": "https://commons.wikimedia.org/wiki/File%3AEgg_cartons_with_chicken_eggs_03.jpg"
+   }
   },
   {
    "id": "raw_egg",
@@ -3602,14 +5725,22 @@ window.MEOK_DATA = {
     "verdict": "날것은 절대 주지 마세요.",
     "why": "살모넬라 감염 위험이 있고, 흰자의 아비딘이 비오틴 흡수를 막아요. 껍질도 세균이 많습니다.",
     "tip": "반드시 완전히 익혀서 주세요. 생달걀을 사료에 섞는 것은 권하지 않아요.",
-    "symptoms": "구토, 설사, 발열, 무기력."
+    "symptoms": "구토, 설사, 발열, 무기력.",
+    "verdict_en": "Never feed raw egg.",
+    "why_en": "Raw eggs carry Salmonella, and avidin in the white blocks biotin absorption. The shell is also covered in bacteria.",
+    "tip_en": "Always cook eggs completely. Do not mix raw egg into food.",
+    "symptoms_en": "Vomiting, diarrhea, fever, lethargy."
    },
    "cat": {
     "level": "caution",
     "verdict": "날것은 절대 주지 마세요.",
     "why": "살모넬라 감염 위험이 있고, 흰자의 아비딘이 비오틴 흡수를 막아요. 껍질도 세균이 많습니다.",
     "tip": "반드시 완전히 익혀서 주세요. 생달걀을 사료에 섞는 것은 권하지 않아요.",
-    "symptoms": "구토, 설사, 발열, 무기력."
+    "symptoms": "구토, 설사, 발열, 무기력.",
+    "verdict_en": "Never feed raw egg.",
+    "why_en": "Raw eggs carry Salmonella, and avidin in the white blocks biotin absorption. The shell is also covered in bacteria.",
+    "tip_en": "Always cook eggs completely. Do not mix raw egg into food.",
+    "symptoms_en": "Vomiting, diarrhea, fever, lethargy."
    },
    "sources": [
     {
@@ -3618,7 +5749,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "생달걀은 살모넬라 위험과 흰자 효소의 비타민 흡수 방해를 안내"
+     "note": "생달걀은 살모넬라 위험과 흰자 효소의 비타민 흡수 방해를 안내",
+     "note_en": "Notes the Salmonella risk of raw eggs and how the white's enzyme blocks vitamin absorption"
     },
     {
      "key": "akc_human_foods",
@@ -3626,9 +5758,27 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "People Foods Dogs Can and Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/human-foods-dogs-can-and-cant-eat/",
-     "note": "생 흰자만 먹이면 비오틴 결핍이 올 수 있다고 안내"
+     "note": "생 흰자만 먹이면 비오틴 결핍이 올 수 있다고 안내",
+     "note_en": "Says feeding only raw egg white can cause biotin deficiency"
     }
-   ]
+   ],
+   "name_en": "Raw Egg",
+   "aliases_en": [
+    "raw egg",
+    "uncooked egg",
+    "raw yolk"
+   ],
+   "keywords_en": [
+    "salmonella",
+    "biotin"
+   ],
+   "photo": {
+    "file": "assets/img/foods/raw_egg.webp",
+    "title": "Chicken raw egg with broken shell.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Sauvagette",
+    "page": "https://commons.wikimedia.org/wiki/File%3AChicken_raw_egg_with_broken_shell.jpg"
+   }
   },
   {
    "id": "milk",
@@ -3648,14 +5798,22 @@ window.MEOK_DATA = {
     "verdict": "설사를 자주 해요. 물을 주세요.",
     "why": "개도 성장 후에는 유당 분해 효소가 줄어 유당불내가 흔해요. 설사와 복통을 일으킬 수 있습니다.",
     "tip": "우유 대신 깨끗한 물을 주세요. 급여한다면 유당 제거 우유를 아주 소량만.",
-    "symptoms": "설사, 복부 팽만, 구토."
+    "symptoms": "설사, 복부 팽만, 구토.",
+    "verdict_en": "It often causes diarrhea. Offer water instead.",
+    "why_en": "Dogs lose much of their lactase after weaning, so lactose intolerance is common. Milk can cause diarrhea and abdominal pain.",
+    "tip_en": "Offer clean water instead of milk. If you do give milk, use lactose-free milk and only a tiny amount.",
+    "symptoms_en": "Diarrhea, bloating, vomiting."
    },
    "cat": {
     "level": "caution",
     "verdict": "고양이에게 우유는 필수가 아니에요.",
     "why": "성묘는 유당 분해 능력이 거의 없어 우유를 마시면 설사가 흔해요. 사람이 마시는 우유는 지방과 당도 높습니다.",
     "tip": "물을 주세요. 간식을 원하면 고양이용 유당 제거 우유를 아주 소량만.",
-    "symptoms": "설사, 구토, 복부 팽만."
+    "symptoms": "설사, 구토, 복부 팽만.",
+    "verdict_en": "Milk is not a necessity for cats.",
+    "why_en": "Adult cats have almost no lactase, so diarrhea is common after drinking milk. Cow's milk is also high in fat and sugar.",
+    "tip_en": "Offer water. If your cat wants a treat, a tiny amount of lactose-free cat milk is fine.",
+    "symptoms_en": "Diarrhea, vomiting, bloating."
    },
    "sources": [
     {
@@ -3664,7 +5822,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "유당을 분해하는 효소가 적어 설사와 소화 장애가 온다고 안내"
+     "note": "유당을 분해하는 효소가 적어 설사와 소화 장애가 온다고 안내",
+     "note_en": "Notes that pets have little lactase, causing diarrhea and digestive upset"
     },
     {
      "key": "akc_human_foods",
@@ -3672,9 +5831,27 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "People Foods Dogs Can and Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/human-foods-dogs-can-and-cant-eat/",
-     "note": "우유는 개체에 따라 설사를 일으킨다고 안내"
+     "note": "우유는 개체에 따라 설사를 일으킨다고 안내",
+     "note_en": "Says milk causes diarrhea in some individuals"
     }
-   ]
+   ],
+   "name_en": "Milk",
+   "aliases_en": [
+    "milk",
+    "cow's milk",
+    "whole milk"
+   ],
+   "keywords_en": [
+    "dairy",
+    "lactose"
+   ],
+   "photo": {
+    "file": "assets/img/foods/milk.webp",
+    "title": "Glass of Milk (33657535532).jpg",
+    "license": "CC BY 2.0",
+    "artist": "NIAID",
+    "page": "https://commons.wikimedia.org/wiki/File%3AGlass_of_Milk_%2833657535532%29.jpg"
+   }
   },
   {
    "id": "cheese",
@@ -3695,14 +5872,22 @@ window.MEOK_DATA = {
     "verdict": "무염 치즈를 아주 조금만.",
     "why": "유당과 염분, 지방이 많아 설사와 비만, 췌장 부담을 높여요. 가공 치즈는 첨가물도 많습니다.",
     "tip": "저염·무염 치즈를 손톱만 한 크기로 가끔만 주세요. 매일 주지 마세요.",
-    "symptoms": "설사, 구토, 복부 팽만."
+    "symptoms": "설사, 구토, 복부 팽만.",
+    "verdict_en": "Unsalted cheese, only a tiny piece.",
+    "why_en": "Cheese is high in lactose, salt, and fat, which increases diarrhea, weight gain, and pancreatic burden. Processed cheese also has many additives.",
+    "tip_en": "Give a fingernail-sized piece of low-salt or unsalted cheese occasionally. Not every day.",
+    "symptoms_en": "Diarrhea, vomiting, bloating."
    },
    "cat": {
     "level": "caution",
     "verdict": "무염 치즈를 아주 조금만.",
     "why": "유당과 염분, 지방이 많아 설사와 비만, 췌장 부담을 높여요. 가공 치즈는 첨가물도 많습니다.",
     "tip": "저염·무염 치즈를 손톱만 한 크기로 가끔만 주세요. 매일 주지 마세요.",
-    "symptoms": "설사, 구토, 복부 팽만."
+    "symptoms": "설사, 구토, 복부 팽만.",
+    "verdict_en": "Unsalted cheese, only a tiny piece.",
+    "why_en": "Cheese is high in lactose, salt, and fat, which increases diarrhea, weight gain, and pancreatic burden. Processed cheese also has many additives.",
+    "tip_en": "Give a fingernail-sized piece of low-salt or unsalted cheese occasionally. Not every day.",
+    "symptoms_en": "Diarrhea, vomiting, bloating."
    },
    "sources": [
     {
@@ -3711,7 +5896,8 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "People Foods Dogs Can and Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/human-foods-dogs-can-and-cant-eat/",
-     "note": "치즈는 소량 가능하나 지방이 높아 저지방을 고르라고 안내"
+     "note": "치즈는 소량 가능하나 지방이 높아 저지방을 고르라고 안내",
+     "note_en": "Says cheese is fine in small amounts but high in fat, so choose low-fat"
     },
     {
      "key": "aspca_foods",
@@ -3719,9 +5905,28 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "유당을 분해하는 효소가 적어 설사와 소화 장애가 온다고 안내"
+     "note": "유당을 분해하는 효소가 적어 설사와 소화 장애가 온다고 안내",
+     "note_en": "Notes that pets have little lactase, causing diarrhea and digestive upset"
     }
-   ]
+   ],
+   "name_en": "Cheese",
+   "aliases_en": [
+    "cheese",
+    "cheese slice",
+    "cheddar"
+   ],
+   "keywords_en": [
+    "dairy",
+    "fat",
+    "salt"
+   ],
+   "photo": {
+    "file": "assets/img/foods/cheese.webp",
+    "title": "White cheddar cheese sliced CNE.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "CNEcija12345",
+    "page": "https://commons.wikimedia.org/wiki/File%3AWhite_cheddar_cheese_sliced_CNE.jpg"
+   }
   },
   {
    "id": "yogurt",
@@ -3741,14 +5946,22 @@ window.MEOK_DATA = {
     "verdict": "무당 플레인만 아주 소량.",
     "why": "유산균은 좋지만 유당이 있어 설사를 할 수 있어요. 설탕과 과일 시럽이 든 제품은 금지입니다.",
     "tip": "성분표에 설탕과 자일리톨이 없는 플레인 요거트를 한 숟가락만 주세요.",
-    "symptoms": "설사, 복부 팽만."
+    "symptoms": "설사, 복부 팽만.",
+    "verdict_en": "Plain, unsweetened, only a tiny amount.",
+    "why_en": "The probiotics are beneficial, but the lactose can cause diarrhea. Products with sugar or fruit syrup are off-limits.",
+    "tip_en": "Give one spoonful of plain yogurt with no sugar or xylitol on the label.",
+    "symptoms_en": "Diarrhea, bloating."
    },
    "cat": {
     "level": "caution",
     "verdict": "무당 플레인만 아주 소량.",
     "why": "유산균은 좋지만 유당이 있어 설사를 할 수 있어요. 설탕과 과일 시럽이 든 제품은 금지입니다.",
     "tip": "성분표에 설탕과 자일리톨이 없는 플레인 요거트를 한 숟가락만 주세요.",
-    "symptoms": "설사, 복부 팽만."
+    "symptoms": "설사, 복부 팽만.",
+    "verdict_en": "Plain, unsweetened, only a tiny amount.",
+    "why_en": "The probiotics are beneficial, but the lactose can cause diarrhea. Products with sugar or fruit syrup are off-limits.",
+    "tip_en": "Give one spoonful of plain yogurt with no sugar or xylitol on the label.",
+    "symptoms_en": "Diarrhea, bloating."
    },
    "sources": [
     {
@@ -3757,7 +5970,8 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "People Foods Dogs Can and Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/human-foods-dogs-can-and-cant-eat/",
-     "note": "플레인 요거트는 유당을 견디는 개에게 좋은 간식이라고 안내"
+     "note": "플레인 요거트는 유당을 견디는 개에게 좋은 간식이라고 안내",
+     "note_en": "Says plain yogurt is a good treat for dogs that tolerate lactose"
     },
     {
      "key": "aspca_foods",
@@ -3765,9 +5979,27 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "유당을 분해하는 효소가 적어 설사와 소화 장애가 온다고 안내"
+     "note": "유당을 분해하는 효소가 적어 설사와 소화 장애가 온다고 안내",
+     "note_en": "Notes that pets have little lactase, causing diarrhea and digestive upset"
     }
-   ]
+   ],
+   "name_en": "Yogurt",
+   "aliases_en": [
+    "yogurt",
+    "yoghurt",
+    "plain yogurt"
+   ],
+   "keywords_en": [
+    "dairy",
+    "probiotic"
+   ],
+   "photo": {
+    "file": "assets/img/foods/yogurt.webp",
+    "title": "A bowl of frozen yogurt.jpg",
+    "license": "CC0",
+    "artist": "JacquesDemien",
+    "page": "https://commons.wikimedia.org/wiki/File%3AA_bowl_of_frozen_yogurt.jpg"
+   }
   },
   {
    "id": "tofu",
@@ -3788,14 +6020,22 @@ window.MEOK_DATA = {
     "verdict": "무염 두부를 데쳐서 소량.",
     "why": "식물성 단백질이 풍부하고 독성이 없어요. 양념이나 기름에 조리한 두부는 부적합합니다.",
     "tip": "끓는 물에 살짝 데쳐 식힌 뒤 한입 크기로 주세요. 두부부침은 기름과 간장 때문에 금지예요.",
-    "symptoms": "과다 섭취 시 묽은 변, 가스."
+    "symptoms": "과다 섭취 시 묽은 변, 가스.",
+    "verdict_en": "Blanched unsalted tofu, in small amounts.",
+    "why_en": "Tofu is rich in plant protein and not toxic. Tofu cooked with seasoning or oil is unsuitable.",
+    "tip_en": "Blanch briefly in boiling water, cool, and give bite-size pieces. Pan-fried tofu with soy sauce is off-limits.",
+    "symptoms_en": "Loose stools and gas if eaten in excess."
    },
    "cat": {
     "level": "safe",
     "verdict": "무염 두부를 데쳐서 소량.",
     "why": "식물성 단백질이 풍부하고 독성이 없어요. 양념이나 기름에 조리한 두부는 부적합합니다.",
     "tip": "끓는 물에 살짝 데쳐 식힌 뒤 한입 크기로 주세요. 두부부침은 기름과 간장 때문에 금지예요.",
-    "symptoms": "과다 섭취 시 묽은 변, 가스."
+    "symptoms": "과다 섭취 시 묽은 변, 가스.",
+    "verdict_en": "Blanched unsalted tofu, in small amounts.",
+    "why_en": "Tofu is rich in plant protein and not toxic. Tofu cooked with seasoning or oil is unsuitable.",
+    "tip_en": "Blanch briefly in boiling water, cool, and give bite-size pieces. Pan-fried tofu with soy sauce is off-limits.",
+    "symptoms_en": "Loose stools and gas if eaten in excess."
    },
    "sources": [
     {
@@ -3804,7 +6044,8 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     },
     {
      "key": "aspca_plants",
@@ -3812,9 +6053,27 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants",
-     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내"
+     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내",
+     "note_en": "Notes that any plant-based food can cause vomiting and stomach upset"
     }
-   ]
+   ],
+   "name_en": "Tofu",
+   "aliases_en": [
+    "tofu",
+    "bean curd",
+    "firm tofu"
+   ],
+   "keywords_en": [
+    "soy",
+    "protein"
+   ],
+   "photo": {
+    "file": "assets/img/foods/tofu.webp",
+    "title": "Milk tofu.JPG",
+    "license": "CC BY-SA 3.0",
+    "artist": "Wwbread",
+    "page": "https://commons.wikimedia.org/wiki/File%3AMilk_tofu.JPG"
+   }
   },
   {
    "id": "tteok",
@@ -3836,14 +6095,22 @@ window.MEOK_DATA = {
     "verdict": "찹쌀떡은 질식 위험이 커요.",
     "why": "찹쌀은 끈적여 목에 달라붙고 소화가 느려요. 떡볶이 떡은 양념 때문에 금지입니다.",
     "tip": "가래떡을 아주 작게 잘라 조금만 주세요. 찹쌀떡과 떡볶이는 주지 마세요.",
-    "symptoms": "질식, 구토, 복부 팽만."
+    "symptoms": "질식, 구토, 복부 팽만.",
+    "verdict_en": "Sticky rice cakes are a serious choking hazard.",
+    "why_en": "Glutinous rice is sticky, clings to the throat, and digests slowly. Tteokbokki rice cakes are off-limits because of the seasoning.",
+    "tip_en": "Cut garaetteok very small and give only a little. Do not give glutinous rice cakes or tteokbokki.",
+    "symptoms_en": "Choking, vomiting, bloating."
    },
    "cat": {
     "level": "caution",
     "verdict": "찹쌀떡은 질식 위험이 커요.",
     "why": "찹쌀은 끈적여 목에 달라붙고 소화가 느려요. 떡볶이 떡은 양념 때문에 금지입니다.",
     "tip": "가래떡을 아주 작게 잘라 조금만 주세요. 찹쌀떡과 떡볶이는 주지 마세요.",
-    "symptoms": "질식, 구토, 복부 팽만."
+    "symptoms": "질식, 구토, 복부 팽만.",
+    "verdict_en": "Sticky rice cakes are a serious choking hazard.",
+    "why_en": "Glutinous rice is sticky, clings to the throat, and digests slowly. Tteokbokki rice cakes are off-limits because of the seasoning.",
+    "tip_en": "Cut garaetteok very small and give only a little. Do not give glutinous rice cakes or tteokbokki.",
+    "symptoms_en": "Choking, vomiting, bloating."
    },
    "sources": [
     {
@@ -3852,7 +6119,8 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     },
     {
      "key": "aspca_foods",
@@ -3860,9 +6128,29 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "사람 음식의 소금·지방 과다 섭취 위험을 경고"
+     "note": "사람 음식의 소금·지방 과다 섭취 위험을 경고",
+     "note_en": "Warns about excessive salt and fat in human food"
     }
-   ]
+   ],
+   "name_en": "Rice Cake (Tteok)",
+   "aliases_en": [
+    "tteok",
+    "rice cake",
+    "garaetteok",
+    "korean rice cake"
+   ],
+   "keywords_en": [
+    "rice",
+    "sticky",
+    "choking"
+   ],
+   "photo": {
+    "file": "assets/img/foods/tteok.webp",
+    "title": "Korean rice cake-Various tteok-01.jpg",
+    "license": "CC BY-SA 2.0",
+    "artist": "by Joseph Steinberg (Baltimoron in Korea) at Flickr",
+    "page": "https://commons.wikimedia.org/wiki/File%3AKorean_rice_cake-Various_tteok-01.jpg"
+   }
   },
   {
    "id": "fishcake",
@@ -3883,14 +6171,22 @@ window.MEOK_DATA = {
     "verdict": "염분과 첨가물이 많아요.",
     "why": "어묵은 나트륨과 당, 첨가물이 많고 양념 조리하면 더 짜져요. 주식으로 쓰면 영양 불균형이 옵니다.",
     "tip": "물에 데쳐 염분을 빼고 아주 조금만 주세요. 자주 주지 마세요.",
-    "symptoms": "갈증, 설사, 구토."
+    "symptoms": "갈증, 설사, 구토.",
+    "verdict_en": "High in salt and additives.",
+    "why_en": "Fish cake is high in sodium, sugar, and additives, and seasoned preparations are even saltier. Using it as a main food causes nutritional imbalance.",
+    "tip_en": "Blanch in water to reduce salt and give only a tiny amount. Do not make it routine.",
+    "symptoms_en": "Thirst, diarrhea, vomiting."
    },
    "cat": {
     "level": "caution",
     "verdict": "염분과 첨가물이 많아요.",
     "why": "어묵은 나트륨과 당, 첨가물이 많고 양념 조리하면 더 짜져요. 주식으로 쓰면 영양 불균형이 옵니다.",
     "tip": "물에 데쳐 염분을 빼고 아주 조금만 주세요. 자주 주지 마세요.",
-    "symptoms": "갈증, 설사, 구토."
+    "symptoms": "갈증, 설사, 구토.",
+    "verdict_en": "High in salt and additives.",
+    "why_en": "Fish cake is high in sodium, sugar, and additives, and seasoned preparations are even saltier. Using it as a main food causes nutritional imbalance.",
+    "tip_en": "Blanch in water to reduce salt and give only a tiny amount. Do not make it routine.",
+    "symptoms_en": "Thirst, diarrhea, vomiting."
    },
    "sources": [
     {
@@ -3899,7 +6195,8 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Salt Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/salt-toxicosis/salt-toxicosis-in-animals",
-     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리"
+     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리",
+     "note_en": "Reviews the mechanism and treatment of salt poisoning from excess sodium"
     },
     {
      "key": "wsava",
@@ -3907,9 +6204,28 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Fish Cake (Eomuk)",
+   "aliases_en": [
+    "fish cake",
+    "eomuk",
+    "oden",
+    "korean fish cake"
+   ],
+   "keywords_en": [
+    "processed",
+    "sodium"
+   ],
+   "photo": {
+    "file": "assets/img/foods/fishcake.webp",
+    "title": "Eomuk-bokkeum.jpg",
+    "license": "CC0",
+    "artist": "Eunyoung Lee",
+    "page": "https://commons.wikimedia.org/wiki/File%3AEomuk-bokkeum.jpg"
+   }
   },
   {
    "id": "smoked_salmon",
@@ -3929,14 +6245,22 @@ window.MEOK_DATA = {
     "verdict": "염분이 높아 권하지 않아요.",
     "why": "훈제 과정에서 염분이 많이 들어가고, 가공 생선은 지방과 첨가물도 높아요.",
     "tip": "주지 않는 편이 좋아요. 불가피하면 물에 데쳐 아주 소량만.",
-    "symptoms": "갈증, 구토, 설사."
+    "symptoms": "갈증, 구토, 설사.",
+    "verdict_en": "Not recommended - too salty.",
+    "why_en": "Smoking adds a lot of salt, and processed fish is also high in fat and additives.",
+    "tip_en": "Best not to feed it. If unavoidable, blanch and give only a tiny amount.",
+    "symptoms_en": "Thirst, vomiting, diarrhea."
    },
    "cat": {
     "level": "caution",
     "verdict": "염분이 높아 권하지 않아요.",
     "why": "훈제 과정에서 염분이 많이 들어가고, 가공 생선은 지방과 첨가물도 높아요.",
     "tip": "주지 않는 편이 좋아요. 불가피하면 물에 데쳐 아주 소량만.",
-    "symptoms": "갈증, 구토, 설사."
+    "symptoms": "갈증, 구토, 설사.",
+    "verdict_en": "Not recommended - too salty.",
+    "why_en": "Smoking adds a lot of salt, and processed fish is also high in fat and additives.",
+    "tip_en": "Best not to feed it. If unavoidable, blanch and give only a tiny amount.",
+    "symptoms_en": "Thirst, vomiting, diarrhea."
    },
    "sources": [
     {
@@ -3945,7 +6269,8 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Salt Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/salt-toxicosis/salt-toxicosis-in-animals",
-     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리"
+     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리",
+     "note_en": "Reviews the mechanism and treatment of salt poisoning from excess sodium"
     },
     {
      "key": "wsava",
@@ -3953,9 +6278,28 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Smoked Salmon",
+   "aliases_en": [
+    "smoked salmon",
+    "lox",
+    "cured salmon"
+   ],
+   "keywords_en": [
+    "fish",
+    "salt",
+    "smoked"
+   ],
+   "photo": {
+    "file": "assets/img/foods/smoked_salmon.webp",
+    "title": "Liat Portal for Foodie Disorder - Homemade smoked salmon sandwich with Israeli salad.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "HaJunkiyada",
+    "page": "https://commons.wikimedia.org/wiki/File%3ALiat_Portal_for_Foodie_Disorder_-_Homemade_smoked_salmon_sandwich_with_Israeli_salad.jpg"
+   }
   },
   {
    "id": "sashimi",
@@ -3976,14 +6320,22 @@ window.MEOK_DATA = {
     "verdict": "날것은 급여하지 마세요.",
     "why": "기생충과 세균 위험이 있고, 일부 생선의 티아민 분해 효소가 비타민B1을 파괴해요. 육회도 마찬가지입니다.",
     "tip": "반드시 속까지 익혀서 주세요. 횟집에서 눈으로만 기다리게 하세요.",
-    "symptoms": "구토, 설사, 복통, 기생충 감염."
+    "symptoms": "구토, 설사, 복통, 기생충 감염.",
+    "verdict_en": "Do not feed raw fish.",
+    "why_en": "Raw fish carries parasite and bacterial risks, and the thiaminase in some fish destroys vitamin B1. Raw beef (yukhoe) is no different.",
+    "tip_en": "Always cook through before feeding. Let your cat only watch at the sushi restaurant.",
+    "symptoms_en": "Vomiting, diarrhea, abdominal pain, parasite infection."
    },
    "cat": {
     "level": "caution",
     "verdict": "날것은 급여하지 마세요.",
     "why": "기생충과 세균 위험이 있고, 일부 생선의 티아민 분해 효소가 비타민B1을 파괴해요. 육회도 마찬가지입니다.",
     "tip": "반드시 속까지 익혀서 주세요. 횟집에서 눈으로만 기다리게 하세요.",
-    "symptoms": "구토, 설사, 복통, 기생충 감염."
+    "symptoms": "구토, 설사, 복통, 기생충 감염.",
+    "verdict_en": "Do not feed raw fish.",
+    "why_en": "Raw fish carries parasite and bacterial risks, and the thiaminase in some fish destroys vitamin B1. Raw beef (yukhoe) is no different.",
+    "tip_en": "Always cook through before feeding. Let your cat only watch at the sushi restaurant.",
+    "symptoms_en": "Vomiting, diarrhea, abdominal pain, parasite infection."
    },
    "sources": [
     {
@@ -3992,7 +6344,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "생선 생식은 기생충과 세균 위험이 있다고 안내"
+     "note": "생선 생식은 기생충과 세균 위험이 있다고 안내",
+     "note_en": "Notes the parasite and bacterial risk of raw fish"
     },
     {
      "key": "wsava",
@@ -4000,9 +6353,28 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Raw Fish (Sashimi)",
+   "aliases_en": [
+    "sashimi",
+    "raw fish",
+    "raw fish slices"
+   ],
+   "keywords_en": [
+    "raw",
+    "parasite",
+    "fish"
+   ],
+   "photo": {
+    "file": "assets/img/foods/sashimi.webp",
+    "title": "Sashimi1.jpg",
+    "license": "CC0",
+    "artist": "Suohros",
+    "page": "https://commons.wikimedia.org/wiki/File%3ASashimi1.jpg"
+   }
   },
   {
    "id": "pork_bone",
@@ -4023,14 +6395,22 @@ window.MEOK_DATA = {
     "verdict": "부러진 뼈 파편은 장을 뚫어요.",
     "why": "익힌 돼지뼈와 갈비뼈는 부러지며 날카로운 조각이 됩니다. 족발과 감자탕 뼈는 특히 위험해요.",
     "tip": "족발, 감자탕, 갈비를 먹인 뒤 뼈를 반드시 치우세요.",
-    "symptoms": "구토, 혈변, 복통, 무기력."
+    "symptoms": "구토, 혈변, 복통, 무기력.",
+    "verdict_en": "Broken bone fragments can puncture the intestines.",
+    "why_en": "Cooked pork bones and ribs break into sharp pieces. Jokbal and gamjatang bones are especially dangerous.",
+    "tip_en": "After serving jokbal, gamjatang, or ribs, always remove the bones.",
+    "symptoms_en": "Vomiting, bloody stool, abdominal pain, lethargy."
    },
    "cat": {
     "level": "danger",
     "verdict": "부러진 뼈 파편은 장을 뚫어요.",
     "why": "익힌 돼지뼈와 갈비뼈는 부러지며 날카로운 조각이 됩니다. 족발과 감자탕 뼈는 특히 위험해요.",
     "tip": "족발, 감자탕, 갈비를 먹인 뒤 뼈를 반드시 치우세요.",
-    "symptoms": "구토, 혈변, 복통, 무기력."
+    "symptoms": "구토, 혈변, 복통, 무기력.",
+    "verdict_en": "Broken bone fragments can puncture the intestines.",
+    "why_en": "Cooked pork bones and ribs break into sharp pieces. Jokbal and gamjatang bones are especially dangerous.",
+    "tip_en": "After serving jokbal, gamjatang, or ribs, always remove the bones.",
+    "symptoms_en": "Vomiting, bloody stool, abdominal pain, lethargy."
    },
    "sources": [
     {
@@ -4039,7 +6419,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "뼈는 소화기 손상과 폐색을 일으킬 수 있다고 명시"
+     "note": "뼈는 소화기 손상과 폐색을 일으킬 수 있다고 명시",
+     "note_en": "States that bones can cause digestive injury and obstruction"
     },
     {
      "key": "akc_human_foods",
@@ -4047,9 +6428,29 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "People Foods Dogs Can and Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/human-foods-dogs-can-and-cant-eat/",
-     "note": "익힌 돼지뼈는 절대 주지 말라고 안내"
+     "note": "익힌 돼지뼈는 절대 주지 말라고 안내",
+     "note_en": "Says cooked pork bones should never be given"
     }
-   ]
+   ],
+   "name_en": "Pork Bone",
+   "aliases_en": [
+    "pork bone",
+    "pork ribs",
+    "rib bone",
+    "jokbal bone"
+   ],
+   "keywords_en": [
+    "bone",
+    "splinter",
+    "obstruction"
+   ],
+   "photo": {
+    "file": "assets/img/foods/pork_bone.webp",
+    "title": "Pork ribs (1).jpg",
+    "license": "CC0",
+    "artist": "Fumikas Sagisavas",
+    "page": "https://commons.wikimedia.org/wiki/File%3APork_ribs_%281%29.jpg"
+   }
   },
   {
    "id": "liver",
@@ -4070,14 +6471,22 @@ window.MEOK_DATA = {
     "verdict": "익혀서 아주 가끔 소량.",
     "why": "철분과 비타민A가 많지만 과다 섭취하면 비타민A 중독과 관절 통증이 올 수 있어요.",
     "tip": "완전히 익혀 주 1회, 아주 소량만 주세요. 간 영양제와 중복되지 않게 하세요.",
-    "symptoms": "구토, 식욕 저하, 관절 통증, 무기력."
+    "symptoms": "구토, 식욕 저하, 관절 통증, 무기력.",
+    "verdict_en": "Cooked, very occasionally, in small amounts.",
+    "why_en": "Liver is rich in iron and vitamin A, but too much can cause vitamin A toxicity and joint pain.",
+    "tip_en": "Cook completely and give a very small amount once a week. Do not combine with liver supplements.",
+    "symptoms_en": "Vomiting, poor appetite, joint pain, lethargy."
    },
    "cat": {
     "level": "caution",
     "verdict": "익혀서 아주 가끔 소량.",
     "why": "철분과 비타민A가 많지만 과다 섭취하면 비타민A 중독과 관절 통증이 올 수 있어요.",
     "tip": "완전히 익혀 주 1회, 아주 소량만 주세요. 간 영양제와 중복되지 않게 하세요.",
-    "symptoms": "구토, 식욕 저하, 관절 통증, 무기력."
+    "symptoms": "구토, 식욕 저하, 관절 통증, 무기력.",
+    "verdict_en": "Cooked, very occasionally, in small amounts.",
+    "why_en": "Liver is rich in iron and vitamin A, but too much can cause vitamin A toxicity and joint pain.",
+    "tip_en": "Cook completely and give a very small amount once a week. Do not combine with liver supplements.",
+    "symptoms_en": "Vomiting, poor appetite, joint pain, lethargy."
    },
    "sources": [
     {
@@ -4086,7 +6495,8 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Toxicoses in Animals From Human Multivitamins and Supplements",
      "url": "https://www.merckvetmanual.com/toxicology/toxicoses-from-human-vitamins-minerals-and-dietary-supplements/toxicoses-in-animals-from-human-multivitamins-and-supplements",
-     "note": "비타민·미네랄 과잉 섭취의 위험을 정리"
+     "note": "비타민·미네랄 과잉 섭취의 위험을 정리",
+     "note_en": "Reviews the risks of excess vitamin and mineral intake"
     },
     {
      "key": "wsava",
@@ -4094,9 +6504,27 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Beef Liver",
+   "aliases_en": [
+    "liver",
+    "beef liver",
+    "cooked liver"
+   ],
+   "keywords_en": [
+    "organ meat",
+    "vitamin A"
+   ],
+   "photo": {
+    "file": "assets/img/foods/liver.webp",
+    "title": "Raw veal liver, 2010.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Javier Lastras",
+    "page": "https://commons.wikimedia.org/wiki/File%3ARaw_veal_liver%2C_2010.jpg"
+   }
   },
   {
    "id": "chicken_feet",
@@ -4116,14 +6544,22 @@ window.MEOK_DATA = {
     "verdict": "뼈와 양념 때문에 부적합해요.",
     "why": "닭발은 잔뼈가 많아 씹다가 다칠 수 있고, 대부분 매운 양념으로 조리돼요.",
     "tip": "양념 없는 닭발도 뼈를 완전히 제거한 살점만 아주 소량 주세요.",
-    "symptoms": "구토, 설사, 입 안 상처."
+    "symptoms": "구토, 설사, 입 안 상처.",
+    "verdict_en": "Unsuitable because of the bones and seasoning.",
+    "why_en": "Chicken feet are full of small bones that can injure the mouth, and they are usually cooked with spicy seasoning.",
+    "tip_en": "Even unseasoned chicken feet should be deboned completely, with only a tiny amount of meat given.",
+    "symptoms_en": "Vomiting, diarrhea, mouth injuries."
    },
    "cat": {
     "level": "caution",
     "verdict": "뼈와 양념 때문에 부적합해요.",
     "why": "닭발은 잔뼈가 많아 씹다가 다칠 수 있고, 대부분 매운 양념으로 조리돼요.",
     "tip": "양념 없는 닭발도 뼈를 완전히 제거한 살점만 아주 소량 주세요.",
-    "symptoms": "구토, 설사, 입 안 상처."
+    "symptoms": "구토, 설사, 입 안 상처.",
+    "verdict_en": "Unsuitable because of the bones and seasoning.",
+    "why_en": "Chicken feet are full of small bones that can injure the mouth, and they are usually cooked with spicy seasoning.",
+    "tip_en": "Even unseasoned chicken feet should be deboned completely, with only a tiny amount of meat given.",
+    "symptoms_en": "Vomiting, diarrhea, mouth injuries."
    },
    "sources": [
     {
@@ -4132,7 +6568,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "뼈와 연골이 질식·폐색을 일으킬 수 있다고 안내"
+     "note": "뼈와 연골이 질식·폐색을 일으킬 수 있다고 안내",
+     "note_en": "Says bones and cartilage can cause choking and obstruction"
     },
     {
      "key": "wsava",
@@ -4140,9 +6577,27 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Chicken Feet",
+   "aliases_en": [
+    "chicken feet",
+    "chicken foot",
+    "dakbal"
+   ],
+   "keywords_en": [
+    "bone",
+    "spicy"
+   ],
+   "photo": {
+    "file": "assets/img/foods/chicken_feet.webp",
+    "title": "Chicken feet.jpg",
+    "license": "Public domain",
+    "artist": "User:Anna Frodesiak",
+    "page": "https://commons.wikimedia.org/wiki/File%3AChicken_feet.jpg"
+   }
   },
   {
    "id": "butter",
@@ -4162,14 +6617,22 @@ window.MEOK_DATA = {
     "verdict": "지방이 많아 아주 소량만.",
     "why": "지방 함량이 높아 췌장에 부담을 주고, 가염 버터는 나트륨도 많아요.",
     "tip": "무염 버터를 손톱만 한 크기로 가끔만. 팬에 두르는 용도로는 쓰지 마세요.",
-    "symptoms": "설사, 구토, 복통."
+    "symptoms": "설사, 구토, 복통.",
+    "verdict_en": "Very small amounts only - it is high in fat.",
+    "why_en": "Butter is high in fat, which burdens the pancreas, and salted butter is also high in sodium.",
+    "tip_en": "A fingernail-sized piece of unsalted butter, occasionally. Do not use it to grease pans.",
+    "symptoms_en": "Diarrhea, vomiting, abdominal pain."
    },
    "cat": {
     "level": "caution",
     "verdict": "지방이 많아 아주 소량만.",
     "why": "지방 함량이 높아 췌장에 부담을 주고, 가염 버터는 나트륨도 많아요.",
     "tip": "무염 버터를 손톱만 한 크기로 가끔만. 팬에 두르는 용도로는 쓰지 마세요.",
-    "symptoms": "설사, 구토, 복통."
+    "symptoms": "설사, 구토, 복통.",
+    "verdict_en": "Very small amounts only - it is high in fat.",
+    "why_en": "Butter is high in fat, which burdens the pancreas, and salted butter is also high in sodium.",
+    "tip_en": "A fingernail-sized piece of unsalted butter, occasionally. Do not use it to grease pans.",
+    "symptoms_en": "Diarrhea, vomiting, abdominal pain."
    },
    "sources": [
     {
@@ -4178,7 +6641,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "지방 과다가 췌장염을 일으킬 수 있다고 안내"
+     "note": "지방 과다가 췌장염을 일으킬 수 있다고 안내",
+     "note_en": "Notes that excess fat can cause pancreatitis"
     },
     {
      "key": "wsava",
@@ -4186,9 +6650,27 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Butter",
+   "aliases_en": [
+    "butter",
+    "salted butter",
+    "unsalted butter"
+   ],
+   "keywords_en": [
+    "fat",
+    "dairy"
+   ],
+   "photo": {
+    "file": "assets/img/foods/butter.webp",
+    "title": "Block of butter 20200928 080156.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Salicyna",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABlock_of_butter_20200928_080156.jpg"
+   }
   },
   {
    "id": "dog_food_for_cat",
@@ -4208,14 +6690,22 @@ window.MEOK_DATA = {
     "verdict": "강아지에게는 당연히 주식이에요.",
     "why": "강아지 사료는 개의 영양 요구에 맞춰 만든 균형식이에요. 다만 고양이에게는 타우린이 부족합니다.",
     "tip": "우리 개에게는 나이와 체중에 맞는 사료를 급여하세요.",
-    "symptoms": "급여량이 맞지 않으면 비만이나 영양 불균형이 올 수 있어요."
+    "symptoms": "급여량이 맞지 않으면 비만이나 영양 불균형이 올 수 있어요.",
+    "verdict_en": "Of course - this is your dog's main food.",
+    "why_en": "Dog food is a balanced diet formulated for a dog's nutritional needs. It lacks enough taurine for cats, though.",
+    "tip_en": "Feed a food suited to your dog's age and weight.",
+    "symptoms_en": "If portions are wrong, obesity or nutritional imbalance can follow."
    },
    "cat": {
     "level": "caution",
     "verdict": "고양이 주식으로는 절대 안 돼요.",
     "why": "강아지 사료에는 고양이 필수 아미노산인 타우린이 부족해 장기간 먹으면 심장과 눈에 문제가 생겨요. 단백질 비율도 낮습니다.",
     "tip": "가끔 몇 알은 큰 문제가 없지만 주식으로 주면 안 돼요. 고양이 사료만 주세요.",
-    "symptoms": "장기간 급여 시 무기력, 털 윤기 저하, 심장·시력 문제."
+    "symptoms": "장기간 급여 시 무기력, 털 윤기 저하, 심장·시력 문제.",
+    "verdict_en": "Never as a cat's main food.",
+    "why_en": "Dog food lacks taurine, an essential amino acid for cats, so long-term feeding can cause heart and eye problems. The protein level is also too low.",
+    "tip_en": "A few kibbles now and then are not a problem, but it must not be the main diet. Feed cat food.",
+    "symptoms_en": "With long-term feeding: lethargy, dull coat, heart and vision problems."
    },
    "sources": [
     {
@@ -4224,7 +6714,8 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "종마다 영양 요구가 달라 그 종에 맞는 완전급여사료가 필요하다고 안내"
+     "note": "종마다 영양 요구가 달라 그 종에 맞는 완전급여사료가 필요하다고 안내",
+     "note_en": "Explains that nutritional needs differ by species and each needs a complete food for its species"
     },
     {
      "key": "akc_human_foods",
@@ -4232,9 +6723,27 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "People Foods Dogs Can and Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/human-foods-dogs-can-and-cant-eat/",
-     "note": "사료를 주식으로 하고 사람 음식은 간식으로 주라고 안내"
+     "note": "사료를 주식으로 하고 사람 음식은 간식으로 주라고 안내",
+     "note_en": "Says food should be the main diet and human food only a treat"
     }
-   ]
+   ],
+   "name_en": "Dog Food",
+   "aliases_en": [
+    "dog food",
+    "dog kibble",
+    "dry dog food"
+   ],
+   "keywords_en": [
+    "kibble",
+    "taurine"
+   ],
+   "photo": {
+    "file": "assets/img/foods/dog_food_for_cat.webp",
+    "title": "Pile of Kibble Dog Food (51049786351).jpg",
+    "license": "CC BY 2.0",
+    "artist": "Megan Marrs",
+    "page": "https://commons.wikimedia.org/wiki/File%3APile_of_Kibble_Dog_Food_%2851049786351%29.jpg"
+   }
   },
   {
    "id": "cat_food_for_dog",
@@ -4254,14 +6763,22 @@ window.MEOK_DATA = {
     "verdict": "가끔 몇 알은 괜찮아요.",
     "why": "고양이 사료는 단백질과 지방이 높아 개가 많이 먹으면 췌장염과 비만 위험이 있어요.",
     "tip": "몇 알 정도는 괜찮지만 고양이 사료를 주식으로 주지 마세요.",
-    "symptoms": "과다 섭취 시 설사, 구토, 췌장염."
+    "symptoms": "과다 섭취 시 설사, 구토, 췌장염.",
+    "verdict_en": "A few kibbles now and then are fine.",
+    "why_en": "Cat food is high in protein and fat, so a dog eating a lot of it risks pancreatitis and obesity.",
+    "tip_en": "A few kibbles are fine, but do not make cat food your dog's main diet.",
+    "symptoms_en": "Diarrhea, vomiting, pancreatitis if eaten in excess."
    },
    "cat": {
     "level": "safe",
     "verdict": "고양이에게는 주식이에요.",
     "why": "고양이 사료는 고양이의 영양 요구에 맞춘 균형식이에요. 다만 개에게는 단백질과 지방이 과할 수 있습니다.",
     "tip": "우리 고양이에게는 나이와 건강 상태에 맞는 사료를 급여하세요.",
-    "symptoms": "급여량이 맞지 않으면 비만이나 영양 불균형이 올 수 있어요."
+    "symptoms": "급여량이 맞지 않으면 비만이나 영양 불균형이 올 수 있어요.",
+    "verdict_en": "This is your cat's main food.",
+    "why_en": "Cat food is a balanced diet formulated for a cat's nutritional needs. For dogs, the protein and fat can be excessive.",
+    "tip_en": "Feed a food suited to your cat's age and health.",
+    "symptoms_en": "If portions are wrong, obesity or nutritional imbalance can follow."
    },
    "sources": [
     {
@@ -4270,7 +6787,8 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "종마다 영양 요구가 달라 그 종에 맞는 완전급여사료가 필요하다고 안내"
+     "note": "종마다 영양 요구가 달라 그 종에 맞는 완전급여사료가 필요하다고 안내",
+     "note_en": "Explains that nutritional needs differ by species and each needs a complete food for its species"
     },
     {
      "key": "akc_human_foods",
@@ -4278,9 +6796,27 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "People Foods Dogs Can and Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/human-foods-dogs-can-and-cant-eat/",
-     "note": "사료를 주식으로 하고 사람 음식은 간식으로 주라고 안내"
+     "note": "사료를 주식으로 하고 사람 음식은 간식으로 주라고 안내",
+     "note_en": "Says food should be the main diet and human food only a treat"
     }
-   ]
+   ],
+   "name_en": "Cat Food",
+   "aliases_en": [
+    "cat food",
+    "cat kibble",
+    "dry cat food"
+   ],
+   "keywords_en": [
+    "kibble",
+    "fat"
+   ],
+   "photo": {
+    "file": "assets/img/foods/cat_food_for_dog.webp",
+    "title": "Dry cat food 07.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Anne Jea.",
+    "page": "https://commons.wikimedia.org/wiki/File%3ADry_cat_food_07.jpg"
+   }
   },
   {
    "id": "chocolate",
@@ -4307,14 +6843,22 @@ window.MEOK_DATA = {
     "verdict": "먹으면 응급이에요. 절대 금지.",
     "why": "초콜릿의 테오브로민과 카페인을 개와 고양이는 제대로 대사하지 못해요. 심장과 신경계를 자극해 부정맥과 발작을 일으킵니다. 다크초콜릿과 카카오 함량이 높은 제품일수록 적은 양에도 위험해요.",
     "tip": "먹은 양과 카카오 함량을 확인해 바로 동물병원에 연락하세요. 초콜릿 과자와 아이스크림도 똑같아요.",
-    "symptoms": "구토, 설사, 흥분, 빠른 심박, 떨림, 발작. 심하면 사망할 수 있어요."
+    "symptoms": "구토, 설사, 흥분, 빠른 심박, 떨림, 발작. 심하면 사망할 수 있어요.",
+    "verdict_en": "Eating chocolate is an emergency. Never feed it.",
+    "why_en": "Dogs and cats cannot properly metabolize theobromine and caffeine in chocolate. These stimulate the heart and nervous system, causing arrhythmias and seizures. Dark chocolate and high-cocoa products are dangerous in smaller amounts.",
+    "tip_en": "Note how much was eaten and the cocoa content, then call your vet immediately. Chocolate cookies and ice cream are just as dangerous.",
+    "symptoms_en": "Vomiting, diarrhea, hyperactivity, rapid heart rate, tremors, seizures. Severe cases can be fatal."
    },
    "cat": {
     "level": "danger",
     "verdict": "먹으면 응급이에요. 절대 금지.",
     "why": "초콜릿의 테오브로민과 카페인을 개와 고양이는 제대로 대사하지 못해요. 심장과 신경계를 자극해 부정맥과 발작을 일으킵니다. 다크초콜릿과 카카오 함량이 높은 제품일수록 적은 양에도 위험해요.",
     "tip": "먹은 양과 카카오 함량을 확인해 바로 동물병원에 연락하세요. 초콜릿 과자와 아이스크림도 똑같아요.",
-    "symptoms": "구토, 설사, 흥분, 빠른 심박, 떨림, 발작. 심하면 사망할 수 있어요."
+    "symptoms": "구토, 설사, 흥분, 빠른 심박, 떨림, 발작. 심하면 사망할 수 있어요.",
+    "verdict_en": "Eating chocolate is an emergency. Never feed it.",
+    "why_en": "Dogs and cats cannot properly metabolize theobromine and caffeine in chocolate. These stimulate the heart and nervous system, causing arrhythmias and seizures. Dark chocolate and high-cocoa products are dangerous in smaller amounts.",
+    "tip_en": "Note how much was eaten and the cocoa content, then call your vet immediately. Chocolate cookies and ice cream are just as dangerous.",
+    "symptoms_en": "Vomiting, diarrhea, hyperactivity, rapid heart rate, tremors, seizures. Severe cases can be fatal."
    },
    "sources": [
     {
@@ -4323,7 +6867,8 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Chocolate Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/chocolate-toxicosis-in-animals",
-     "note": "테오브로민·카페인이 부정맥과 경련을 일으키며 용량 기준을 제시"
+     "note": "테오브로민·카페인이 부정맥과 경련을 일으키며 용량 기준을 제시",
+     "note_en": "Explains that theobromine and caffeine cause arrhythmias and seizures, with dose guidance"
     },
     {
      "key": "aspca_foods",
@@ -4331,7 +6876,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "초콜릿·커피·카페인의 메틸잔틴 중독을 경고"
+     "note": "초콜릿·커피·카페인의 메틸잔틴 중독을 경고",
+     "note_en": "Warns about methylxanthine poisoning from chocolate, coffee, and caffeine"
     },
     {
      "key": "pph_chocolate",
@@ -4339,9 +6885,29 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Chocolate",
      "url": "https://www.petpoisonhelpline.com/poison/chocolate/",
-     "note": "다크초콜릿일수록 위험하고 다른 독성 성분이 섞일 수 있다고 안내"
+     "note": "다크초콜릿일수록 위험하고 다른 독성 성분이 섞일 수 있다고 안내",
+     "note_en": "Notes that dark chocolate is more dangerous and other toxins may be present"
     }
-   ]
+   ],
+   "name_en": "Chocolate",
+   "aliases_en": [
+    "chocolate",
+    "chocolate bar",
+    "milk chocolate",
+    "chocolate candy"
+   ],
+   "keywords_en": [
+    "sweet",
+    "theobromine",
+    "methylxanthine"
+   ],
+   "photo": {
+    "file": "assets/img/foods/chocolate.webp",
+    "title": "Green and Black's dark chocolate bar 2.jpg",
+    "license": "CC0",
+    "artist": "Mx. Granger",
+    "page": "https://commons.wikimedia.org/wiki/File%3AGreen_and_Black%27s_dark_chocolate_bar_2.jpg"
+   }
   },
   {
    "id": "dark_chocolate",
@@ -4364,14 +6930,22 @@ window.MEOK_DATA = {
     "verdict": "일반 초콜릿보다 더 위험해요.",
     "why": "카카오 함량이 높을수록 테오브로민 농도가 높아요. 쿠킹 초콜릿과 카카오 70% 이상 제품은 특히 소량도 치명적입니다.",
     "tip": "베이킹 재료로 둔 초콜릿은 손이 닿지 않는 곳에 보관하세요. 먹었다면 양과 카카오 %를 병원에 알리세요.",
-    "symptoms": "구토, 빠른 심박, 발작, 저체온, 혼수."
+    "symptoms": "구토, 빠른 심박, 발작, 저체온, 혼수.",
+    "verdict_en": "More dangerous than regular chocolate.",
+    "why_en": "The higher the cocoa content, the higher the theobromine concentration. Cooking chocolate and products over 70% cocoa are especially fatal in small amounts.",
+    "tip_en": "Store baking chocolate out of reach. If eaten, tell your vet the amount and the cocoa percentage.",
+    "symptoms_en": "Vomiting, rapid heart rate, seizures, low body temperature, coma."
    },
    "cat": {
     "level": "danger",
     "verdict": "일반 초콜릿보다 더 위험해요.",
     "why": "카카오 함량이 높을수록 테오브로민 농도가 높아요. 쿠킹 초콜릿과 카카오 70% 이상 제품은 특히 소량도 치명적입니다.",
     "tip": "베이킹 재료로 둔 초콜릿은 손이 닿지 않는 곳에 보관하세요. 먹었다면 양과 카카오 %를 병원에 알리세요.",
-    "symptoms": "구토, 빠른 심박, 발작, 저체온, 혼수."
+    "symptoms": "구토, 빠른 심박, 발작, 저체온, 혼수.",
+    "verdict_en": "More dangerous than regular chocolate.",
+    "why_en": "The higher the cocoa content, the higher the theobromine concentration. Cooking chocolate and products over 70% cocoa are especially fatal in small amounts.",
+    "tip_en": "Store baking chocolate out of reach. If eaten, tell your vet the amount and the cocoa percentage.",
+    "symptoms_en": "Vomiting, rapid heart rate, seizures, low body temperature, coma."
    },
    "sources": [
     {
@@ -4380,7 +6954,8 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Chocolate Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/chocolate-toxicosis-in-animals",
-     "note": "다크초콜릿은 메틸잔틴 농도가 높아 적은 양도 위험하다고 정리"
+     "note": "다크초콜릿은 메틸잔틴 농도가 높아 적은 양도 위험하다고 정리",
+     "note_en": "Notes that dark chocolate has a high methylxanthine concentration, so small amounts are dangerous"
     },
     {
      "key": "pph_chocolate",
@@ -4388,9 +6963,27 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Chocolate",
      "url": "https://www.petpoisonhelpline.com/poison/chocolate/",
-     "note": "베이킹 초콜릿과 다크초콜릿이 가장 위험하다고 안내"
+     "note": "베이킹 초콜릿과 다크초콜릿이 가장 위험하다고 안내",
+     "note_en": "Says baking chocolate and dark chocolate are the most dangerous"
     }
-   ]
+   ],
+   "name_en": "Dark Chocolate",
+   "aliases_en": [
+    "dark chocolate",
+    "baking chocolate",
+    "cocoa chocolate"
+   ],
+   "keywords_en": [
+    "cocoa",
+    "theobromine"
+   ],
+   "photo": {
+    "file": "assets/img/foods/dark_chocolate.webp",
+    "title": "Chocolate(bgFFF).jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "User:Aka",
+    "page": "https://commons.wikimedia.org/wiki/File%3AChocolate%28bgFFF%29.jpg"
+   }
   },
   {
    "id": "xylitol",
@@ -4413,14 +7006,22 @@ window.MEOK_DATA = {
     "verdict": "개에게는 치명적이에요.",
     "why": "자일리톨은 개의 인슐린을 급격히 분비시켜 저혈당과 간부전을 일으켜요. 껌, 사탕, 비타민, 땅콩버터에 숨어 있습니다. 체중 1kg당 0.1g 정도로도 위험해요.",
     "tip": "사람 간식의 성분표를 꼭 확인하세요. 먹었다면 30분 안에 저혈당이 올 수 있어 즉시 병원으로 가세요.",
-    "symptoms": "구토, 무기력, 비틀거림, 경련, 혼수, 간부전."
+    "symptoms": "구토, 무기력, 비틀거림, 경련, 혼수, 간부전.",
+    "verdict_en": "Xylitol is deadly to dogs.",
+    "why_en": "Xylitol triggers a sudden insulin release in dogs, causing hypoglycemia and liver failure. It hides in gum, candy, vitamins, and peanut butter. As little as 0.1 g per kg of body weight can be dangerous.",
+    "tip_en": "Always read the ingredient list on human snacks. If eaten, hypoglycemia can start within 30 minutes, so go to the vet immediately.",
+    "symptoms_en": "Vomiting, lethargy, staggering, seizures, coma, liver failure."
    },
    "cat": {
     "level": "caution",
     "verdict": "고양이에게도 주지 마세요.",
     "why": "고양이는 개만큼 민감하다는 연구는 없지만 저혈당과 간 손상 가능성이 있어 안전하다고 볼 수 없어요.",
     "tip": "고양이 간식과 사람 간식에 든 자일리톨을 피하세요.",
-    "symptoms": "구토, 무기력, 식욕 저하."
+    "symptoms": "구토, 무기력, 식욕 저하.",
+    "verdict_en": "Do not give xylitol to cats either.",
+    "why_en": "There is no research showing cats are as sensitive as dogs, but hypoglycemia and liver damage are possible, so it cannot be considered safe.",
+    "tip_en": "Avoid xylitol in cat treats and human snacks.",
+    "symptoms_en": "Vomiting, lethargy, poor appetite."
    },
    "sources": [
     {
@@ -4429,7 +7030,8 @@ window.MEOK_DATA = {
      "orgFull": "U.S. Food and Drug Administration (FDA)",
      "title": "Paws Off Xylitol; It's Dangerous for Dogs",
      "url": "https://www.fda.gov/consumers/consumer-updates/paws-xylitol-its-dangerous-dogs",
-     "note": "자일리톨은 개에게 치명적일 수 있다고 경고"
+     "note": "자일리톨은 개에게 치명적일 수 있다고 경고",
+     "note_en": "Warns that xylitol can be fatal to dogs"
     },
     {
      "key": "merck_xylitol",
@@ -4437,7 +7039,8 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Xylitol Toxicosis in Dogs",
      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/xylitol-toxicosis-in-dogs",
-     "note": "저혈당과 급성 간부전의 기전·용량을 정리"
+     "note": "저혈당과 급성 간부전의 기전·용량을 정리",
+     "note_en": "Reviews the mechanism and dose of hypoglycemia and acute liver failure"
     },
     {
      "key": "pph_xylitol",
@@ -4445,9 +7048,28 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Xylitol",
      "url": "https://www.petpoisonhelpline.com/poison/xylitol/",
-     "note": "섭취 10~15분 안에 저혈당이 올 수 있다고 안내"
+     "note": "섭취 10~15분 안에 저혈당이 올 수 있다고 안내",
+     "note_en": "Notes that hypoglycemia can start 10-15 minutes after ingestion"
     }
-   ]
+   ],
+   "name_en": "Xylitol",
+   "aliases_en": [
+    "xylitol",
+    "birch sugar",
+    "sugar alcohol"
+   ],
+   "keywords_en": [
+    "sweetener",
+    "hypoglycemia",
+    "liver"
+   ],
+   "photo": {
+    "file": "assets/img/foods/xylitol.webp",
+    "title": "Xylitol crystals.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Anders Østergaard Madsen , Denmark",
+    "page": "https://commons.wikimedia.org/wiki/File%3AXylitol_crystals.jpg"
+   }
   },
   {
    "id": "gum",
@@ -4468,14 +7090,22 @@ window.MEOK_DATA = {
     "verdict": "껌은 통째로도, 성분도 위험해요.",
     "why": "무설탕 껌 대부분에 자일리톨이 들어 있어 저혈당과 간부전을 일으켜요. 껌 자체는 질식과 장폐색 위험도 있습니다.",
     "tip": "가방 바닥과 주머니의 껌을 확인하세요. 먹었다면 제품명과 양을 기록해 바로 병원으로.",
-    "symptoms": "구토, 무기력, 경련, 혼수."
+    "symptoms": "구토, 무기력, 경련, 혼수.",
+    "verdict_en": "Gum is dangerous both as a whole and for its ingredients.",
+    "why_en": "Most sugar-free gum contains xylitol, which causes hypoglycemia and liver failure. The gum itself is also a choking and obstruction risk.",
+    "tip_en": "Check the bottom of bags and pockets for gum. If eaten, note the product and amount and go to the vet right away.",
+    "symptoms_en": "Vomiting, lethargy, seizures, coma."
    },
    "cat": {
     "level": "caution",
     "verdict": "고양이도 먹지 않게 하세요.",
     "why": "자일리톨이 든 껌이 많고, 껌은 질식과 장폐색 위험이 있어요.",
     "tip": "바닥에 떨어진 껌을 줍지 않게 하세요.",
-    "symptoms": "침 흘림, 구토, 무기력."
+    "symptoms": "침 흘림, 구토, 무기력.",
+    "verdict_en": "Do not let cats eat gum either.",
+    "why_en": "Much gum contains xylitol, and gum is a choking and obstruction risk.",
+    "tip_en": "Do not let your cat pick up gum from the floor.",
+    "symptoms_en": "Drooling, vomiting, lethargy."
    },
    "sources": [
     {
@@ -4484,7 +7114,8 @@ window.MEOK_DATA = {
      "orgFull": "U.S. Food and Drug Administration (FDA)",
      "title": "Paws Off Xylitol; It's Dangerous for Dogs",
      "url": "https://www.fda.gov/consumers/consumer-updates/paws-xylitol-its-dangerous-dogs",
-     "note": "무설탕 껌의 자일리톨이 대표적인 위험 사례라고 안내"
+     "note": "무설탕 껌의 자일리톨이 대표적인 위험 사례라고 안내",
+     "note_en": "Notes that xylitol in sugar-free gum is the classic danger case"
     },
     {
      "key": "pph_xylitol",
@@ -4492,9 +7123,28 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Xylitol",
      "url": "https://www.petpoisonhelpline.com/poison/xylitol/",
-     "note": "껌·민트·치약의 자일리톨 함량은 제품마다 다르다고 안내"
+     "note": "껌·민트·치약의 자일리톨 함량은 제품마다 다르다고 안내",
+     "note_en": "Notes that xylitol content in gum, mints, and toothpaste varies by product"
     }
-   ]
+   ],
+   "name_en": "Chewing Gum",
+   "aliases_en": [
+    "gum",
+    "chewing gum",
+    "sugar-free gum",
+    "bubble gum"
+   ],
+   "keywords_en": [
+    "xylitol",
+    "choking"
+   ],
+   "photo": {
+    "file": "assets/img/foods/gum.webp",
+    "title": "Fruit-Stipe-Gum-Sticks.jpg",
+    "license": "Public domain",
+    "artist": "Evan-Amos",
+    "page": "https://commons.wikimedia.org/wiki/File%3AFruit-Stipe-Gum-Sticks.jpg"
+   }
   },
   {
    "id": "coffee",
@@ -4516,14 +7166,22 @@ window.MEOK_DATA = {
     "verdict": "카페인은 소량도 위험해요.",
     "why": "카페인은 개와 고양이의 심장과 신경을 과도하게 자극해요. 원두와 커피 찌꺼기, 캡슐까지 위험합니다.",
     "tip": "커피잔과 원두를 손이 닿지 않게 하세요. 먹었다면 즉시 병원으로.",
-    "symptoms": "흥분, 빠른 심박, 떨림, 구토, 발작."
+    "symptoms": "흥분, 빠른 심박, 떨림, 구토, 발작.",
+    "verdict_en": "Even a little caffeine is dangerous.",
+    "why_en": "Caffeine overstimulates the heart and nerves of dogs and cats. Beans, coffee grounds, and capsules are all dangerous.",
+    "tip_en": "Keep cups and beans out of reach. If eaten, go to the vet immediately.",
+    "symptoms_en": "Hyperactivity, rapid heart rate, tremors, vomiting, seizures."
    },
    "cat": {
     "level": "danger",
     "verdict": "카페인은 소량도 위험해요.",
     "why": "카페인은 개와 고양이의 심장과 신경을 과도하게 자극해요. 원두와 커피 찌꺼기, 캡슐까지 위험합니다.",
     "tip": "커피잔과 원두를 손이 닿지 않게 하세요. 먹었다면 즉시 병원으로.",
-    "symptoms": "흥분, 빠른 심박, 떨림, 구토, 발작."
+    "symptoms": "흥분, 빠른 심박, 떨림, 구토, 발작.",
+    "verdict_en": "Even a little caffeine is dangerous.",
+    "why_en": "Caffeine overstimulates the heart and nerves of dogs and cats. Beans, coffee grounds, and capsules are all dangerous.",
+    "tip_en": "Keep cups and beans out of reach. If eaten, go to the vet immediately.",
+    "symptoms_en": "Hyperactivity, rapid heart rate, tremors, vomiting, seizures."
    },
    "sources": [
     {
@@ -4532,7 +7190,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "커피와 카페인의 메틸잔틴이 구토·부정맥·경련을 일으킨다고 안내"
+     "note": "커피와 카페인의 메틸잔틴이 구토·부정맥·경련을 일으킨다고 안내",
+     "note_en": "Notes that methylxanthines in coffee and caffeine cause vomiting, arrhythmias, and seizures"
     },
     {
      "key": "pph_caffeine",
@@ -4540,9 +7199,28 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Caffeine",
      "url": "https://www.petpoisonhelpline.com/poison/caffeine/",
-     "note": "커피 원두와 찌꺼기 섭취는 심각한 중독을 일으킬 수 있다고 안내"
+     "note": "커피 원두와 찌꺼기 섭취는 심각한 중독을 일으킬 수 있다고 안내",
+     "note_en": "Says eating coffee beans and grounds can cause serious poisoning"
     }
-   ]
+   ],
+   "name_en": "Coffee",
+   "aliases_en": [
+    "coffee",
+    "coffee beans",
+    "espresso",
+    "americano"
+   ],
+   "keywords_en": [
+    "caffeine",
+    "methylxanthine"
+   ],
+   "photo": {
+    "file": "assets/img/foods/coffee.webp",
+    "title": "Black coffee cup (Unsplash).jpg",
+    "license": "CC0",
+    "artist": "Ross Parmly rparmly",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABlack_coffee_cup_%28Unsplash%29.jpg"
+   }
   },
   {
    "id": "caffeine",
@@ -4564,14 +7242,22 @@ window.MEOK_DATA = {
     "verdict": "한 모금도 주지 마세요.",
     "why": "에너지드링크는 카페인과 타우린, 설탕이 농축돼 있어 소량도 중독 증상을 일으킬 수 있어요.",
     "tip": "캔을 바닥에 두지 마세요. 먹었다면 캔을 가지고 병원에 가세요.",
-    "symptoms": "빠른 심박, 떨림, 구토, 발작."
+    "symptoms": "빠른 심박, 떨림, 구토, 발작.",
+    "verdict_en": "Not even a sip.",
+    "why_en": "Energy drinks concentrate caffeine, taurine, and sugar, so even a small amount can cause poisoning signs.",
+    "tip_en": "Do not leave cans on the floor. If your cat drank some, take the can to the vet.",
+    "symptoms_en": "Rapid heart rate, tremors, vomiting, seizures."
    },
    "cat": {
     "level": "danger",
     "verdict": "한 모금도 주지 마세요.",
     "why": "에너지드링크는 카페인과 타우린, 설탕이 농축돼 있어 소량도 중독 증상을 일으킬 수 있어요.",
     "tip": "캔을 바닥에 두지 마세요. 먹었다면 캔을 가지고 병원에 가세요.",
-    "symptoms": "빠른 심박, 떨림, 구토, 발작."
+    "symptoms": "빠른 심박, 떨림, 구토, 발작.",
+    "verdict_en": "Not even a sip.",
+    "why_en": "Energy drinks concentrate caffeine, taurine, and sugar, so even a small amount can cause poisoning signs.",
+    "tip_en": "Do not leave cans on the floor. If your cat drank some, take the can to the vet.",
+    "symptoms_en": "Rapid heart rate, tremors, vomiting, seizures."
    },
    "sources": [
     {
@@ -4580,7 +7266,8 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Caffeine",
      "url": "https://www.petpoisonhelpline.com/poison/caffeine/",
-     "note": "개와 고양이는 카페인에 사람보다 민감하다고 안내"
+     "note": "개와 고양이는 카페인에 사람보다 민감하다고 안내",
+     "note_en": "Notes that dogs and cats are more sensitive to caffeine than people"
     },
     {
      "key": "merck_chocolate",
@@ -4588,9 +7275,27 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Chocolate Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/chocolate-toxicosis-in-animals",
-     "note": "메틸잔틴 중독의 임상 증상과 치료를 정리"
+     "note": "메틸잔틴 중독의 임상 증상과 치료를 정리",
+     "note_en": "Reviews the clinical signs and treatment of methylxanthine poisoning"
     }
-   ]
+   ],
+   "name_en": "Caffeine",
+   "aliases_en": [
+    "caffeine",
+    "energy drink",
+    "caffeine powder"
+   ],
+   "keywords_en": [
+    "stimulant",
+    "methylxanthine"
+   ],
+   "photo": {
+    "file": "assets/img/foods/caffeine.webp",
+    "title": "Caffeine Xtals from EtOH abs..jpg",
+    "license": "CC BY-SA 3.0 de",
+    "artist": "H. Hiller",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACaffeine_Xtals_from_EtOH_abs..jpg"
+   }
   },
   {
    "id": "green_tea",
@@ -4611,14 +7316,22 @@ window.MEOK_DATA = {
     "verdict": "마시게 하지 마세요.",
     "why": "녹차와 홍차에는 카페인이 들어 있고, 찻잎을 그대로 먹으면 더 많아요. 보리차는 카페인이 없어 조금은 괜찮아요.",
     "tip": "물 대신 차를 주지 마세요. 찻잎을 장난감처럼 갖고 놀지 않게 하세요.",
-    "symptoms": "흥분, 빠른 심박, 구토."
+    "symptoms": "흥분, 빠른 심박, 구토.",
+    "verdict_en": "Do not let your cat drink it.",
+    "why_en": "Green and black tea contain caffeine, and eating the leaves gives even more. Barley tea has no caffeine, so a little is fine.",
+    "tip_en": "Do not give tea instead of water. Do not let pets play with tea leaves.",
+    "symptoms_en": "Hyperactivity, rapid heart rate, vomiting."
    },
    "cat": {
     "level": "caution",
     "verdict": "마시게 하지 마세요.",
     "why": "녹차와 홍차에는 카페인이 들어 있고, 찻잎을 그대로 먹으면 더 많아요. 보리차는 카페인이 없어 조금은 괜찮아요.",
     "tip": "물 대신 차를 주지 마세요. 찻잎을 장난감처럼 갖고 놀지 않게 하세요.",
-    "symptoms": "흥분, 빠른 심박, 구토."
+    "symptoms": "흥분, 빠른 심박, 구토.",
+    "verdict_en": "Do not let your cat drink it.",
+    "why_en": "Green and black tea contain caffeine, and eating the leaves gives even more. Barley tea has no caffeine, so a little is fine.",
+    "tip_en": "Do not give tea instead of water. Do not let pets play with tea leaves.",
+    "symptoms_en": "Hyperactivity, rapid heart rate, vomiting."
    },
    "sources": [
     {
@@ -4627,7 +7340,8 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Caffeine",
      "url": "https://www.petpoisonhelpline.com/poison/caffeine/",
-     "note": "차·커피·탄산음료에 카페인이 들어 있다고 안내"
+     "note": "차·커피·탄산음료에 카페인이 들어 있다고 안내",
+     "note_en": "Notes that tea, coffee, and soda contain caffeine"
     },
     {
      "key": "wsava",
@@ -4635,9 +7349,27 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Green Tea",
+   "aliases_en": [
+    "green tea",
+    "tea",
+    "black tea"
+   ],
+   "keywords_en": [
+    "caffeine",
+    "tea leaves"
+   ],
+   "photo": {
+    "file": "assets/img/foods/green_tea.webp",
+    "title": "Green tea 11.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "BogTar201213",
+    "page": "https://commons.wikimedia.org/wiki/File%3AGreen_tea_11.jpg"
+   }
   },
   {
    "id": "alcohol",
@@ -4659,14 +7391,22 @@ window.MEOK_DATA = {
     "verdict": "소량도 치명적일 수 있어요.",
     "why": "에탄올은 간과 중추신경에 강한 독성이 있어요. 체중이 작은 동물은 한 모금으로도 위험합니다. 발효된 빵 반죽과 과일주스도 해당해요.",
     "tip": "술잔을 바닥에 두지 마세요. 먹었다면 즉시 병원으로.",
-    "symptoms": "구토, 비틀거림, 저체온, 호흡 억제, 혼수."
+    "symptoms": "구토, 비틀거림, 저체온, 호흡 억제, 혼수.",
+    "verdict_en": "Even a small amount can be fatal.",
+    "why_en": "Ethanol is strongly toxic to the liver and central nervous system. Small pets can be affected by a single lap. Fermented bread dough and fruit juice count too.",
+    "tip_en": "Do not leave glasses on the floor. If your cat drank some, go to the vet immediately.",
+    "symptoms_en": "Vomiting, staggering, low body temperature, respiratory depression, coma."
    },
    "cat": {
     "level": "danger",
     "verdict": "소량도 치명적일 수 있어요.",
     "why": "에탄올은 간과 중추신경에 강한 독성이 있어요. 체중이 작은 동물은 한 모금으로도 위험합니다. 발효된 빵 반죽과 과일주스도 해당해요.",
     "tip": "술잔을 바닥에 두지 마세요. 먹었다면 즉시 병원으로.",
-    "symptoms": "구토, 비틀거림, 저체온, 호흡 억제, 혼수."
+    "symptoms": "구토, 비틀거림, 저체온, 호흡 억제, 혼수.",
+    "verdict_en": "Even a small amount can be fatal.",
+    "why_en": "Ethanol is strongly toxic to the liver and central nervous system. Small pets can be affected by a single lap. Fermented bread dough and fruit juice count too.",
+    "tip_en": "Do not leave glasses on the floor. If your cat drank some, go to the vet immediately.",
+    "symptoms_en": "Vomiting, staggering, low body temperature, respiratory depression, coma."
    },
    "sources": [
     {
@@ -4675,7 +7415,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "알코올이 구토·운동실조·경련·사망까지 이른다고 안내"
+     "note": "알코올이 구토·운동실조·경련·사망까지 이른다고 안내",
+     "note_en": "Notes that alcohol causes vomiting, ataxia, seizures, and death"
     },
     {
      "key": "merck_alcohol",
@@ -4683,7 +7424,8 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Toxicoses From Alcohols in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/toxicoses-from-household-hazards/toxicoses-from-alcohols-in-animals",
-     "note": "알코올 중독의 기전과 치료를 정리"
+     "note": "알코올 중독의 기전과 치료를 정리",
+     "note_en": "Reviews the mechanism and treatment of alcohol poisoning"
     },
     {
      "key": "pph_alcohol",
@@ -4691,9 +7433,29 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Alcohol",
      "url": "https://www.petpoisonhelpline.com/poison/alcohol/",
-     "note": "술이 든 음식과 발효 반죽도 알코올 중독 원인이라고 안내"
+     "note": "술이 든 음식과 발효 반죽도 알코올 중독 원인이라고 안내",
+     "note_en": "Notes that alcohol-containing food and fermented dough also cause alcohol poisoning"
     }
-   ]
+   ],
+   "name_en": "Alcohol",
+   "aliases_en": [
+    "alcohol",
+    "beer",
+    "wine",
+    "soju",
+    "liquor"
+   ],
+   "keywords_en": [
+    "ethanol",
+    "poisoning"
+   ],
+   "photo": {
+    "file": "assets/img/foods/alcohol.webp",
+    "title": "Hand holding glass of alcohol 20180203.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Santeri Viinamäki",
+    "page": "https://commons.wikimedia.org/wiki/File%3AHand_holding_glass_of_alcohol_20180203.jpg"
+   }
   },
   {
    "id": "kimchi",
@@ -4715,14 +7477,22 @@ window.MEOK_DATA = {
     "verdict": "양념 때문에 절대 금지예요.",
     "why": "김치에는 마늘과 양파, 고춧가루, 젓갈이 들어 있어 적혈구 손상과 위장 자극, 염분 과다를 일으켜요.",
     "tip": "김칫국과 김치찌개 국물도 금지예요. 물에 헹군 김치도 양념이 남아 있어 주지 마세요.",
-    "symptoms": "구토, 설사, 갈증, 무기력, 빈혈 위험."
+    "symptoms": "구토, 설사, 갈증, 무기력, 빈혈 위험.",
+    "verdict_en": "Absolutely off-limits because of the seasoning.",
+    "why_en": "Kimchi contains garlic, onion, chili powder, and salted seafood, which damage red blood cells, irritate the stomach, and add too much salt.",
+    "tip_en": "Kimchi soup and kimchi stew broth are off-limits too. Even rinsed kimchi keeps seasoning, so do not feed it.",
+    "symptoms_en": "Vomiting, diarrhea, thirst, lethargy, risk of anemia."
    },
    "cat": {
     "level": "danger",
     "verdict": "양념 때문에 절대 금지예요.",
     "why": "김치에는 마늘과 양파, 고춧가루, 젓갈이 들어 있어 적혈구 손상과 위장 자극, 염분 과다를 일으켜요.",
     "tip": "김칫국과 김치찌개 국물도 금지예요. 물에 헹군 김치도 양념이 남아 있어 주지 마세요.",
-    "symptoms": "구토, 설사, 갈증, 무기력, 빈혈 위험."
+    "symptoms": "구토, 설사, 갈증, 무기력, 빈혈 위험.",
+    "verdict_en": "Absolutely off-limits because of the seasoning.",
+    "why_en": "Kimchi contains garlic, onion, chili powder, and salted seafood, which damage red blood cells, irritate the stomach, and add too much salt.",
+    "tip_en": "Kimchi soup and kimchi stew broth are off-limits too. Even rinsed kimchi keeps seasoning, so do not feed it.",
+    "symptoms_en": "Vomiting, diarrhea, thirst, lethargy, risk of anemia."
    },
    "sources": [
     {
@@ -4731,7 +7501,8 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Garlic and Onion (Allium spp) Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/garlic-and-onion-allium-spp-toxicosis-in-animals",
-     "note": "양파·마늘 등 Allium 중독의 기전과 치료를 정리"
+     "note": "양파·마늘 등 Allium 중독의 기전과 치료를 정리",
+     "note_en": "Reviews the mechanism and treatment of Allium poisoning from onion and garlic"
     },
     {
      "key": "merck_salt",
@@ -4739,9 +7510,28 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Salt Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/salt-toxicosis/salt-toxicosis-in-animals",
-     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리"
+     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리",
+     "note_en": "Reviews the mechanism and treatment of salt poisoning from excess sodium"
     }
-   ]
+   ],
+   "name_en": "Kimchi",
+   "aliases_en": [
+    "kimchi",
+    "kimchee",
+    "cabbage kimchi"
+   ],
+   "keywords_en": [
+    "fermented",
+    "garlic",
+    "salt"
+   ],
+   "photo": {
+    "file": "assets/img/foods/kimchi.webp",
+    "title": "Gimchi.jpg",
+    "license": "CC BY-SA 2.0",
+    "artist": "Nagyman , a flickr user",
+    "page": "https://commons.wikimedia.org/wiki/File%3AGimchi.jpg"
+   }
   },
   {
    "id": "ramen",
@@ -4762,14 +7552,22 @@ window.MEOK_DATA = {
     "verdict": "스프에 양파·마늘이 들어 있어요.",
     "why": "라면 스프에는 양파와 마늘 분말, 염분, 조미료가 많아요. 면만 삶아도 기름과 나트륨이 남습니다.",
     "tip": "면만 조금 준다고 해도 권하지 않아요. 국물은 절대 금지예요.",
-    "symptoms": "구토, 설사, 갈증, 복통."
+    "symptoms": "구토, 설사, 갈증, 복통.",
+    "verdict_en": "The soup base contains onion and garlic.",
+    "why_en": "Ramen soup base is loaded with onion and garlic powder, salt, and flavorings. Even plain boiled noodles retain oil and sodium.",
+    "tip_en": "Not recommended even as plain noodles. The broth is absolutely off-limits.",
+    "symptoms_en": "Vomiting, diarrhea, thirst, abdominal pain."
    },
    "cat": {
     "level": "caution",
     "verdict": "스프에 양파·마늘이 들어 있어요.",
     "why": "라면 스프에는 양파와 마늘 분말, 염분, 조미료가 많아요. 면만 삶아도 기름과 나트륨이 남습니다.",
     "tip": "면만 조금 준다고 해도 권하지 않아요. 국물은 절대 금지예요.",
-    "symptoms": "구토, 설사, 갈증, 복통."
+    "symptoms": "구토, 설사, 갈증, 복통.",
+    "verdict_en": "The soup base contains onion and garlic.",
+    "why_en": "Ramen soup base is loaded with onion and garlic powder, salt, and flavorings. Even plain boiled noodles retain oil and sodium.",
+    "tip_en": "Not recommended even as plain noodles. The broth is absolutely off-limits.",
+    "symptoms_en": "Vomiting, diarrhea, thirst, abdominal pain."
    },
    "sources": [
     {
@@ -4778,7 +7576,8 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Salt Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/salt-toxicosis/salt-toxicosis-in-animals",
-     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리"
+     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리",
+     "note_en": "Reviews the mechanism and treatment of salt poisoning from excess sodium"
     },
     {
      "key": "aspca_foods",
@@ -4786,9 +7585,29 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "사람 음식의 소금·지방 과다 섭취 위험을 경고"
+     "note": "사람 음식의 소금·지방 과다 섭취 위험을 경고",
+     "note_en": "Warns about excessive salt and fat in human food"
     }
-   ]
+   ],
+   "name_en": "Ramen (Ramyeon)",
+   "aliases_en": [
+    "ramen",
+    "ramyeon",
+    "instant noodles",
+    "cup noodles"
+   ],
+   "keywords_en": [
+    "sodium",
+    "onion powder",
+    "noodles"
+   ],
+   "photo": {
+    "file": "assets/img/foods/ramen.webp",
+    "title": "Ramyeon 1.jpg",
+    "license": "CC BY-SA 2.0",
+    "artist": "stu_spivack",
+    "page": "https://commons.wikimedia.org/wiki/File%3ARamyeon_1.jpg"
+   }
   },
   {
    "id": "bread",
@@ -4809,14 +7628,22 @@ window.MEOK_DATA = {
     "verdict": "플레인 식빵을 아주 조금만.",
     "why": "당분과 소금, 버터가 들어 있고, 반죽이 부풀어 있으면 위험해요. 건포도나 초콜릿이 든 빵은 금지입니다.",
     "tip": "설탕과 첨가물이 적은 식빵을 손톱만 한 크기로 가끔만 주세요.",
-    "symptoms": "가스, 묽은 변, 복부 팽만."
+    "symptoms": "가스, 묽은 변, 복부 팽만.",
+    "verdict_en": "A tiny piece of plain white bread.",
+    "why_en": "Bread contains sugar, salt, and butter, and unbaked dough is dangerous. Bread with raisins or chocolate is off-limits.",
+    "tip_en": "Give a fingernail-sized piece of plain white bread with little sugar or additives, only occasionally.",
+    "symptoms_en": "Gas, loose stools, bloating."
    },
    "cat": {
     "level": "caution",
     "verdict": "플레인 식빵을 아주 조금만.",
     "why": "당분과 소금, 버터가 들어 있고, 반죽이 부풀어 있으면 위험해요. 건포도나 초콜릿이 든 빵은 금지입니다.",
     "tip": "설탕과 첨가물이 적은 식빵을 손톱만 한 크기로 가끔만 주세요.",
-    "symptoms": "가스, 묽은 변, 복부 팽만."
+    "symptoms": "가스, 묽은 변, 복부 팽만.",
+    "verdict_en": "A tiny piece of plain white bread.",
+    "why_en": "Bread contains sugar, salt, and butter, and unbaked dough is dangerous. Bread with raisins or chocolate is off-limits.",
+    "tip_en": "Give a fingernail-sized piece of plain white bread with little sugar or additives, only occasionally.",
+    "symptoms_en": "Gas, loose stools, bloating."
    },
    "sources": [
     {
@@ -4825,7 +7652,8 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "People Foods Dogs Can and Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/human-foods-dogs-can-and-cant-eat/",
-     "note": "완전히 익힌 플레인 빵은 소량 가능하다고 안내"
+     "note": "완전히 익힌 플레인 빵은 소량 가능하다고 안내",
+     "note_en": "Says fully baked plain bread is fine in small amounts"
     },
     {
      "key": "merck_bread",
@@ -4833,9 +7661,29 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Bread Dough Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/bread-dough-toxicosis-in-animals",
-     "note": "익지 않은 반죽은 위에서 팽창하고 알코올을 만들어 위험하다고 정리"
+     "note": "익지 않은 반죽은 위에서 팽창하고 알코올을 만들어 위험하다고 정리",
+     "note_en": "Notes that unbaked dough expands in the stomach and produces alcohol, which is dangerous"
     }
-   ]
+   ],
+   "name_en": "Bread",
+   "aliases_en": [
+    "bread",
+    "white bread",
+    "toast",
+    "loaf"
+   ],
+   "keywords_en": [
+    "wheat",
+    "dough",
+    "sugar"
+   ],
+   "photo": {
+    "file": "assets/img/foods/bread.webp",
+    "title": "White bread.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "ElinorD",
+    "page": "https://commons.wikimedia.org/wiki/File%3AWhite_bread.jpg"
+   }
   },
   {
    "id": "cake",
@@ -4857,14 +7705,22 @@ window.MEOK_DATA = {
     "verdict": "재료를 모르면 주지 마세요.",
     "why": "초콜릿, 건포도, 자일리톨, 크림, 설탕이 들어갈 수 있어 위험해요. 케이크 한 조각도 큰 부담입니다.",
     "tip": "성분을 정확히 알 수 없다면 주지 마세요. 생일 케이크는 특히 위험해요.",
-    "symptoms": "구토, 설사, 빠른 심박(초콜릿), 저혈당(자일리톨)."
+    "symptoms": "구토, 설사, 빠른 심박(초콜릿), 저혈당(자일리톨).",
+    "verdict_en": "Do not feed if you do not know the ingredients.",
+    "why_en": "Cake may contain chocolate, raisins, xylitol, cream, and sugar. Even one slice is a big burden.",
+    "tip_en": "If you cannot confirm the ingredients, do not feed it. Birthday cake is especially risky.",
+    "symptoms_en": "Vomiting, diarrhea, rapid heart rate (chocolate), hypoglycemia (xylitol)."
    },
    "cat": {
     "level": "caution",
     "verdict": "재료를 모르면 주지 마세요.",
     "why": "초콜릿, 건포도, 자일리톨, 크림, 설탕이 들어갈 수 있어 위험해요. 케이크 한 조각도 큰 부담입니다.",
     "tip": "성분을 정확히 알 수 없다면 주지 마세요. 생일 케이크는 특히 위험해요.",
-    "symptoms": "구토, 설사, 빠른 심박(초콜릿), 저혈당(자일리톨)."
+    "symptoms": "구토, 설사, 빠른 심박(초콜릿), 저혈당(자일리톨).",
+    "verdict_en": "Do not feed if you do not know the ingredients.",
+    "why_en": "Cake may contain chocolate, raisins, xylitol, cream, and sugar. Even one slice is a big burden.",
+    "tip_en": "If you cannot confirm the ingredients, do not feed it. Birthday cake is especially risky.",
+    "symptoms_en": "Vomiting, diarrhea, rapid heart rate (chocolate), hypoglycemia (xylitol)."
    },
    "sources": [
     {
@@ -4873,7 +7729,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "베이킹 제품에 자일리톨 같은 감미료가 들어갈 수 있다고 안내"
+     "note": "베이킹 제품에 자일리톨 같은 감미료가 들어갈 수 있다고 안내",
+     "note_en": "Notes that baked goods may contain sweeteners such as xylitol"
     },
     {
      "key": "wsava",
@@ -4881,9 +7738,28 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Cake",
+   "aliases_en": [
+    "cake",
+    "birthday cake",
+    "sponge cake"
+   ],
+   "keywords_en": [
+    "sugar",
+    "chocolate",
+    "xylitol"
+   ],
+   "photo": {
+    "file": "assets/img/foods/cake.webp",
+    "title": "Slice of Lemon Cake.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Whoisjohngalt",
+    "page": "https://commons.wikimedia.org/wiki/File%3ASlice_of_Lemon_Cake.jpg"
+   }
   },
   {
    "id": "icecream",
@@ -4904,14 +7780,22 @@ window.MEOK_DATA = {
     "verdict": "아주 조금도 권하지 않아요.",
     "why": "유당과 당분, 지방이 많아 설사를 부르고, 초콜릿 맛은 테오브로민 위험이 있어요. 차가운 음식은 위장을 자극합니다.",
     "tip": "아이스크림 대신 얼린 플레인 요거트를 아주 소량 주는 편이 나아요.",
-    "symptoms": "설사, 구토, 복부 팽만."
+    "symptoms": "설사, 구토, 복부 팽만.",
+    "verdict_en": "Not even a small amount is recommended.",
+    "why_en": "Ice cream is high in lactose, sugar, and fat and causes diarrhea, and chocolate flavors carry a theobromine risk. Cold food also upsets the stomach.",
+    "tip_en": "A tiny amount of frozen plain yogurt is a better option than ice cream.",
+    "symptoms_en": "Diarrhea, vomiting, bloating."
    },
    "cat": {
     "level": "caution",
     "verdict": "아주 조금도 권하지 않아요.",
     "why": "유당과 당분, 지방이 많아 설사를 부르고, 초콜릿 맛은 테오브로민 위험이 있어요. 차가운 음식은 위장을 자극합니다.",
     "tip": "아이스크림 대신 얼린 플레인 요거트를 아주 소량 주는 편이 나아요.",
-    "symptoms": "설사, 구토, 복부 팽만."
+    "symptoms": "설사, 구토, 복부 팽만.",
+    "verdict_en": "Not even a small amount is recommended.",
+    "why_en": "Ice cream is high in lactose, sugar, and fat and causes diarrhea, and chocolate flavors carry a theobromine risk. Cold food also upsets the stomach.",
+    "tip_en": "A tiny amount of frozen plain yogurt is a better option than ice cream.",
+    "symptoms_en": "Diarrhea, vomiting, bloating."
    },
    "sources": [
     {
@@ -4920,7 +7804,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "유제품의 유당과 당분 섭취를 주의하라고 안내"
+     "note": "유제품의 유당과 당분 섭취를 주의하라고 안내",
+     "note_en": "Advises caution with lactose and sugar in dairy products"
     },
     {
      "key": "wsava",
@@ -4928,9 +7813,28 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Ice Cream",
+   "aliases_en": [
+    "ice cream",
+    "icecream",
+    "gelato"
+   ],
+   "keywords_en": [
+    "dairy",
+    "sugar",
+    "cold"
+   ],
+   "photo": {
+    "file": "assets/img/foods/icecream.webp",
+    "title": "Ice cream cone with spoon.jpg",
+    "license": "CC0",
+    "artist": "Thegreatmutata",
+    "page": "https://commons.wikimedia.org/wiki/File%3AIce_cream_cone_with_spoon.jpg"
+   }
   },
   {
    "id": "macadamia",
@@ -4950,14 +7854,22 @@ window.MEOK_DATA = {
     "verdict": "개에게는 중독성 견과류예요.",
     "why": "마카다미아는 개에서 뒷다리 마비와 떨림을 일으켜요. 원인 성분은 아직 밝혀지지 않았지만 체중 1kg당 2개 정도로도 증상이 나타납니다.",
     "tip": "견과류 믹스를 바닥에 두지 마세요. 먹었다면 양을 세어 병원에 알리세요.",
-    "symptoms": "뒷다리 허약, 떨림, 구토, 발열, 무기력."
+    "symptoms": "뒷다리 허약, 떨림, 구토, 발열, 무기력.",
+    "verdict_en": "Macadamia is toxic to dogs.",
+    "why_en": "Macadamia causes hind-leg weakness and tremors in dogs. The toxic compound is still unknown, but signs can appear with about 2 nuts per kg of body weight.",
+    "tip_en": "Do not leave mixed nuts on the floor. If eaten, count the nuts and tell your vet.",
+    "symptoms_en": "Hind-leg weakness, tremors, vomiting, fever, lethargy."
    },
    "cat": {
     "level": "danger",
     "verdict": "개에게는 중독성 견과류예요.",
     "why": "마카다미아는 개에서 뒷다리 마비와 떨림을 일으켜요. 원인 성분은 아직 밝혀지지 않았지만 체중 1kg당 2개 정도로도 증상이 나타납니다.",
     "tip": "견과류 믹스를 바닥에 두지 마세요. 먹었다면 양을 세어 병원에 알리세요.",
-    "symptoms": "뒷다리 허약, 떨림, 구토, 발열, 무기력."
+    "symptoms": "뒷다리 허약, 떨림, 구토, 발열, 무기력.",
+    "verdict_en": "Macadamia is toxic to dogs.",
+    "why_en": "Macadamia causes hind-leg weakness and tremors in dogs. The toxic compound is still unknown, but signs can appear with about 2 nuts per kg of body weight.",
+    "tip_en": "Do not leave mixed nuts on the floor. If eaten, count the nuts and tell your vet.",
+    "symptoms_en": "Hind-leg weakness, tremors, vomiting, fever, lethargy."
    },
    "sources": [
     {
@@ -4966,7 +7878,8 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Macadamia Nut Toxicosis in Dogs",
      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/macadamia-nut-toxicosis-in-dogs",
-     "note": "마카다미아 중독은 무기력·떨림·고체온을 일으킨다고 정리"
+     "note": "마카다미아 중독은 무기력·떨림·고체온을 일으킨다고 정리",
+     "note_en": "Notes that macadamia poisoning causes lethargy, tremors, and high body temperature"
     },
     {
      "key": "aspca_foods",
@@ -4974,7 +7887,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "마카다미아는 섭취 12시간 안에 증상이 나타난다고 안내"
+     "note": "마카다미아는 섭취 12시간 안에 증상이 나타난다고 안내",
+     "note_en": "Notes that signs appear within 12 hours of eating macadamia"
     },
     {
      "key": "pph_macadamia",
@@ -4982,9 +7896,28 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Macadamia Nuts",
      "url": "https://www.petpoisonhelpline.com/poison/macadamia-nuts/",
-     "note": "마카다미아는 신경과 근육 기능을 방해하고 췌장염도 일으킬 수 있다"
+     "note": "마카다미아는 신경과 근육 기능을 방해하고 췌장염도 일으킬 수 있다",
+     "note_en": "Macadamia interferes with nerve and muscle function and can also cause pancreatitis"
     }
-   ]
+   ],
+   "name_en": "Macadamia Nut",
+   "aliases_en": [
+    "macadamia",
+    "macadamia nut",
+    "macadamia nuts"
+   ],
+   "keywords_en": [
+    "nut",
+    "toxicity",
+    "weakness"
+   ],
+   "photo": {
+    "file": "assets/img/foods/macadamia.webp",
+    "title": "Macadamia nuts.jpg",
+    "license": "CC0",
+    "artist": "စာကလေး SarKaLay",
+    "page": "https://commons.wikimedia.org/wiki/File%3AMacadamia_nuts.jpg"
+   }
   },
   {
    "id": "almond",
@@ -5004,14 +7937,22 @@ window.MEOK_DATA = {
     "verdict": "잘게 부숴 1~2알만.",
     "why": "독성은 크지 않지만 지방과 섬유질이 많고, 통째로 주면 질식 위험이 있어요. 곰팡이가 있는 견과류는 금지입니다.",
     "tip": "무염 아몬드를 잘게 부숴 1~2알만 주세요.",
-    "symptoms": "설사, 구토, 질식."
+    "symptoms": "설사, 구토, 질식.",
+    "verdict_en": "Crushed, one or two nuts.",
+    "why_en": "Almonds are not strongly toxic, but they are high in fat and fiber, and whole nuts are a choking hazard. Moldy nuts are off-limits.",
+    "tip_en": "Crush one or two unsalted almonds and give only that.",
+    "symptoms_en": "Diarrhea, vomiting, choking."
    },
    "cat": {
     "level": "caution",
     "verdict": "잘게 부숴 1~2알만.",
     "why": "독성은 크지 않지만 지방과 섬유질이 많고, 통째로 주면 질식 위험이 있어요. 곰팡이가 있는 견과류는 금지입니다.",
     "tip": "무염 아몬드를 잘게 부숴 1~2알만 주세요.",
-    "symptoms": "설사, 구토, 질식."
+    "symptoms": "설사, 구토, 질식.",
+    "verdict_en": "Crushed, one or two nuts.",
+    "why_en": "Almonds are not strongly toxic, but they are high in fat and fiber, and whole nuts are a choking hazard. Moldy nuts are off-limits.",
+    "tip_en": "Crush one or two unsalted almonds and give only that.",
+    "symptoms_en": "Diarrhea, vomiting, choking."
    },
    "sources": [
     {
@@ -5020,7 +7961,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "견과류의 기름과 지방이 구토·설사·췌장염 위험이라고 안내"
+     "note": "견과류의 기름과 지방이 구토·설사·췌장염 위험이라고 안내",
+     "note_en": "Notes that the oils and fat in nuts risk vomiting, diarrhea, and pancreatitis"
     },
     {
      "key": "akc_human_foods",
@@ -5028,9 +7970,27 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "People Foods Dogs Can and Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/human-foods-dogs-can-and-cant-eat/",
-     "note": "견과류는 지방과 칼로리가 높아 소량만 주라고 안내"
+     "note": "견과류는 지방과 칼로리가 높아 소량만 주라고 안내",
+     "note_en": "Says nuts are high in fat and calories and should be given only in small amounts"
     }
-   ]
+   ],
+   "name_en": "Almond",
+   "aliases_en": [
+    "almond",
+    "almonds",
+    "roasted almonds"
+   ],
+   "keywords_en": [
+    "nut",
+    "fat"
+   ],
+   "photo": {
+    "file": "assets/img/foods/almond.webp",
+    "title": "Pecans, hazelnuts, walnuts, almonds, Brazil nuts on a table with logs 2.jpg",
+    "license": "CC0",
+    "artist": "Baileynorwood",
+    "page": "https://commons.wikimedia.org/wiki/File%3APecans%2C_hazelnuts%2C_walnuts%2C_almonds%2C_Brazil_nuts_on_a_table_with_logs_2.jpg"
+   }
   },
   {
    "id": "walnut",
@@ -5050,14 +8010,22 @@ window.MEOK_DATA = {
     "verdict": "곰팡이 독소가 걱정돼요.",
     "why": "호두 자체의 독성은 크지 않지만 상한 호두의 곰팡이 독소가 떨림과 구토를 일으켜요. 지방도 많습니다.",
     "tip": "깨끗한 호두를 잘게 부숴 아주 소량만. 맛이 이상하면 주지 마세요.",
-    "symptoms": "떨림, 구토, 설사."
+    "symptoms": "떨림, 구토, 설사.",
+    "verdict_en": "The worry is mold toxins.",
+    "why_en": "Walnuts themselves are not strongly toxic, but mold toxins in spoiled walnuts cause tremors and vomiting. They are also high in fat.",
+    "tip_en": "Crush a very small amount of fresh walnut. Do not feed any that tastes off.",
+    "symptoms_en": "Tremors, vomiting, diarrhea."
    },
    "cat": {
     "level": "caution",
     "verdict": "곰팡이 독소가 걱정돼요.",
     "why": "호두 자체의 독성은 크지 않지만 상한 호두의 곰팡이 독소가 떨림과 구토를 일으켜요. 지방도 많습니다.",
     "tip": "깨끗한 호두를 잘게 부숴 아주 소량만. 맛이 이상하면 주지 마세요.",
-    "symptoms": "떨림, 구토, 설사."
+    "symptoms": "떨림, 구토, 설사.",
+    "verdict_en": "The worry is mold toxins.",
+    "why_en": "Walnuts themselves are not strongly toxic, but mold toxins in spoiled walnuts cause tremors and vomiting. They are also high in fat.",
+    "tip_en": "Crush a very small amount of fresh walnut. Do not feed any that tastes off.",
+    "symptoms_en": "Tremors, vomiting, diarrhea."
    },
    "sources": [
     {
@@ -5066,7 +8034,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "호두 등 견과류의 지방 과다를 경고"
+     "note": "호두 등 견과류의 지방 과다를 경고",
+     "note_en": "Warns about excessive fat in walnuts and other nuts"
     },
     {
      "key": "wsava",
@@ -5074,9 +8043,28 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Walnut",
+   "aliases_en": [
+    "walnut",
+    "walnuts",
+    "shelled walnuts"
+   ],
+   "keywords_en": [
+    "nut",
+    "mold",
+    "tremor"
+   ],
+   "photo": {
+    "file": "assets/img/foods/walnut.webp",
+    "title": "Pecans, hazelnuts, walnuts, almonds, Brazil nuts on a table with logs 3.jpg",
+    "license": "CC0",
+    "artist": "Baileynorwood",
+    "page": "https://commons.wikimedia.org/wiki/File%3APecans%2C_hazelnuts%2C_walnuts%2C_almonds%2C_Brazil_nuts_on_a_table_with_logs_3.jpg"
+   }
   },
   {
    "id": "peanut",
@@ -5096,14 +8084,22 @@ window.MEOK_DATA = {
     "verdict": "무염 땅콩을 잘게 소량만.",
     "why": "곰팡이 독소(아플라톡신)와 지방, 질식 위험이 있어요. 소금과 양념이 묻은 땅콩은 금지입니다.",
     "tip": "무염 땅콩을 잘게 부숴 1~2알만 주세요.",
-    "symptoms": "구토, 설사, 간 손상(곰팡이 독소)."
+    "symptoms": "구토, 설사, 간 손상(곰팡이 독소).",
+    "verdict_en": "Unsalted peanuts, crushed, in small amounts.",
+    "why_en": "There are mold toxin (aflatoxin), fat, and choking risks. Peanuts coated in salt or seasoning are off-limits.",
+    "tip_en": "Crush one or two unsalted peanuts and give only that.",
+    "symptoms_en": "Vomiting, diarrhea, liver damage (mold toxins)."
    },
    "cat": {
     "level": "caution",
     "verdict": "무염 땅콩을 잘게 소량만.",
     "why": "곰팡이 독소(아플라톡신)와 지방, 질식 위험이 있어요. 소금과 양념이 묻은 땅콩은 금지입니다.",
     "tip": "무염 땅콩을 잘게 부숴 1~2알만 주세요.",
-    "symptoms": "구토, 설사, 간 손상(곰팡이 독소)."
+    "symptoms": "구토, 설사, 간 손상(곰팡이 독소).",
+    "verdict_en": "Unsalted peanuts, crushed, in small amounts.",
+    "why_en": "There are mold toxin (aflatoxin), fat, and choking risks. Peanuts coated in salt or seasoning are off-limits.",
+    "tip_en": "Crush one or two unsalted peanuts and give only that.",
+    "symptoms_en": "Vomiting, diarrhea, liver damage (mold toxins)."
    },
    "sources": [
     {
@@ -5112,7 +8108,8 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "People Foods Dogs Can and Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/human-foods-dogs-can-and-cant-eat/",
-     "note": "땅콩은 소량 가능하나 자일리톨이 든 제품은 금지라고 안내"
+     "note": "땅콩은 소량 가능하나 자일리톨이 든 제품은 금지라고 안내",
+     "note_en": "Says peanuts are fine in small amounts but products with xylitol are off-limits"
     },
     {
      "key": "aspca_foods",
@@ -5120,9 +8117,28 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "견과류의 지방 과다 위험을 경고"
+     "note": "견과류의 지방 과다 위험을 경고",
+     "note_en": "Warns about excessive fat in nuts"
     }
-   ]
+   ],
+   "name_en": "Peanut",
+   "aliases_en": [
+    "peanut",
+    "peanuts",
+    "roasted peanuts"
+   ],
+   "keywords_en": [
+    "nut",
+    "aflatoxin",
+    "choking"
+   ],
+   "photo": {
+    "file": "assets/img/foods/peanut.webp",
+    "title": "Peanuts (Arachis hypogaea) - in shell, shell cracked open, shelled, peeled.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Ivar Leidus",
+    "page": "https://commons.wikimedia.org/wiki/File%3APeanuts_%28Arachis_hypogaea%29_-_in_shell%2C_shell_cracked_open%2C_shelled%2C_peeled.jpg"
+   }
   },
   {
    "id": "pistachio",
@@ -5141,14 +8157,22 @@ window.MEOK_DATA = {
     "verdict": "껍질과 소금을 빼고 소량만.",
     "why": "염분이 높고 곰팡이 위험이 있어요. 껍질은 질식과 입 상처를 낼 수 있습니다.",
     "tip": "무염 피스타치오를 껍질 제거 후 잘게 부숴 1~2알만.",
-    "symptoms": "구토, 설사, 갈증."
+    "symptoms": "구토, 설사, 갈증.",
+    "verdict_en": "Shelled and unsalted, in small amounts.",
+    "why_en": "Pistachios are high in salt and carry a mold risk. The shells can cause choking and mouth injuries.",
+    "tip_en": "Shell one or two unsalted pistachios, crush them, and give only that.",
+    "symptoms_en": "Vomiting, diarrhea, thirst."
    },
    "cat": {
     "level": "caution",
     "verdict": "껍질과 소금을 빼고 소량만.",
     "why": "염분이 높고 곰팡이 위험이 있어요. 껍질은 질식과 입 상처를 낼 수 있습니다.",
     "tip": "무염 피스타치오를 껍질 제거 후 잘게 부숴 1~2알만.",
-    "symptoms": "구토, 설사, 갈증."
+    "symptoms": "구토, 설사, 갈증.",
+    "verdict_en": "Shelled and unsalted, in small amounts.",
+    "why_en": "Pistachios are high in salt and carry a mold risk. The shells can cause choking and mouth injuries.",
+    "tip_en": "Shell one or two unsalted pistachios, crush them, and give only that.",
+    "symptoms_en": "Vomiting, diarrhea, thirst."
    },
    "sources": [
     {
@@ -5157,7 +8181,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "견과류의 지방 과다 위험을 경고"
+     "note": "견과류의 지방 과다 위험을 경고",
+     "note_en": "Warns about excessive fat in nuts"
     },
     {
      "key": "wsava",
@@ -5165,9 +8190,27 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Pistachio",
+   "aliases_en": [
+    "pistachio",
+    "pistachios",
+    "shelled pistachios"
+   ],
+   "keywords_en": [
+    "nut",
+    "salt"
+   ],
+   "photo": {
+    "file": "assets/img/foods/pistachio.webp",
+    "title": "Pistachio nuts from Iran.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Amin",
+    "page": "https://commons.wikimedia.org/wiki/File%3APistachio_nuts_from_Iran.jpg"
+   }
   },
   {
    "id": "cashew",
@@ -5186,14 +8229,22 @@ window.MEOK_DATA = {
     "verdict": "볶은 캐슈넛은 소량만.",
     "why": "지방과 염분이 높고, 날 캐슈넛 껍질에는 자극 성분이 있어요.",
     "tip": "무염 캐슈넛을 잘게 부숴 1알 정도만 주세요.",
-    "symptoms": "설사, 구토, 복부 불편."
+    "symptoms": "설사, 구토, 복부 불편.",
+    "verdict_en": "Roasted cashews, in small amounts.",
+    "why_en": "Cashews are high in fat and salt, and the shells of raw cashews contain irritating compounds.",
+    "tip_en": "Crush one unsalted cashew and give only that.",
+    "symptoms_en": "Diarrhea, vomiting, abdominal discomfort."
    },
    "cat": {
     "level": "caution",
     "verdict": "볶은 캐슈넛은 소량만.",
     "why": "지방과 염분이 높고, 날 캐슈넛 껍질에는 자극 성분이 있어요.",
     "tip": "무염 캐슈넛을 잘게 부숴 1알 정도만 주세요.",
-    "symptoms": "설사, 구토, 복부 불편."
+    "symptoms": "설사, 구토, 복부 불편.",
+    "verdict_en": "Roasted cashews, in small amounts.",
+    "why_en": "Cashews are high in fat and salt, and the shells of raw cashews contain irritating compounds.",
+    "tip_en": "Crush one unsalted cashew and give only that.",
+    "symptoms_en": "Diarrhea, vomiting, abdominal discomfort."
    },
    "sources": [
     {
@@ -5202,7 +8253,8 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "People Foods Dogs Can and Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/human-foods-dogs-can-and-cant-eat/",
-     "note": "캐슈는 소량 가능하나 지방과 칼로리가 높다고 안내"
+     "note": "캐슈는 소량 가능하나 지방과 칼로리가 높다고 안내",
+     "note_en": "Says cashews are fine in small amounts but high in fat and calories"
     },
     {
      "key": "aspca_foods",
@@ -5210,9 +8262,27 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "견과류의 지방 과다 위험을 경고"
+     "note": "견과류의 지방 과다 위험을 경고",
+     "note_en": "Warns about excessive fat in nuts"
     }
-   ]
+   ],
+   "name_en": "Cashew",
+   "aliases_en": [
+    "cashew",
+    "cashews",
+    "roasted cashews"
+   ],
+   "keywords_en": [
+    "nut",
+    "salt"
+   ],
+   "photo": {
+    "file": "assets/img/foods/cashew.webp",
+    "title": "CASHEW NUTS.jpg",
+    "license": "CC0",
+    "artist": "Ranjithkumar Murugesan",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACASHEW_NUTS.jpg"
+   }
   },
   {
    "id": "honey",
@@ -5232,14 +8302,22 @@ window.MEOK_DATA = {
     "verdict": "아주 소량도 권하지 않아요.",
     "why": "당분이 매우 높고, 살균되지 않은 꿀에는 보툴리눔 포자가 있을 수 있어요. 어린 동물은 특히 위험합니다.",
     "tip": "꿀을 약에 섞어 먹이는 방법은 권하지 않아요. 필요하면 수의사에게 물어보세요.",
-    "symptoms": "설사, 복부 팽만, 식욕 저하."
+    "symptoms": "설사, 복부 팽만, 식욕 저하.",
+    "verdict_en": "Not recommended even in small amounts.",
+    "why_en": "Honey is very high in sugar, and unpasteurized honey can contain botulism spores. Young animals are especially at risk.",
+    "tip_en": "Do not hide medicine in honey. Ask your vet if you need help giving a dose.",
+    "symptoms_en": "Diarrhea, bloating, poor appetite."
    },
    "cat": {
     "level": "caution",
     "verdict": "아주 소량도 권하지 않아요.",
     "why": "당분이 매우 높고, 살균되지 않은 꿀에는 보툴리눔 포자가 있을 수 있어요. 어린 동물은 특히 위험합니다.",
     "tip": "꿀을 약에 섞어 먹이는 방법은 권하지 않아요. 필요하면 수의사에게 물어보세요.",
-    "symptoms": "설사, 복부 팽만, 식욕 저하."
+    "symptoms": "설사, 복부 팽만, 식욕 저하.",
+    "verdict_en": "Not recommended even in small amounts.",
+    "why_en": "Honey is very high in sugar, and unpasteurized honey can contain botulism spores. Young animals are especially at risk.",
+    "tip_en": "Do not hide medicine in honey. Ask your vet if you need help giving a dose.",
+    "symptoms_en": "Diarrhea, bloating, poor appetite."
    },
    "sources": [
     {
@@ -5248,7 +8326,8 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "People Foods Dogs Can and Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/human-foods-dogs-can-and-cant-eat/",
-     "note": "꿀은 대부분 당분이라 소량만 주라고 안내"
+     "note": "꿀은 대부분 당분이라 소량만 주라고 안내",
+     "note_en": "Says honey is mostly sugar and should be given only in small amounts"
     },
     {
      "key": "wsava",
@@ -5256,9 +8335,26 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Honey",
+   "aliases_en": [
+    "honey",
+    "raw honey"
+   ],
+   "keywords_en": [
+    "sugar",
+    "botulism"
+   ],
+   "photo": {
+    "file": "assets/img/foods/honey.webp",
+    "title": "Dipper stick and honey in a jar.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Shixart1985",
+    "page": "https://commons.wikimedia.org/wiki/File%3ADipper_stick_and_honey_in_a_jar.jpg"
+   }
   },
   {
    "id": "maplesyrup",
@@ -5279,14 +8375,22 @@ window.MEOK_DATA = {
     "verdict": "단맛은 필요 없어요.",
     "why": "당분이 높아 비만과 혈당 문제를 부르고, 물엿과 조청도 같아요.",
     "tip": "단맛을 원하면 당근이나 고구마 같은 자연 간식으로 대신하세요.",
-    "symptoms": "설사, 비만, 혈당 상승."
+    "symptoms": "설사, 비만, 혈당 상승.",
+    "verdict_en": "Pets do not need sweets.",
+    "why_en": "Maple syrup is high in sugar, which leads to obesity and blood sugar problems. Corn syrup and rice syrup are the same.",
+    "tip_en": "If your cat wants a sweet treat, use a natural snack like carrot or sweet potato instead.",
+    "symptoms_en": "Diarrhea, obesity, blood sugar spikes."
    },
    "cat": {
     "level": "caution",
     "verdict": "단맛은 필요 없어요.",
     "why": "당분이 높아 비만과 혈당 문제를 부르고, 물엿과 조청도 같아요.",
     "tip": "단맛을 원하면 당근이나 고구마 같은 자연 간식으로 대신하세요.",
-    "symptoms": "설사, 비만, 혈당 상승."
+    "symptoms": "설사, 비만, 혈당 상승.",
+    "verdict_en": "Pets do not need sweets.",
+    "why_en": "Maple syrup is high in sugar, which leads to obesity and blood sugar problems. Corn syrup and rice syrup are the same.",
+    "tip_en": "If your cat wants a sweet treat, use a natural snack like carrot or sweet potato instead.",
+    "symptoms_en": "Diarrhea, obesity, blood sugar spikes."
    },
    "sources": [
     {
@@ -5295,7 +8399,8 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     },
     {
      "key": "aspca_foods",
@@ -5303,9 +8408,27 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "당분 과다 섭취를 주의하라고 안내"
+     "note": "당분 과다 섭취를 주의하라고 안내",
+     "note_en": "Advises caution with excessive sugar intake"
     }
-   ]
+   ],
+   "name_en": "Maple Syrup",
+   "aliases_en": [
+    "maple syrup",
+    "syrup",
+    "corn syrup"
+   ],
+   "keywords_en": [
+    "sugar",
+    "sweetener"
+   ],
+   "photo": {
+    "file": "assets/img/foods/maplesyrup.webp",
+    "title": "Maple Syrup Bottles and Logs - Norfolk Country, Ontario.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Wiki.cullin",
+    "page": "https://commons.wikimedia.org/wiki/File%3AMaple_Syrup_Bottles_and_Logs_-_Norfolk_Country%2C_Ontario.jpg"
+   }
   },
   {
    "id": "sugar",
@@ -5326,14 +8449,22 @@ window.MEOK_DATA = {
     "verdict": "주지 않는 게 좋아요.",
     "why": "정제당은 영양 없이 혈당을 올리고 비만과 치아 문제를 일으켜요. 사람 과자 대부분에 들어 있습니다.",
     "tip": "사료에 설탕을 섞지 마세요. 간식은 사료량의 10% 이내로 제한하세요.",
-    "symptoms": "비만, 설사, 혈당 상승."
+    "symptoms": "비만, 설사, 혈당 상승.",
+    "verdict_en": "Better not to feed it.",
+    "why_en": "Refined sugar raises blood sugar with no nutritional value and contributes to obesity and dental problems. Most human sweets contain it.",
+    "tip_en": "Do not mix sugar into food. Keep treats under 10% of the daily diet.",
+    "symptoms_en": "Obesity, diarrhea, blood sugar spikes."
    },
    "cat": {
     "level": "caution",
     "verdict": "주지 않는 게 좋아요.",
     "why": "정제당은 영양 없이 혈당을 올리고 비만과 치아 문제를 일으켜요. 사람 과자 대부분에 들어 있습니다.",
     "tip": "사료에 설탕을 섞지 마세요. 간식은 사료량의 10% 이내로 제한하세요.",
-    "symptoms": "비만, 설사, 혈당 상승."
+    "symptoms": "비만, 설사, 혈당 상승.",
+    "verdict_en": "Better not to feed it.",
+    "why_en": "Refined sugar raises blood sugar with no nutritional value and contributes to obesity and dental problems. Most human sweets contain it.",
+    "tip_en": "Do not mix sugar into food. Keep treats under 10% of the daily diet.",
+    "symptoms_en": "Obesity, diarrhea, blood sugar spikes."
    },
    "sources": [
     {
@@ -5342,7 +8473,8 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     },
     {
      "key": "aspca_foods",
@@ -5350,9 +8482,27 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "당분과 소금 과다 섭취를 경고"
+     "note": "당분과 소금 과다 섭취를 경고",
+     "note_en": "Warns about excessive sugar and salt"
     }
-   ]
+   ],
+   "name_en": "Sugar",
+   "aliases_en": [
+    "sugar",
+    "white sugar",
+    "refined sugar"
+   ],
+   "keywords_en": [
+    "sweetener",
+    "empty calories"
+   ],
+   "photo": {
+    "file": "assets/img/foods/sugar.webp",
+    "title": "Granulated White Sugar with Large Crystals, Light Through the Crystals.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Tobias Erbsland",
+    "page": "https://commons.wikimedia.org/wiki/File%3AGranulated_White_Sugar_with_Large_Crystals%2C_Light_Through_the_Crystals.jpg"
+   }
   },
   {
    "id": "salt",
@@ -5373,14 +8523,22 @@ window.MEOK_DATA = {
     "verdict": "나트륨 중독은 치명적이에요.",
     "why": "소금을 많이 먹으면 나트륨 중독으로 구토, 경련, 혼수가 올 수 있어요. 체중 1kg당 2~3g 수준이 위험하고, 물이 부족하면 더 심해집니다.",
     "tip": "조미를 하지 마세요. 바닷물을 마시거나 소금을 핥지 않게 하세요.",
-    "symptoms": "구토, 설사, 심한 갈증, 경련, 혼수."
+    "symptoms": "구토, 설사, 심한 갈증, 경련, 혼수.",
+    "verdict_en": "Sodium poisoning can be fatal.",
+    "why_en": "Too much salt can cause sodium poisoning with vomiting, seizures, and coma. About 2-3 g per kg of body weight is dangerous, and dehydration makes it worse.",
+    "tip_en": "Do not season your pet's food. Do not let them drink seawater or lick salt.",
+    "symptoms_en": "Vomiting, diarrhea, severe thirst, seizures, coma."
    },
    "cat": {
     "level": "danger",
     "verdict": "나트륨 중독은 치명적이에요.",
     "why": "소금을 많이 먹으면 나트륨 중독으로 구토, 경련, 혼수가 올 수 있어요. 체중 1kg당 2~3g 수준이 위험하고, 물이 부족하면 더 심해집니다.",
     "tip": "조미를 하지 마세요. 바닷물을 마시거나 소금을 핥지 않게 하세요.",
-    "symptoms": "구토, 설사, 심한 갈증, 경련, 혼수."
+    "symptoms": "구토, 설사, 심한 갈증, 경련, 혼수.",
+    "verdict_en": "Sodium poisoning can be fatal.",
+    "why_en": "Too much salt can cause sodium poisoning with vomiting, seizures, and coma. About 2-3 g per kg of body weight is dangerous, and dehydration makes it worse.",
+    "tip_en": "Do not season your pet's food. Do not let them drink seawater or lick salt.",
+    "symptoms_en": "Vomiting, diarrhea, severe thirst, seizures, coma."
    },
    "sources": [
     {
@@ -5389,7 +8547,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "소금 과다는 갈증·전해질 이상·경련·사망으로 이어진다고 안내"
+     "note": "소금 과다는 갈증·전해질 이상·경련·사망으로 이어진다고 안내",
+     "note_en": "Notes that excess salt leads to thirst, electrolyte imbalance, seizures, and death"
     },
     {
      "key": "merck_salt",
@@ -5397,7 +8556,8 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Salt Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/salt-toxicosis/salt-toxicosis-in-animals",
-     "note": "소금 중독의 기전과 치료를 정리"
+     "note": "소금 중독의 기전과 치료를 정리",
+     "note_en": "Reviews the mechanism and treatment of salt poisoning"
     },
     {
      "key": "pph_salt",
@@ -5405,9 +8565,27 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Salt",
      "url": "https://www.petpoisonhelpline.com/poison/salt/",
-     "note": "소금은 구토·경련·사망을 일으킬 수 있다고 안내"
+     "note": "소금은 구토·경련·사망을 일으킬 수 있다고 안내",
+     "note_en": "Says salt can cause vomiting, seizures, and death"
     }
-   ]
+   ],
+   "name_en": "Salt",
+   "aliases_en": [
+    "salt",
+    "table salt",
+    "sodium"
+   ],
+   "keywords_en": [
+    "sodium",
+    "poisoning"
+   ],
+   "photo": {
+    "file": "assets/img/foods/salt.webp",
+    "title": "Table salt with salt shaker V1.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Poyraz 72",
+    "page": "https://commons.wikimedia.org/wiki/File%3ATable_salt_with_salt_shaker_V1.jpg"
+   }
   },
   {
    "id": "soy_sauce",
@@ -5428,14 +8606,22 @@ window.MEOK_DATA = {
     "verdict": "밥에 간장은 주지 마세요.",
     "why": "염분이 높고 밀과 대두, 첨가물이 들어 있어요. 반복되면 나트륨 과다와 위장 부담이 됩니다.",
     "tip": "간을 할 때도 간장을 쓰지 마세요. 무염으로 조리하세요.",
-    "symptoms": "갈증, 구토, 설사."
+    "symptoms": "갈증, 구토, 설사.",
+    "verdict_en": "Do not put soy sauce on rice for your cat.",
+    "why_en": "Soy sauce is high in salt and contains wheat, soy, and additives. Repeated exposure means too much sodium and stomach burden.",
+    "tip_en": "Do not use soy sauce for seasoning. Cook without salt.",
+    "symptoms_en": "Thirst, vomiting, diarrhea."
    },
    "cat": {
     "level": "caution",
     "verdict": "밥에 간장은 주지 마세요.",
     "why": "염분이 높고 밀과 대두, 첨가물이 들어 있어요. 반복되면 나트륨 과다와 위장 부담이 됩니다.",
     "tip": "간을 할 때도 간장을 쓰지 마세요. 무염으로 조리하세요.",
-    "symptoms": "갈증, 구토, 설사."
+    "symptoms": "갈증, 구토, 설사.",
+    "verdict_en": "Do not put soy sauce on rice for your cat.",
+    "why_en": "Soy sauce is high in salt and contains wheat, soy, and additives. Repeated exposure means too much sodium and stomach burden.",
+    "tip_en": "Do not use soy sauce for seasoning. Cook without salt.",
+    "symptoms_en": "Thirst, vomiting, diarrhea."
    },
    "sources": [
     {
@@ -5444,7 +8630,8 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Salt Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/salt-toxicosis/salt-toxicosis-in-animals",
-     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리"
+     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리",
+     "note_en": "Reviews the mechanism and treatment of salt poisoning from excess sodium"
     },
     {
      "key": "aspca_foods",
@@ -5452,9 +8639,27 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "소금 과다 섭취의 위험을 경고"
+     "note": "소금 과다 섭취의 위험을 경고",
+     "note_en": "Warns about the risks of too much salt"
     }
-   ]
+   ],
+   "name_en": "Soy Sauce",
+   "aliases_en": [
+    "soy sauce",
+    "shoyu",
+    "ganjang"
+   ],
+   "keywords_en": [
+    "sodium",
+    "seasoning"
+   ],
+   "photo": {
+    "file": "assets/img/foods/soy_sauce.webp",
+    "title": "LEE KUM KEE LIGHT SOY SAUCE BIG BOTTLE CHINA VERSION.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Dinkun Chen",
+    "page": "https://commons.wikimedia.org/wiki/File%3ALEE_KUM_KEE_LIGHT_SOY_SAUCE_BIG_BOTTLE_CHINA_VERSION.jpg"
+   }
   },
   {
    "id": "gochujang",
@@ -5476,14 +8681,22 @@ window.MEOK_DATA = {
     "verdict": "양념장은 모두 위험해요.",
     "why": "고추장과 쌈장에는 마늘, 양파, 고추, 염분이 들어 있어 위장 자극과 적혈구 손상 위험이 있어요.",
     "tip": "된장찌개와 쌈장도 주지 마세요. 양념이 묻은 채소는 물에 씻어도 충분하지 않아요.",
-    "symptoms": "구토, 설사, 갈증, 복통."
+    "symptoms": "구토, 설사, 갈증, 복통.",
+    "verdict_en": "All seasoning pastes are dangerous.",
+    "why_en": "Gochujang and ssamjang contain garlic, onion, chili, and salt, which irritate the stomach and risk red blood cell damage.",
+    "tip_en": "Do not give soybean paste stew or ssamjang either. Rinsing seasoned vegetables is not enough.",
+    "symptoms_en": "Vomiting, diarrhea, thirst, abdominal pain."
    },
    "cat": {
     "level": "danger",
     "verdict": "양념장은 모두 위험해요.",
     "why": "고추장과 쌈장에는 마늘, 양파, 고추, 염분이 들어 있어 위장 자극과 적혈구 손상 위험이 있어요.",
     "tip": "된장찌개와 쌈장도 주지 마세요. 양념이 묻은 채소는 물에 씻어도 충분하지 않아요.",
-    "symptoms": "구토, 설사, 갈증, 복통."
+    "symptoms": "구토, 설사, 갈증, 복통.",
+    "verdict_en": "All seasoning pastes are dangerous.",
+    "why_en": "Gochujang and ssamjang contain garlic, onion, chili, and salt, which irritate the stomach and risk red blood cell damage.",
+    "tip_en": "Do not give soybean paste stew or ssamjang either. Rinsing seasoned vegetables is not enough.",
+    "symptoms_en": "Vomiting, diarrhea, thirst, abdominal pain."
    },
    "sources": [
     {
@@ -5492,7 +8705,8 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Salt Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/salt-toxicosis/salt-toxicosis-in-animals",
-     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리"
+     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리",
+     "note_en": "Reviews the mechanism and treatment of salt poisoning from excess sodium"
     },
     {
      "key": "merck_allium",
@@ -5500,9 +8714,29 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Garlic and Onion (Allium spp) Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/garlic-and-onion-allium-spp-toxicosis-in-animals",
-     "note": "양파·마늘 등 Allium 중독의 기전과 치료를 정리"
+     "note": "양파·마늘 등 Allium 중독의 기전과 치료를 정리",
+     "note_en": "Reviews the mechanism and treatment of Allium poisoning from onion and garlic"
     }
-   ]
+   ],
+   "name_en": "Gochujang (Chili Paste)",
+   "aliases_en": [
+    "gochujang",
+    "chili paste",
+    "red pepper paste",
+    "ssamjang"
+   ],
+   "keywords_en": [
+    "seasoning",
+    "garlic",
+    "sodium"
+   ],
+   "photo": {
+    "file": "assets/img/foods/gochujang.webp",
+    "title": "Gochujang (chilli paste).jpg",
+    "license": "CC BY 4.0",
+    "artist": "온맘으로",
+    "page": "https://commons.wikimedia.org/wiki/File%3AGochujang_%28chilli_paste%29.jpg"
+   }
   },
   {
    "id": "mayo",
@@ -5522,14 +8756,22 @@ window.MEOK_DATA = {
     "verdict": "지방과 염분이 많아요.",
     "why": "기름과 달걀, 식초, 소금, 설탕이 들어 있어 췌장에 부담을 주고 소화가 어려워요.",
     "tip": "샐러드에 마요네즈를 넣어 주지 마세요.",
-    "symptoms": "설사, 구토, 복통."
+    "symptoms": "설사, 구토, 복통.",
+    "verdict_en": "High in fat and salt.",
+    "why_en": "Mayonnaise contains oil, egg, vinegar, salt, and sugar, which burden the pancreas and are hard to digest.",
+    "tip_en": "Do not add mayonnaise to your cat's salad.",
+    "symptoms_en": "Diarrhea, vomiting, abdominal pain."
    },
    "cat": {
     "level": "caution",
     "verdict": "지방과 염분이 많아요.",
     "why": "기름과 달걀, 식초, 소금, 설탕이 들어 있어 췌장에 부담을 주고 소화가 어려워요.",
     "tip": "샐러드에 마요네즈를 넣어 주지 마세요.",
-    "symptoms": "설사, 구토, 복통."
+    "symptoms": "설사, 구토, 복통.",
+    "verdict_en": "High in fat and salt.",
+    "why_en": "Mayonnaise contains oil, egg, vinegar, salt, and sugar, which burden the pancreas and are hard to digest.",
+    "tip_en": "Do not add mayonnaise to your cat's salad.",
+    "symptoms_en": "Diarrhea, vomiting, abdominal pain."
    },
    "sources": [
     {
@@ -5538,7 +8780,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "기름과 지방 과다가 췌장염 위험이라고 안내"
+     "note": "기름과 지방 과다가 췌장염 위험이라고 안내",
+     "note_en": "Notes that excess oil and fat risk pancreatitis"
     },
     {
      "key": "wsava",
@@ -5546,9 +8789,27 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Mayonnaise",
+   "aliases_en": [
+    "mayonnaise",
+    "mayo"
+   ],
+   "keywords_en": [
+    "fat",
+    "egg",
+    "sodium"
+   ],
+   "photo": {
+    "file": "assets/img/foods/mayo.webp",
+    "title": "Mayonnaise (1).jpg",
+    "license": "CC BY 2.0",
+    "artist": "jules",
+    "page": "https://commons.wikimedia.org/wiki/File%3AMayonnaise_%281%29.jpg"
+   }
   },
   {
    "id": "chips",
@@ -5569,14 +8830,22 @@ window.MEOK_DATA = {
     "verdict": "기름과 소금 덩어리예요.",
     "why": "튀긴 과자에는 지방과 염분, 조미료가 많고 양파·마늘 분말이 들어간 제품도 있어요.",
     "tip": "봉지를 바닥에 두지 마세요. 한 조각도 권하지 않아요.",
-    "symptoms": "갈증, 설사, 구토."
+    "symptoms": "갈증, 설사, 구토.",
+    "verdict_en": "A lump of oil and salt.",
+    "why_en": "Fried snacks are high in fat, salt, and flavorings, and some contain onion or garlic powder.",
+    "tip_en": "Do not leave the bag on the floor. Not even one chip is recommended.",
+    "symptoms_en": "Thirst, diarrhea, vomiting."
    },
    "cat": {
     "level": "caution",
     "verdict": "기름과 소금 덩어리예요.",
     "why": "튀긴 과자에는 지방과 염분, 조미료가 많고 양파·마늘 분말이 들어간 제품도 있어요.",
     "tip": "봉지를 바닥에 두지 마세요. 한 조각도 권하지 않아요.",
-    "symptoms": "갈증, 설사, 구토."
+    "symptoms": "갈증, 설사, 구토.",
+    "verdict_en": "A lump of oil and salt.",
+    "why_en": "Fried snacks are high in fat, salt, and flavorings, and some contain onion or garlic powder.",
+    "tip_en": "Do not leave the bag on the floor. Not even one chip is recommended.",
+    "symptoms_en": "Thirst, diarrhea, vomiting."
    },
    "sources": [
     {
@@ -5585,7 +8854,8 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Salt Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/salt-toxicosis/salt-toxicosis-in-animals",
-     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리"
+     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리",
+     "note_en": "Reviews the mechanism and treatment of salt poisoning from excess sodium"
     },
     {
      "key": "aspca_foods",
@@ -5593,9 +8863,28 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "사람 음식의 소금·지방 과다 섭취 위험을 경고"
+     "note": "사람 음식의 소금·지방 과다 섭취 위험을 경고",
+     "note_en": "Warns about excessive salt and fat in human food"
     }
-   ]
+   ],
+   "name_en": "Potato Chips",
+   "aliases_en": [
+    "chips",
+    "potato chips",
+    "crisps"
+   ],
+   "keywords_en": [
+    "fried",
+    "salt",
+    "fat"
+   ],
+   "photo": {
+    "file": "assets/img/foods/chips.webp",
+    "title": "Air-fried potato chips.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "NeoBatfreak",
+    "page": "https://commons.wikimedia.org/wiki/File%3AAir-fried_potato_chips.jpg"
+   }
   },
   {
    "id": "popcorn",
@@ -5615,14 +8904,22 @@ window.MEOK_DATA = {
     "verdict": "무염·무버터만 아주 소량.",
     "why": "버터와 소금이 많고, 튀어 오른 팝콘은 질식 위험이 있어요. 카라멜 팝콘은 당분이 매우 높습니다.",
     "tip": "무염 팝콘을 잘게 부숴 조금만 주세요.",
-    "symptoms": "질식, 설사, 갈증."
+    "symptoms": "질식, 설사, 갈증.",
+    "verdict_en": "Unsalted and unbuttered, only a tiny amount.",
+    "why_en": "Popcorn is high in butter and salt, and the popped kernels are a choking hazard. Caramel popcorn is extremely high in sugar.",
+    "tip_en": "Crush plain unsalted popcorn and give only a little.",
+    "symptoms_en": "Choking, diarrhea, thirst."
    },
    "cat": {
     "level": "caution",
     "verdict": "무염·무버터만 아주 소량.",
     "why": "버터와 소금이 많고, 튀어 오른 팝콘은 질식 위험이 있어요. 카라멜 팝콘은 당분이 매우 높습니다.",
     "tip": "무염 팝콘을 잘게 부숴 조금만 주세요.",
-    "symptoms": "질식, 설사, 갈증."
+    "symptoms": "질식, 설사, 갈증.",
+    "verdict_en": "Unsalted and unbuttered, only a tiny amount.",
+    "why_en": "Popcorn is high in butter and salt, and the popped kernels are a choking hazard. Caramel popcorn is extremely high in sugar.",
+    "tip_en": "Crush plain unsalted popcorn and give only a little.",
+    "symptoms_en": "Choking, diarrhea, thirst."
    },
    "sources": [
     {
@@ -5631,7 +8928,8 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "People Foods Dogs Can and Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/human-foods-dogs-can-and-cant-eat/",
-     "note": "무염·무버터 에어팝콘만 소량 가능하다고 안내"
+     "note": "무염·무버터 에어팝콘만 소량 가능하다고 안내",
+     "note_en": "Says only unsalted, unbuttered air-popped popcorn is acceptable in small amounts"
     },
     {
      "key": "merck_salt",
@@ -5639,9 +8937,27 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Salt Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/salt-toxicosis/salt-toxicosis-in-animals",
-     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리"
+     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리",
+     "note_en": "Reviews the mechanism and treatment of salt poisoning from excess sodium"
     }
-   ]
+   ],
+   "name_en": "Popcorn",
+   "aliases_en": [
+    "popcorn",
+    "popped corn"
+   ],
+   "keywords_en": [
+    "choking",
+    "butter",
+    "salt"
+   ],
+   "photo": {
+    "file": "assets/img/foods/popcorn.webp",
+    "title": "Bowl of Popcorn (Unsplash).jpg",
+    "license": "CC0",
+    "artist": "Alex Munsell alexmunsell",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABowl_of_Popcorn_%28Unsplash%29.jpg"
+   }
   },
   {
    "id": "cracker",
@@ -5661,14 +8977,22 @@ window.MEOK_DATA = {
     "verdict": "짠 크래커는 주지 마세요.",
     "why": "소금과 기름, 밀가루로 만들어져 나트륨과 열량이 높아요.",
     "tip": "무염 크래커를 아주 조금만. 자주 주지 마세요.",
-    "symptoms": "갈증, 설사."
+    "symptoms": "갈증, 설사.",
+    "verdict_en": "Do not give salty crackers.",
+    "why_en": "Crackers are made with salt, oil, and flour, so they are high in sodium and calories.",
+    "tip_en": "A very small piece of unsalted cracker. Do not make it routine.",
+    "symptoms_en": "Thirst, diarrhea."
    },
    "cat": {
     "level": "caution",
     "verdict": "짠 크래커는 주지 마세요.",
     "why": "소금과 기름, 밀가루로 만들어져 나트륨과 열량이 높아요.",
     "tip": "무염 크래커를 아주 조금만. 자주 주지 마세요.",
-    "symptoms": "갈증, 설사."
+    "symptoms": "갈증, 설사.",
+    "verdict_en": "Do not give salty crackers.",
+    "why_en": "Crackers are made with salt, oil, and flour, so they are high in sodium and calories.",
+    "tip_en": "A very small piece of unsalted cracker. Do not make it routine.",
+    "symptoms_en": "Thirst, diarrhea."
    },
    "sources": [
     {
@@ -5677,7 +9001,8 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Salt Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/salt-toxicosis/salt-toxicosis-in-animals",
-     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리"
+     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리",
+     "note_en": "Reviews the mechanism and treatment of salt poisoning from excess sodium"
     },
     {
      "key": "wsava",
@@ -5685,9 +9010,27 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Crackers",
+   "aliases_en": [
+    "cracker",
+    "crackers",
+    "biscuit"
+   ],
+   "keywords_en": [
+    "salt",
+    "wheat"
+   ],
+   "photo": {
+    "file": "assets/img/foods/cracker.webp",
+    "title": "HK food 梳打餅乾 Soda biscuits crackers June 2024 R12S 01.jpg",
+    "license": "CC0",
+    "artist": "SZolramui Hwa Griom",
+    "page": "https://commons.wikimedia.org/wiki/File%3AHK_food_%E6%A2%B3%E6%89%93%E9%A4%85%E4%B9%BE_Soda_biscuits_crackers_June_2024_R12S_01.jpg"
+   }
   },
   {
    "id": "cookie",
@@ -5709,14 +9052,22 @@ window.MEOK_DATA = {
     "verdict": "재료 확인이 필수예요.",
     "why": "초콜릿, 건포도, 자일리톨, 견과류가 들어간 쿠키가 많아 위험해요. 설탕과 버터도 많습니다.",
     "tip": "성분표를 확인하고, 위험 재료가 하나라도 있으면 주지 마세요.",
-    "symptoms": "구토, 설사, 빠른 심박, 저혈당."
+    "symptoms": "구토, 설사, 빠른 심박, 저혈당.",
+    "verdict_en": "Checking the ingredients is essential.",
+    "why_en": "Many cookies contain chocolate, raisins, xylitol, or nuts, all of which are dangerous. They are also high in sugar and butter.",
+    "tip_en": "Check the ingredient list, and do not feed if any risky ingredient is present.",
+    "symptoms_en": "Vomiting, diarrhea, rapid heart rate, hypoglycemia."
    },
    "cat": {
     "level": "caution",
     "verdict": "재료 확인이 필수예요.",
     "why": "초콜릿, 건포도, 자일리톨, 견과류가 들어간 쿠키가 많아 위험해요. 설탕과 버터도 많습니다.",
     "tip": "성분표를 확인하고, 위험 재료가 하나라도 있으면 주지 마세요.",
-    "symptoms": "구토, 설사, 빠른 심박, 저혈당."
+    "symptoms": "구토, 설사, 빠른 심박, 저혈당.",
+    "verdict_en": "Checking the ingredients is essential.",
+    "why_en": "Many cookies contain chocolate, raisins, xylitol, or nuts, all of which are dangerous. They are also high in sugar and butter.",
+    "tip_en": "Check the ingredient list, and do not feed if any risky ingredient is present.",
+    "symptoms_en": "Vomiting, diarrhea, rapid heart rate, hypoglycemia."
    },
    "sources": [
     {
@@ -5725,7 +9076,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "쿠키에 초콜릿·건포도·자일리톨이 들 수 있다고 안내"
+     "note": "쿠키에 초콜릿·건포도·자일리톨이 들 수 있다고 안내",
+     "note_en": "Notes that cookies may contain chocolate, raisins, or xylitol"
     },
     {
      "key": "wsava",
@@ -5733,9 +9085,28 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Cookie",
+   "aliases_en": [
+    "cookie",
+    "cookies",
+    "biscuit"
+   ],
+   "keywords_en": [
+    "sugar",
+    "chocolate",
+    "raisin"
+   ],
+   "photo": {
+    "file": "assets/img/foods/cookie.webp",
+    "title": "Gingerbread Cookies on Table.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "GutMaze",
+    "page": "https://commons.wikimedia.org/wiki/File%3AGingerbread_Cookies_on_Table.jpg"
+   }
   },
   {
    "id": "jelly",
@@ -5757,14 +9128,22 @@ window.MEOK_DATA = {
     "verdict": "질식 위험이 커요.",
     "why": "말랑한 젤리는 목에 달라붙어 질식할 수 있고, 무설탕 젤리에는 자일리톨이 들어 있어요.",
     "tip": "젤리를 주지 말고, 아이가 손에 들지 않게 하세요.",
-    "symptoms": "질식, 구토, 저혈당(자일리톨)."
+    "symptoms": "질식, 구토, 저혈당(자일리톨).",
+    "verdict_en": "A serious choking hazard.",
+    "why_en": "Soft jelly can stick in the throat and cause choking, and sugar-free jelly contains xylitol.",
+    "tip_en": "Do not give jelly, and keep it out of your cat's reach.",
+    "symptoms_en": "Choking, vomiting, hypoglycemia (xylitol)."
    },
    "cat": {
     "level": "caution",
     "verdict": "질식 위험이 커요.",
     "why": "말랑한 젤리는 목에 달라붙어 질식할 수 있고, 무설탕 젤리에는 자일리톨이 들어 있어요.",
     "tip": "젤리를 주지 말고, 아이가 손에 들지 않게 하세요.",
-    "symptoms": "질식, 구토, 저혈당(자일리톨)."
+    "symptoms": "질식, 구토, 저혈당(자일리톨).",
+    "verdict_en": "A serious choking hazard.",
+    "why_en": "Soft jelly can stick in the throat and cause choking, and sugar-free jelly contains xylitol.",
+    "tip_en": "Do not give jelly, and keep it out of your cat's reach.",
+    "symptoms_en": "Choking, vomiting, hypoglycemia (xylitol)."
    },
    "sources": [
     {
@@ -5773,7 +9152,8 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Xylitol",
      "url": "https://www.petpoisonhelpline.com/poison/xylitol/",
-     "note": "무설탕 젤리에 자일리톨이 들어 있다고 안내"
+     "note": "무설탕 젤리에 자일리톨이 들어 있다고 안내",
+     "note_en": "Notes that sugar-free jelly contains xylitol"
     },
     {
      "key": "fda_xylitol",
@@ -5781,9 +9161,28 @@ window.MEOK_DATA = {
      "orgFull": "U.S. Food and Drug Administration (FDA)",
      "title": "Paws Off Xylitol; It's Dangerous for Dogs",
      "url": "https://www.fda.gov/consumers/consumer-updates/paws-xylitol-its-dangerous-dogs",
-     "note": "젤리·과자류의 자일리톨을 주의하라고 경고"
+     "note": "젤리·과자류의 자일리톨을 주의하라고 경고",
+     "note_en": "Warns about xylitol in jelly and sweets"
     }
-   ]
+   ],
+   "name_en": "Jelly Candy",
+   "aliases_en": [
+    "jelly",
+    "gummy",
+    "gummy bear",
+    "jelly candy"
+   ],
+   "keywords_en": [
+    "choking",
+    "xylitol"
+   ],
+   "photo": {
+    "file": "assets/img/foods/jelly.webp",
+    "title": "Haribo green jelly babies.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Secretlondon",
+    "page": "https://commons.wikimedia.org/wiki/File%3AHaribo_green_jelly_babies.jpg"
+   }
   },
   {
    "id": "candy",
@@ -5805,14 +9204,22 @@ window.MEOK_DATA = {
     "verdict": "사탕은 자일리톨과 질식 위험.",
     "why": "무설탕 사탕에는 자일리톨이 흔하고, 딱딱한 사탕은 질식과 치아 손상을 일으켜요.",
     "tip": "사탕을 바닥에 떨어뜨리지 마세요. 먹었다면 제품명을 확인하세요.",
-    "symptoms": "질식, 구토, 저혈당."
+    "symptoms": "질식, 구토, 저혈당.",
+    "verdict_en": "Candy brings xylitol and choking risks.",
+    "why_en": "Sugar-free candy often contains xylitol, and hard candy causes choking and tooth damage.",
+    "tip_en": "Do not drop candy on the floor. If eaten, check the product name.",
+    "symptoms_en": "Choking, vomiting, hypoglycemia."
    },
    "cat": {
     "level": "danger",
     "verdict": "사탕은 자일리톨과 질식 위험.",
     "why": "무설탕 사탕에는 자일리톨이 흔하고, 딱딱한 사탕은 질식과 치아 손상을 일으켜요.",
     "tip": "사탕을 바닥에 떨어뜨리지 마세요. 먹었다면 제품명을 확인하세요.",
-    "symptoms": "질식, 구토, 저혈당."
+    "symptoms": "질식, 구토, 저혈당.",
+    "verdict_en": "Candy brings xylitol and choking risks.",
+    "why_en": "Sugar-free candy often contains xylitol, and hard candy causes choking and tooth damage.",
+    "tip_en": "Do not drop candy on the floor. If eaten, check the product name.",
+    "symptoms_en": "Choking, vomiting, hypoglycemia."
    },
    "sources": [
     {
@@ -5821,7 +9228,8 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Xylitol",
      "url": "https://www.petpoisonhelpline.com/poison/xylitol/",
-     "note": "캔디와 민트의 자일리톨을 주의하라고 안내"
+     "note": "캔디와 민트의 자일리톨을 주의하라고 안내",
+     "note_en": "Advises caution with xylitol in candy and mints"
     },
     {
      "key": "fda_xylitol",
@@ -5829,9 +9237,28 @@ window.MEOK_DATA = {
      "orgFull": "U.S. Food and Drug Administration (FDA)",
      "title": "Paws Off Xylitol; It's Dangerous for Dogs",
      "url": "https://www.fda.gov/consumers/consumer-updates/paws-xylitol-its-dangerous-dogs",
-     "note": "무설탕 사탕의 자일리톨 위험을 경고"
+     "note": "무설탕 사탕의 자일리톨 위험을 경고",
+     "note_en": "Warns about the xylitol risk in sugar-free candy"
     }
-   ]
+   ],
+   "name_en": "Candy",
+   "aliases_en": [
+    "candy",
+    "candies",
+    "sweets",
+    "mint"
+   ],
+   "keywords_en": [
+    "xylitol",
+    "choking"
+   ],
+   "photo": {
+    "file": "assets/img/foods/candy.webp",
+    "title": "Pastel Peppermint Candy Buttons by Andie's Specialty Sweets IMG 3169.JPG",
+    "license": "CC BY-SA 3.0",
+    "artist": "Sweetisfaction",
+    "page": "https://commons.wikimedia.org/wiki/File%3APastel_Peppermint_Candy_Buttons_by_Andie%27s_Specialty_Sweets_IMG_3169.JPG"
+   }
   },
   {
    "id": "soda",
@@ -5853,14 +9280,22 @@ window.MEOK_DATA = {
     "verdict": "마시지 말고 물을 주세요.",
     "why": "당분과 탄산, 카페인이 들어 있고 콜라는 카페인 함량이 높아요. 탄산은 위를 부풀립니다.",
     "tip": "컵을 바닥에 두지 마세요. 물만 주세요.",
-    "symptoms": "가스, 설사, 흥분(카페인)."
+    "symptoms": "가스, 설사, 흥분(카페인).",
+    "verdict_en": "Do not let your cat drink it - offer water.",
+    "why_en": "Soda contains sugar, carbonation, and caffeine, and colas are especially high in caffeine. Carbonation bloats the stomach.",
+    "tip_en": "Do not leave cups on the floor. Offer water only.",
+    "symptoms_en": "Gas, diarrhea, hyperactivity (caffeine)."
    },
    "cat": {
     "level": "caution",
     "verdict": "마시지 말고 물을 주세요.",
     "why": "당분과 탄산, 카페인이 들어 있고 콜라는 카페인 함량이 높아요. 탄산은 위를 부풀립니다.",
     "tip": "컵을 바닥에 두지 마세요. 물만 주세요.",
-    "symptoms": "가스, 설사, 흥분(카페인)."
+    "symptoms": "가스, 설사, 흥분(카페인).",
+    "verdict_en": "Do not let your cat drink it - offer water.",
+    "why_en": "Soda contains sugar, carbonation, and caffeine, and colas are especially high in caffeine. Carbonation bloats the stomach.",
+    "tip_en": "Do not leave cups on the floor. Offer water only.",
+    "symptoms_en": "Gas, diarrhea, hyperactivity (caffeine)."
    },
    "sources": [
     {
@@ -5869,7 +9304,8 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Caffeine",
      "url": "https://www.petpoisonhelpline.com/poison/caffeine/",
-     "note": "탄산음료에 카페인이 들어 있다고 안내"
+     "note": "탄산음료에 카페인이 들어 있다고 안내",
+     "note_en": "Notes that soda contains caffeine"
     },
     {
      "key": "aspca_foods",
@@ -5877,9 +9313,29 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "당분과 카페인 섭취를 주의하라고 안내"
+     "note": "당분과 카페인 섭취를 주의하라고 안내",
+     "note_en": "Advises caution with sugar and caffeine"
     }
-   ]
+   ],
+   "name_en": "Soda",
+   "aliases_en": [
+    "soda",
+    "cola",
+    "soft drink",
+    "carbonated drink"
+   ],
+   "keywords_en": [
+    "sugar",
+    "caffeine",
+    "carbonation"
+   ],
+   "photo": {
+    "file": "assets/img/foods/soda.webp",
+    "title": "Fentimans Cherry Cola bottle and drinking glasses.jpg",
+    "license": "CC0",
+    "artist": "Wiki.cullin",
+    "page": "https://commons.wikimedia.org/wiki/File%3AFentimans_Cherry_Cola_bottle_and_drinking_glasses.jpg"
+   }
   },
   {
    "id": "orange_juice",
@@ -5900,14 +9356,22 @@ window.MEOK_DATA = {
     "verdict": "주스보다 물이 좋아요.",
     "why": "과일주스는 당분이 농축돼 있고 산성이 강해 설사와 치아 손상을 일으켜요.",
     "tip": "주스를 주지 말고 물을 주세요. 과일은 소량 생과로만.",
-    "symptoms": "설사, 복부 불편."
+    "symptoms": "설사, 복부 불편.",
+    "verdict_en": "Water is better than juice.",
+    "why_en": "Fruit juice is concentrated sugar and strongly acidic, causing diarrhea and tooth damage.",
+    "tip_en": "Do not give juice - offer water. Fruit should only be a small amount of fresh fruit.",
+    "symptoms_en": "Diarrhea, abdominal discomfort."
    },
    "cat": {
     "level": "caution",
     "verdict": "주스보다 물이 좋아요.",
     "why": "과일주스는 당분이 농축돼 있고 산성이 강해 설사와 치아 손상을 일으켜요.",
     "tip": "주스를 주지 말고 물을 주세요. 과일은 소량 생과로만.",
-    "symptoms": "설사, 복부 불편."
+    "symptoms": "설사, 복부 불편.",
+    "verdict_en": "Water is better than juice.",
+    "why_en": "Fruit juice is concentrated sugar and strongly acidic, causing diarrhea and tooth damage.",
+    "tip_en": "Do not give juice - offer water. Fruit should only be a small amount of fresh fruit.",
+    "symptoms_en": "Diarrhea, abdominal discomfort."
    },
    "sources": [
     {
@@ -5916,7 +9380,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "감귤류의 산과 정유가 자극을 줄 수 있다고 안내"
+     "note": "감귤류의 산과 정유가 자극을 줄 수 있다고 안내",
+     "note_en": "Notes that citrus acids and essential oils can be irritating"
     },
     {
      "key": "wsava",
@@ -5924,9 +9389,28 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Orange Juice",
+   "aliases_en": [
+    "orange juice",
+    "juice",
+    "fruit juice"
+   ],
+   "keywords_en": [
+    "sugar",
+    "acid",
+    "citrus"
+   ],
+   "photo": {
+    "file": "assets/img/foods/orange_juice.webp",
+    "title": "A glass of orange juice (2014-12-23).JPG",
+    "license": "CC BY-SA 4.0",
+    "artist": "Lombroso",
+    "page": "https://commons.wikimedia.org/wiki/File%3AA_glass_of_orange_juice_%282014-12-23%29.JPG"
+   }
   },
   {
    "id": "sports_drink",
@@ -5947,14 +9431,22 @@ window.MEOK_DATA = {
     "verdict": "설사할 때만 아주 소량.",
     "why": "당분과 나트륨이 들어 있어 평소에는 필요 없어요. 심한 설사나 구토로 수의사가 권할 때만 소량 쓰세요.",
     "tip": "평소 갈증에는 물을 주세요.",
-    "symptoms": "설사, 복부 팽만."
+    "symptoms": "설사, 복부 팽만.",
+    "verdict_en": "Only a tiny amount during diarrhea.",
+    "why_en": "Sports drinks contain sugar and sodium and are unnecessary day to day. Use a small amount only when a vet recommends it for severe diarrhea or vomiting.",
+    "tip_en": "For everyday thirst, offer water.",
+    "symptoms_en": "Diarrhea, bloating."
    },
    "cat": {
     "level": "caution",
     "verdict": "설사할 때만 아주 소량.",
     "why": "당분과 나트륨이 들어 있어 평소에는 필요 없어요. 심한 설사나 구토로 수의사가 권할 때만 소량 쓰세요.",
     "tip": "평소 갈증에는 물을 주세요.",
-    "symptoms": "설사, 복부 팽만."
+    "symptoms": "설사, 복부 팽만.",
+    "verdict_en": "Only a tiny amount during diarrhea.",
+    "why_en": "Sports drinks contain sugar and sodium and are unnecessary day to day. Use a small amount only when a vet recommends it for severe diarrhea or vomiting.",
+    "tip_en": "For everyday thirst, offer water.",
+    "symptoms_en": "Diarrhea, bloating."
    },
    "sources": [
     {
@@ -5963,7 +9455,8 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Salt Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/salt-toxicosis/salt-toxicosis-in-animals",
-     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리"
+     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리",
+     "note_en": "Reviews the mechanism and treatment of salt poisoning from excess sodium"
     },
     {
      "key": "wsava",
@@ -5971,9 +9464,28 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Sports Drink",
+   "aliases_en": [
+    "sports drink",
+    "isotonic drink",
+    "electrolyte drink",
+    "gatorade"
+   ],
+   "keywords_en": [
+    "electrolyte",
+    "sugar"
+   ],
+   "photo": {
+    "file": "assets/img/foods/sports_drink.webp",
+    "title": "Gatorade Thirst Quencher.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Fotonovela",
+    "page": "https://commons.wikimedia.org/wiki/File%3AGatorade_Thirst_Quencher.jpg"
+   }
   },
   {
    "id": "peanut_butter",
@@ -5992,14 +9504,22 @@ window.MEOK_DATA = {
     "verdict": "무첨가 제품만 아주 소량.",
     "why": "자일리톨이 들어간 제품이 많고, 염분과 지방도 높아요. 알레르기 반응도 드물게 있습니다.",
     "tip": "성분표에 땅콩만 있는 제품을 손가락 끝만큼 발라 주세요.",
-    "symptoms": "구토, 설사, 저혈당(자일리톨), 알레르기."
+    "symptoms": "구토, 설사, 저혈당(자일리톨), 알레르기.",
+    "verdict_en": "Only additive-free products, in tiny amounts.",
+    "why_en": "Many peanut butters contain xylitol, and they are also high in salt and fat. Allergic reactions are rare but possible.",
+    "tip_en": "Choose a product whose ingredients are only peanuts and smear a fingertip amount.",
+    "symptoms_en": "Vomiting, diarrhea, hypoglycemia (xylitol), allergic reaction."
    },
    "cat": {
     "level": "caution",
     "verdict": "무첨가 제품만 아주 소량.",
     "why": "자일리톨이 들어간 제품이 많고, 염분과 지방도 높아요. 알레르기 반응도 드물게 있습니다.",
     "tip": "성분표에 땅콩만 있는 제품을 손가락 끝만큼 발라 주세요.",
-    "symptoms": "구토, 설사, 저혈당(자일리톨), 알레르기."
+    "symptoms": "구토, 설사, 저혈당(자일리톨), 알레르기.",
+    "verdict_en": "Only additive-free products, in tiny amounts.",
+    "why_en": "Many peanut butters contain xylitol, and they are also high in salt and fat. Allergic reactions are rare but possible.",
+    "tip_en": "Choose a product whose ingredients are only peanuts and smear a fingertip amount.",
+    "symptoms_en": "Vomiting, diarrhea, hypoglycemia (xylitol), allergic reaction."
    },
    "sources": [
     {
@@ -6008,7 +9528,8 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "People Foods Dogs Can and Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/human-foods-dogs-can-and-cant-eat/",
-     "note": "땅콩버터는 자일리톨 함유 여부를 반드시 확인하라고 안내"
+     "note": "땅콩버터는 자일리톨 함유 여부를 반드시 확인하라고 안내",
+     "note_en": "Says to always check peanut butter for xylitol"
     },
     {
      "key": "fda_xylitol",
@@ -6016,9 +9537,27 @@ window.MEOK_DATA = {
      "orgFull": "U.S. Food and Drug Administration (FDA)",
      "title": "Paws Off Xylitol; It's Dangerous for Dogs",
      "url": "https://www.fda.gov/consumers/consumer-updates/paws-xylitol-its-dangerous-dogs",
-     "note": "자일리톨이 든 제품은 개에게 치명적이라고 경고"
+     "note": "자일리톨이 든 제품은 개에게 치명적이라고 경고",
+     "note_en": "Warns that products containing xylitol are deadly to dogs"
     }
-   ]
+   ],
+   "name_en": "Peanut Butter",
+   "aliases_en": [
+    "peanut butter",
+    "pb"
+   ],
+   "keywords_en": [
+    "xylitol",
+    "fat",
+    "nuts"
+   ],
+   "photo": {
+    "file": "assets/img/foods/peanut_butter.webp",
+    "title": "Peanut butter glass.jpg",
+    "license": "CC BY 4.0",
+    "artist": "Shisma",
+    "page": "https://commons.wikimedia.org/wiki/File%3APeanut_butter_glass.jpg"
+   }
   },
   {
    "id": "gim",
@@ -6039,14 +9578,22 @@ window.MEOK_DATA = {
     "verdict": "조미김은 염분이 많아요.",
     "why": "조미김에는 소금과 기름, 조미료가 많아요. 무염 김은 아주 소량 괜찮지만 요오드가 많습니다.",
     "tip": "조미김 대신 무염 김을 손톱만 한 크기로 부숴 아주 가끔만.",
-    "symptoms": "갈증, 설사."
+    "symptoms": "갈증, 설사.",
+    "verdict_en": "Seasoned gim is high in salt.",
+    "why_en": "Seasoned gim is high in salt, oil, and flavorings. Unsalted gim is fine in very small amounts but is high in iodine.",
+    "tip_en": "Instead of seasoned gim, crush a fingernail-sized piece of unsalted gim, only occasionally.",
+    "symptoms_en": "Thirst, diarrhea."
    },
    "cat": {
     "level": "caution",
     "verdict": "조미김은 염분이 많아요.",
     "why": "조미김에는 소금과 기름, 조미료가 많아요. 무염 김은 아주 소량 괜찮지만 요오드가 많습니다.",
     "tip": "조미김 대신 무염 김을 손톱만 한 크기로 부숴 아주 가끔만.",
-    "symptoms": "갈증, 설사."
+    "symptoms": "갈증, 설사.",
+    "verdict_en": "Seasoned gim is high in salt.",
+    "why_en": "Seasoned gim is high in salt, oil, and flavorings. Unsalted gim is fine in very small amounts but is high in iodine.",
+    "tip_en": "Instead of seasoned gim, crush a fingernail-sized piece of unsalted gim, only occasionally.",
+    "symptoms_en": "Thirst, diarrhea."
    },
    "sources": [
     {
@@ -6055,7 +9602,8 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Salt Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/salt-toxicosis/salt-toxicosis-in-animals",
-     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리"
+     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리",
+     "note_en": "Reviews the mechanism and treatment of salt poisoning from excess sodium"
     },
     {
      "key": "wsava",
@@ -6063,9 +9611,29 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Gim (Dried Seaweed)",
+   "aliases_en": [
+    "gim",
+    "nori",
+    "laver",
+    "dried seaweed"
+   ],
+   "keywords_en": [
+    "seaweed",
+    "salt",
+    "iodine"
+   ],
+   "photo": {
+    "file": "assets/img/foods/gim.webp",
+    "title": "Nori.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Alice Wiegand, ( Lyzzy )",
+    "page": "https://commons.wikimedia.org/wiki/File%3ANori.jpg"
+   }
   },
   {
    "id": "pasta",
@@ -6086,14 +9654,22 @@ window.MEOK_DATA = {
     "verdict": "소스 없는 면만 아주 소량.",
     "why": "익힌 면은 소량 괜찮지만 소스에는 양파, 마늘, 소금, 치즈가 들어 있어요.",
     "tip": "삶은 면을 잘게 잘라 소량만 주세요. 소스는 절대 금지예요.",
-    "symptoms": "구토, 설사, 갈증."
+    "symptoms": "구토, 설사, 갈증.",
+    "verdict_en": "Plain noodles only, in small amounts.",
+    "why_en": "Cooked pasta is fine in small amounts, but sauces contain onion, garlic, salt, and cheese.",
+    "tip_en": "Cut cooked plain pasta small and give only a little. Sauce is absolutely off-limits.",
+    "symptoms_en": "Vomiting, diarrhea, thirst."
    },
    "cat": {
     "level": "caution",
     "verdict": "소스 없는 면만 아주 소량.",
     "why": "익힌 면은 소량 괜찮지만 소스에는 양파, 마늘, 소금, 치즈가 들어 있어요.",
     "tip": "삶은 면을 잘게 잘라 소량만 주세요. 소스는 절대 금지예요.",
-    "symptoms": "구토, 설사, 갈증."
+    "symptoms": "구토, 설사, 갈증.",
+    "verdict_en": "Plain noodles only, in small amounts.",
+    "why_en": "Cooked pasta is fine in small amounts, but sauces contain onion, garlic, salt, and cheese.",
+    "tip_en": "Cut cooked plain pasta small and give only a little. Sauce is absolutely off-limits.",
+    "symptoms_en": "Vomiting, diarrhea, thirst."
    },
    "sources": [
     {
@@ -6102,7 +9678,8 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     },
     {
      "key": "aspca_foods",
@@ -6110,9 +9687,27 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "사람 음식의 양념과 기름을 주의하라고 안내"
+     "note": "사람 음식의 양념과 기름을 주의하라고 안내",
+     "note_en": "Advises caution with seasoning and oil in human food"
     }
-   ]
+   ],
+   "name_en": "Pasta",
+   "aliases_en": [
+    "pasta",
+    "spaghetti",
+    "noodles"
+   ],
+   "keywords_en": [
+    "wheat",
+    "sauce"
+   ],
+   "photo": {
+    "file": "assets/img/foods/pasta.webp",
+    "title": "(Pasta) by David Adam Kess (pic.2).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "David Adam Kess",
+    "page": "https://commons.wikimedia.org/wiki/File%3A%28Pasta%29_by_David_Adam_Kess_%28pic.2%29.jpg"
+   }
   },
   {
    "id": "pizza",
@@ -6133,14 +9728,22 @@ window.MEOK_DATA = {
     "verdict": "토마토소스에 양파·마늘이 있어요.",
     "why": "피자 소스에는 양파와 마늘, 염분이 들어 있고 치즈와 가공육도 많아 위장과 췌장에 큰 부담을 줍니다.",
     "tip": "피자 한 조각도 주지 마세요.",
-    "symptoms": "구토, 설사, 갈증, 복통."
+    "symptoms": "구토, 설사, 갈증, 복통.",
+    "verdict_en": "Tomato sauce contains onion and garlic.",
+    "why_en": "Pizza sauce contains onion, garlic, and salt, and pizza is loaded with cheese and processed meat, which heavily burden the stomach and pancreas.",
+    "tip_en": "Do not give even one slice.",
+    "symptoms_en": "Vomiting, diarrhea, thirst, abdominal pain."
    },
    "cat": {
     "level": "danger",
     "verdict": "토마토소스에 양파·마늘이 있어요.",
     "why": "피자 소스에는 양파와 마늘, 염분이 들어 있고 치즈와 가공육도 많아 위장과 췌장에 큰 부담을 줍니다.",
     "tip": "피자 한 조각도 주지 마세요.",
-    "symptoms": "구토, 설사, 갈증, 복통."
+    "symptoms": "구토, 설사, 갈증, 복통.",
+    "verdict_en": "Tomato sauce contains onion and garlic.",
+    "why_en": "Pizza sauce contains onion, garlic, and salt, and pizza is loaded with cheese and processed meat, which heavily burden the stomach and pancreas.",
+    "tip_en": "Do not give even one slice.",
+    "symptoms_en": "Vomiting, diarrhea, thirst, abdominal pain."
    },
    "sources": [
     {
@@ -6149,7 +9752,8 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Garlic and Onion (Allium spp) Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/garlic-and-onion-allium-spp-toxicosis-in-animals",
-     "note": "양파·마늘 등 Allium 중독의 기전과 치료를 정리"
+     "note": "양파·마늘 등 Allium 중독의 기전과 치료를 정리",
+     "note_en": "Reviews the mechanism and treatment of Allium poisoning from onion and garlic"
     },
     {
      "key": "merck_salt",
@@ -6157,9 +9761,27 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Salt Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/salt-toxicosis/salt-toxicosis-in-animals",
-     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리"
+     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리",
+     "note_en": "Reviews the mechanism and treatment of salt poisoning from excess sodium"
     }
-   ]
+   ],
+   "name_en": "Pizza",
+   "aliases_en": [
+    "pizza",
+    "pizza slice"
+   ],
+   "keywords_en": [
+    "onion",
+    "garlic",
+    "cheese"
+   ],
+   "photo": {
+    "file": "assets/img/foods/pizza.webp",
+    "title": "Whole Argentine pizza al molde with ham, onion and olives.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Horacio Cambeiro",
+    "page": "https://commons.wikimedia.org/wiki/File%3AWhole_Argentine_pizza_al_molde_with_ham%2C_onion_and_olives.jpg"
+   }
   },
   {
    "id": "fried_chicken",
@@ -6179,14 +9801,22 @@ window.MEOK_DATA = {
     "verdict": "껍질과 뼈를 빼고 살코기만 아주 소량.",
     "why": "튀김옷과 기름, 염분이 많고 뼈가 함께 있어요. 양념이 묻으면 더 위험합니다.",
     "tip": "튀김옷과 껍질, 뼈를 완전히 제거한 속살만 아주 소량 주세요.",
-    "symptoms": "구토, 설사, 복통."
+    "symptoms": "구토, 설사, 복통.",
+    "verdict_en": "Only a tiny bit of meat with skin and bones removed.",
+    "why_en": "Fried chicken has batter, oil, salt, and bones. Seasoning makes it even more dangerous.",
+    "tip_en": "Remove all batter, skin, and bones and give a very small amount of the inner meat.",
+    "symptoms_en": "Vomiting, diarrhea, abdominal pain."
    },
    "cat": {
     "level": "caution",
     "verdict": "껍질과 뼈를 빼고 살코기만 아주 소량.",
     "why": "튀김옷과 기름, 염분이 많고 뼈가 함께 있어요. 양념이 묻으면 더 위험합니다.",
     "tip": "튀김옷과 껍질, 뼈를 완전히 제거한 속살만 아주 소량 주세요.",
-    "symptoms": "구토, 설사, 복통."
+    "symptoms": "구토, 설사, 복통.",
+    "verdict_en": "Only a tiny bit of meat with skin and bones removed.",
+    "why_en": "Fried chicken has batter, oil, salt, and bones. Seasoning makes it even more dangerous.",
+    "tip_en": "Remove all batter, skin, and bones and give a very small amount of the inner meat.",
+    "symptoms_en": "Vomiting, diarrhea, abdominal pain."
    },
    "sources": [
     {
@@ -6195,7 +9825,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "기름·지방 과다와 뼈 위험을 경고"
+     "note": "기름·지방 과다와 뼈 위험을 경고",
+     "note_en": "Warns about excess oil and fat and the danger of bones"
     },
     {
      "key": "wsava",
@@ -6203,9 +9834,27 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Fried Chicken",
+   "aliases_en": [
+    "fried chicken",
+    "korean fried chicken"
+   ],
+   "keywords_en": [
+    "fried",
+    "bone",
+    "salt"
+   ],
+   "photo": {
+    "file": "assets/img/foods/fried_chicken.webp",
+    "title": "Fried Chicken - Plaza Inn.jpg",
+    "license": "CC BY 2.0",
+    "artist": "HarshLight",
+    "page": "https://commons.wikimedia.org/wiki/File%3AFried_Chicken_-_Plaza_Inn.jpg"
+   }
   },
   {
    "id": "yangnyeom_chicken",
@@ -6227,14 +9876,22 @@ window.MEOK_DATA = {
     "verdict": "양념에 마늘·양파가 들어 있어요.",
     "why": "양념 소스에는 마늘, 양파, 고추, 물엿이 들어 있어 적혈구 손상과 위장 자극 위험이 있어요.",
     "tip": "양념치킨과 닭강정은 주지 마세요.",
-    "symptoms": "구토, 설사, 무기력, 빈혈 위험."
+    "symptoms": "구토, 설사, 무기력, 빈혈 위험.",
+    "verdict_en": "The sauce contains garlic and onion.",
+    "why_en": "The sauce contains garlic, onion, chili, and syrup, which risk red blood cell damage and stomach irritation.",
+    "tip_en": "Do not give seasoned fried chicken or chicken bites.",
+    "symptoms_en": "Vomiting, diarrhea, lethargy, risk of anemia."
    },
    "cat": {
     "level": "danger",
     "verdict": "양념에 마늘·양파가 들어 있어요.",
     "why": "양념 소스에는 마늘, 양파, 고추, 물엿이 들어 있어 적혈구 손상과 위장 자극 위험이 있어요.",
     "tip": "양념치킨과 닭강정은 주지 마세요.",
-    "symptoms": "구토, 설사, 무기력, 빈혈 위험."
+    "symptoms": "구토, 설사, 무기력, 빈혈 위험.",
+    "verdict_en": "The sauce contains garlic and onion.",
+    "why_en": "The sauce contains garlic, onion, chili, and syrup, which risk red blood cell damage and stomach irritation.",
+    "tip_en": "Do not give seasoned fried chicken or chicken bites.",
+    "symptoms_en": "Vomiting, diarrhea, lethargy, risk of anemia."
    },
    "sources": [
     {
@@ -6243,7 +9900,8 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Garlic and Onion (Allium spp) Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/garlic-and-onion-allium-spp-toxicosis-in-animals",
-     "note": "양파·마늘 등 Allium 중독의 기전과 치료를 정리"
+     "note": "양파·마늘 등 Allium 중독의 기전과 치료를 정리",
+     "note_en": "Reviews the mechanism and treatment of Allium poisoning from onion and garlic"
     },
     {
      "key": "merck_salt",
@@ -6251,9 +9909,28 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Salt Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/salt-toxicosis/salt-toxicosis-in-animals",
-     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리"
+     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리",
+     "note_en": "Reviews the mechanism and treatment of salt poisoning from excess sodium"
     }
-   ]
+   ],
+   "name_en": "Sweet & Spicy Fried Chicken",
+   "aliases_en": [
+    "yangnyeom chicken",
+    "korean fried chicken",
+    "spicy fried chicken"
+   ],
+   "keywords_en": [
+    "sauce",
+    "garlic",
+    "onion"
+   ],
+   "photo": {
+    "file": "assets/img/foods/yangnyeom_chicken.webp",
+    "title": "Yangnyeom Chicken Korean fried chicken.jpg",
+    "license": "CC0",
+    "artist": "Startandstar",
+    "page": "https://commons.wikimedia.org/wiki/File%3AYangnyeom_Chicken_Korean_fried_chicken.jpg"
+   }
   },
   {
    "id": "tteokbokki",
@@ -6273,14 +9950,22 @@ window.MEOK_DATA = {
     "verdict": "양념과 떡 모두 부적합해요.",
     "why": "고추장 양념에 마늘, 양파, 물엿이 있고 떡은 질식 위험이 있어요. 어묵도 염분이 높습니다.",
     "tip": "떡볶이는 양념을 빼도 떡 때문에 권하지 않아요.",
-    "symptoms": "구토, 설사, 질식."
+    "symptoms": "구토, 설사, 질식.",
+    "verdict_en": "Neither the sauce nor the rice cakes are suitable.",
+    "why_en": "The gochujang sauce contains garlic, onion, and syrup, and the rice cakes are a choking hazard. The fish cake is also salty.",
+    "tip_en": "Even without the sauce, the rice cakes make tteokbokki unsuitable.",
+    "symptoms_en": "Vomiting, diarrhea, choking."
    },
    "cat": {
     "level": "danger",
     "verdict": "양념과 떡 모두 부적합해요.",
     "why": "고추장 양념에 마늘, 양파, 물엿이 있고 떡은 질식 위험이 있어요. 어묵도 염분이 높습니다.",
     "tip": "떡볶이는 양념을 빼도 떡 때문에 권하지 않아요.",
-    "symptoms": "구토, 설사, 질식."
+    "symptoms": "구토, 설사, 질식.",
+    "verdict_en": "Neither the sauce nor the rice cakes are suitable.",
+    "why_en": "The gochujang sauce contains garlic, onion, and syrup, and the rice cakes are a choking hazard. The fish cake is also salty.",
+    "tip_en": "Even without the sauce, the rice cakes make tteokbokki unsuitable.",
+    "symptoms_en": "Vomiting, diarrhea, choking."
    },
    "sources": [
     {
@@ -6289,7 +9974,8 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Garlic and Onion (Allium spp) Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/garlic-and-onion-allium-spp-toxicosis-in-animals",
-     "note": "양파·마늘 등 Allium 중독의 기전과 치료를 정리"
+     "note": "양파·마늘 등 Allium 중독의 기전과 치료를 정리",
+     "note_en": "Reviews the mechanism and treatment of Allium poisoning from onion and garlic"
     },
     {
      "key": "merck_salt",
@@ -6297,9 +9983,29 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Salt Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/salt-toxicosis/salt-toxicosis-in-animals",
-     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리"
+     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리",
+     "note_en": "Reviews the mechanism and treatment of salt poisoning from excess sodium"
     }
-   ]
+   ],
+   "name_en": "Tteokbokki (Spicy Rice Cake)",
+   "aliases_en": [
+    "tteokbokki",
+    "ddeokbokki",
+    "topokki",
+    "spicy rice cake"
+   ],
+   "keywords_en": [
+    "rice cake",
+    "gochujang",
+    "choking"
+   ],
+   "photo": {
+    "file": "assets/img/foods/tteokbokki.webp",
+    "title": "Tteokbokki making process step 3.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Teemeah",
+    "page": "https://commons.wikimedia.org/wiki/File%3ATteokbokki_making_process_step_3.jpg"
+   }
   },
   {
    "id": "sundae",
@@ -6319,14 +10025,22 @@ window.MEOK_DATA = {
     "verdict": "양념과 염분이 많아요.",
     "why": "순대에는 당면과 내장, 염분이 들어 있고 순대국은 양념이 강해요.",
     "tip": "주지 않는 편이 좋아요. 불가피하면 속을 조금만.",
-    "symptoms": "구토, 설사, 갈증."
+    "symptoms": "구토, 설사, 갈증.",
+    "verdict_en": "High in seasoning and salt.",
+    "why_en": "Sundae contains glass noodles, offal, and salt, and sundae soup is heavily seasoned.",
+    "tip_en": "Better not to feed it. If unavoidable, only a little of the filling.",
+    "symptoms_en": "Vomiting, diarrhea, thirst."
    },
    "cat": {
     "level": "caution",
     "verdict": "양념과 염분이 많아요.",
     "why": "순대에는 당면과 내장, 염분이 들어 있고 순대국은 양념이 강해요.",
     "tip": "주지 않는 편이 좋아요. 불가피하면 속을 조금만.",
-    "symptoms": "구토, 설사, 갈증."
+    "symptoms": "구토, 설사, 갈증.",
+    "verdict_en": "High in seasoning and salt.",
+    "why_en": "Sundae contains glass noodles, offal, and salt, and sundae soup is heavily seasoned.",
+    "tip_en": "Better not to feed it. If unavoidable, only a little of the filling.",
+    "symptoms_en": "Vomiting, diarrhea, thirst."
    },
    "sources": [
     {
@@ -6335,7 +10049,8 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Salt Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/salt-toxicosis/salt-toxicosis-in-animals",
-     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리"
+     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리",
+     "note_en": "Reviews the mechanism and treatment of salt poisoning from excess sodium"
     },
     {
      "key": "wsava",
@@ -6343,9 +10058,29 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Sundae (Korean Blood Sausage)",
+   "aliases_en": [
+    "sundae",
+    "soondae",
+    "blood sausage",
+    "korean sausage"
+   ],
+   "keywords_en": [
+    "sausage",
+    "salt",
+    "organ"
+   ],
+   "photo": {
+    "file": "assets/img/foods/sundae.webp",
+    "title": "Korean blood sausage-Sundae-01.jpg",
+    "license": "CC BY 2.0",
+    "artist": "SauceSupreme",
+    "page": "https://commons.wikimedia.org/wiki/File%3AKorean_blood_sausage-Sundae-01.jpg"
+   }
   },
   {
    "id": "dumpling",
@@ -6366,14 +10101,22 @@ window.MEOK_DATA = {
     "verdict": "만두소에 양파·마늘이 들어요.",
     "why": "만두소에는 양파와 마늘, 부추, 염분이 들어 있고 밀가루 피는 소화가 어려워요.",
     "tip": "만두는 주지 마세요. 속만 조금 준다면 양파와 마늘을 확인하세요.",
-    "symptoms": "구토, 설사, 갈증."
+    "symptoms": "구토, 설사, 갈증.",
+    "verdict_en": "The filling contains onion and garlic.",
+    "why_en": "Mandu filling contains onion, garlic, garlic chives, and salt, and the wheat wrapper is hard to digest.",
+    "tip_en": "Do not give mandu. If you offer a little filling, check for onion and garlic first.",
+    "symptoms_en": "Vomiting, diarrhea, thirst."
    },
    "cat": {
     "level": "caution",
     "verdict": "만두소에 양파·마늘이 들어요.",
     "why": "만두소에는 양파와 마늘, 부추, 염분이 들어 있고 밀가루 피는 소화가 어려워요.",
     "tip": "만두는 주지 마세요. 속만 조금 준다면 양파와 마늘을 확인하세요.",
-    "symptoms": "구토, 설사, 갈증."
+    "symptoms": "구토, 설사, 갈증.",
+    "verdict_en": "The filling contains onion and garlic.",
+    "why_en": "Mandu filling contains onion, garlic, garlic chives, and salt, and the wheat wrapper is hard to digest.",
+    "tip_en": "Do not give mandu. If you offer a little filling, check for onion and garlic first.",
+    "symptoms_en": "Vomiting, diarrhea, thirst."
    },
    "sources": [
     {
@@ -6382,7 +10125,8 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Garlic and Onion (Allium spp) Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/garlic-and-onion-allium-spp-toxicosis-in-animals",
-     "note": "양파·마늘 등 Allium 중독의 기전과 치료를 정리"
+     "note": "양파·마늘 등 Allium 중독의 기전과 치료를 정리",
+     "note_en": "Reviews the mechanism and treatment of Allium poisoning from onion and garlic"
     },
     {
      "key": "merck_salt",
@@ -6390,9 +10134,29 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Salt Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/salt-toxicosis/salt-toxicosis-in-animals",
-     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리"
+     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리",
+     "note_en": "Reviews the mechanism and treatment of salt poisoning from excess sodium"
     }
-   ]
+   ],
+   "name_en": "Dumpling (Mandu)",
+   "aliases_en": [
+    "dumpling",
+    "mandu",
+    "gyoza",
+    "potsticker"
+   ],
+   "keywords_en": [
+    "onion",
+    "garlic",
+    "wheat"
+   ],
+   "photo": {
+    "file": "assets/img/foods/dumpling.webp",
+    "title": "Pan dumplings.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "SarKaLay စာကလေး",
+    "page": "https://commons.wikimedia.org/wiki/File%3APan_dumplings.jpg"
+   }
   },
   {
    "id": "hotdog",
@@ -6412,14 +10176,22 @@ window.MEOK_DATA = {
     "verdict": "소시지와 빵, 소스가 다 문제예요.",
     "why": "나트륨과 첨가물, 튀김옷, 케첩이 많고 이쑤시개가 꽂혀 있는 경우도 있어요.",
     "tip": "주지 마세요. 이쑤시개는 반드시 치우세요.",
-    "symptoms": "갈증, 구토, 설사, 입 안 상처."
+    "symptoms": "갈증, 구토, 설사, 입 안 상처.",
+    "verdict_en": "The sausage, bun, and sauce are all problems.",
+    "why_en": "Hot dogs are high in sodium, additives, batter, and ketchup, and some are served on a toothpick.",
+    "tip_en": "Do not give hot dogs. Always remove the toothpick.",
+    "symptoms_en": "Thirst, vomiting, diarrhea, mouth injuries."
    },
    "cat": {
     "level": "caution",
     "verdict": "소시지와 빵, 소스가 다 문제예요.",
     "why": "나트륨과 첨가물, 튀김옷, 케첩이 많고 이쑤시개가 꽂혀 있는 경우도 있어요.",
     "tip": "주지 마세요. 이쑤시개는 반드시 치우세요.",
-    "symptoms": "갈증, 구토, 설사, 입 안 상처."
+    "symptoms": "갈증, 구토, 설사, 입 안 상처.",
+    "verdict_en": "The sausage, bun, and sauce are all problems.",
+    "why_en": "Hot dogs are high in sodium, additives, batter, and ketchup, and some are served on a toothpick.",
+    "tip_en": "Do not give hot dogs. Always remove the toothpick.",
+    "symptoms_en": "Thirst, vomiting, diarrhea, mouth injuries."
    },
    "sources": [
     {
@@ -6428,7 +10200,8 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Salt Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/salt-toxicosis/salt-toxicosis-in-animals",
-     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리"
+     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리",
+     "note_en": "Reviews the mechanism and treatment of salt poisoning from excess sodium"
     },
     {
      "key": "aspca_foods",
@@ -6436,9 +10209,28 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "가공육의 소금과 지방 과다를 경고"
+     "note": "가공육의 소금과 지방 과다를 경고",
+     "note_en": "Warns about the salt and fat in processed meat"
     }
-   ]
+   ],
+   "name_en": "Hot Dog",
+   "aliases_en": [
+    "hot dog",
+    "hotdog",
+    "corn dog"
+   ],
+   "keywords_en": [
+    "sausage",
+    "sodium",
+    "toothpick"
+   ],
+   "photo": {
+    "file": "assets/img/foods/hotdog.webp",
+    "title": "Hot dogi valmistamine Püünsi külas.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "EJM Stipend",
+    "page": "https://commons.wikimedia.org/wiki/File%3AHot_dogi_valmistamine_P%C3%BC%C3%BCnsi_k%C3%BClas.jpg"
+   }
   },
   {
    "id": "chocopie",
@@ -6459,14 +10251,22 @@ window.MEOK_DATA = {
     "verdict": "초콜릿 코팅이 있어요.",
     "why": "초콜릿 코팅과 마시멜로, 설탕이 들어 있어 테오브로민과 당분 부담이 있어요.",
     "tip": "과자 상자를 바닥에 두지 마세요.",
-    "symptoms": "구토, 빠른 심박, 설사."
+    "symptoms": "구토, 빠른 심박, 설사.",
+    "verdict_en": "It has a chocolate coating.",
+    "why_en": "The chocolate coating, marshmallow, and sugar bring theobromine and a heavy sugar load.",
+    "tip_en": "Do not leave the snack box on the floor.",
+    "symptoms_en": "Vomiting, rapid heart rate, diarrhea."
    },
    "cat": {
     "level": "danger",
     "verdict": "초콜릿 코팅이 있어요.",
     "why": "초콜릿 코팅과 마시멜로, 설탕이 들어 있어 테오브로민과 당분 부담이 있어요.",
     "tip": "과자 상자를 바닥에 두지 마세요.",
-    "symptoms": "구토, 빠른 심박, 설사."
+    "symptoms": "구토, 빠른 심박, 설사.",
+    "verdict_en": "It has a chocolate coating.",
+    "why_en": "The chocolate coating, marshmallow, and sugar bring theobromine and a heavy sugar load.",
+    "tip_en": "Do not leave the snack box on the floor.",
+    "symptoms_en": "Vomiting, rapid heart rate, diarrhea."
    },
    "sources": [
     {
@@ -6475,7 +10275,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "초콜릿이 든 과자의 위험을 안내"
+     "note": "초콜릿이 든 과자의 위험을 안내",
+     "note_en": "Notes the danger of snacks containing chocolate"
     },
     {
      "key": "merck_chocolate",
@@ -6483,9 +10284,28 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Chocolate Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/chocolate-toxicosis-in-animals",
-     "note": "초콜릿 함유 제품은 메틸잔틴 중독 위험이 있다고 정리"
+     "note": "초콜릿 함유 제품은 메틸잔틴 중독 위험이 있다고 정리",
+     "note_en": "Notes that chocolate-containing products carry a methylxanthine poisoning risk"
     }
-   ]
+   ],
+   "name_en": "Choco Pie",
+   "aliases_en": [
+    "choco pie",
+    "chocopie",
+    "marshmallow cake"
+   ],
+   "keywords_en": [
+    "chocolate",
+    "sugar",
+    "marshmallow"
+   ],
+   "photo": {
+    "file": "assets/img/foods/chocopie.webp",
+    "title": "ORION CHOCO PIE CHINA VERSION (3).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Dinkun Chen",
+    "page": "https://commons.wikimedia.org/wiki/File%3AORION_CHOCO_PIE_CHINA_VERSION_%283%29.jpg"
+   }
   },
   {
    "id": "lily",
@@ -6507,14 +10327,22 @@ window.MEOK_DATA = {
     "verdict": "개는 덜하지만 절대 먹지 않게.",
     "why": "백합은 고양이에게 치명적이고, 개는 섭취 시 구토와 위장 장애가 나타날 수 있어요.",
     "tip": "고양이가 있는 집에는 백합을 절대 두지 마세요. 꽃가루와 꽃병 물도 위험해요.",
-    "symptoms": "구토, 침 흘림, 식욕 저하."
+    "symptoms": "구토, 침 흘림, 식욕 저하.",
+    "verdict_en": "Less dangerous for dogs, but never let them eat it.",
+    "why_en": "Lilies are deadly to cats, while dogs may show vomiting and stomach upset if they eat them.",
+    "tip_en": "Never keep lilies in a home with cats. Pollen and vase water are dangerous too.",
+    "symptoms_en": "Vomiting, drooling, poor appetite."
    },
    "cat": {
     "level": "danger",
     "verdict": "고양이에게 가장 위험한 꽃이에요.",
     "why": "백합의 꽃잎, 잎, 꽃가루, 꽃병 물까지 고양이에게 급성 신부전을 일으켜요. 조금 핥아도 치명적일 수 있습니다.",
     "tip": "고양이 집에는 백합을 들이지 마세요. 꽃다발을 받았다면 꽃가루까지 닦아 내고 바로 치우세요.",
-    "symptoms": "구토, 무기력, 식욕부진, 다뇨 뒤 소변 감소. 24~72시간 안에 신부전."
+    "symptoms": "구토, 무기력, 식욕부진, 다뇨 뒤 소변 감소. 24~72시간 안에 신부전.",
+    "verdict_en": "The most dangerous flower for cats.",
+    "why_en": "Every part of a lily - petals, leaves, pollen, even the vase water - can cause acute kidney failure in cats. A small lick can be fatal.",
+    "tip_en": "Do not bring lilies into a home with cats. If you receive a bouquet, wipe off the pollen and remove it immediately.",
+    "symptoms_en": "Vomiting, lethargy, poor appetite, increased urination followed by decreased urine. Kidney failure within 24-72 hours."
    },
    "sources": [
     {
@@ -6523,7 +10351,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Lily · Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lily",
-     "note": "ASPCA는 백합을 고양이에 독성(신부전), 개에는 비독성으로 분류"
+     "note": "ASPCA는 백합을 고양이에 독성(신부전), 개에는 비독성으로 분류",
+     "note_en": "ASPCA classifies lilies as toxic to cats (kidney failure) and non-toxic to dogs"
     },
     {
      "key": "pph_lilies",
@@ -6531,7 +10360,8 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Lilies",
      "url": "https://www.petpoisonhelpline.com/poison/lilies/",
-     "note": "백합 잎·꽃가루·꽃병 물도 고양이에 급성 신부전을 일으킨다"
+     "note": "백합 잎·꽃가루·꽃병 물도 고양이에 급성 신부전을 일으킨다",
+     "note_en": "Lily leaves, pollen, and vase water can cause acute kidney failure in cats"
     },
     {
      "key": "merck_houseplants",
@@ -6539,9 +10369,30 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Houseplants and Ornamentals Toxic to Animals",
      "url": "https://www.merckvetmanual.com/toxicology/poisonous-plants/houseplants-and-ornamentals-toxic-to-animals",
-     "note": "Lilium류 중독의 기전과 치료를 정리"
+     "note": "Lilium류 중독의 기전과 치료를 정리",
+     "note_en": "Reviews the mechanism and treatment of Lilium poisoning"
     }
-   ]
+   ],
+   "name_en": "Lily",
+   "aliases_en": [
+    "lily",
+    "lilies",
+    "easter lily",
+    "tiger lily",
+    "stargazer lily"
+   ],
+   "keywords_en": [
+    "flower",
+    "plant",
+    "kidney"
+   ],
+   "photo": {
+    "file": "assets/img/foods/lily.webp",
+    "title": "Lily Lilium 'Citronella' Flower.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Photo by and (c)2007 Derek Ramsey ( Ram-Man ). Co-attribution must be given to the Chanticleer Garden. Both parties have shared, contractual copyright control.",
+    "page": "https://commons.wikimedia.org/wiki/File%3ALily_Lilium_%27Citronella%27_Flower.jpg"
+   }
   },
   {
    "id": "carnation",
@@ -6561,14 +10412,22 @@ window.MEOK_DATA = {
     "verdict": "먹으면 토할 수 있어요.",
     "why": "카네이션의 사포닌이 경미한 위장 장애를 일으켜요. 대량 섭취하면 증상이 심해질 수 있습니다.",
     "tip": "꽃병을 낮게 두지 마세요. 꽃잎을 떼어 주지 마세요.",
-    "symptoms": "구토, 설사, 침 흘림."
+    "symptoms": "구토, 설사, 침 흘림.",
+    "verdict_en": "Eating it can cause vomiting.",
+    "why_en": "Saponins in carnations cause mild stomach upset. Large amounts can worsen the signs.",
+    "tip_en": "Do not leave vases low to the ground. Do not pull off petals for your pet.",
+    "symptoms_en": "Vomiting, diarrhea, drooling."
    },
    "cat": {
     "level": "caution",
     "verdict": "고양이는 조금 더 민감해요.",
     "why": "카네이션 사포닌은 고양이에서 구토와 침 흘림을 더 잘 일으켜요. 치명적이진 않지만 먹지 않게 해야 합니다.",
     "tip": "고양이가 꽃병 물을 마시지 않게 하세요. 꽃가루도 털어내세요.",
-    "symptoms": "구토, 침 흘림, 식욕 저하."
+    "symptoms": "구토, 침 흘림, 식욕 저하.",
+    "verdict_en": "Cats are a little more sensitive.",
+    "why_en": "Carnation saponins more readily cause vomiting and drooling in cats. It is not fatal, but cats should not eat it.",
+    "tip_en": "Do not let your cat drink vase water. Shake off pollen too.",
+    "symptoms_en": "Vomiting, drooling, poor appetite."
    },
    "sources": [
     {
@@ -6577,7 +10436,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Carnation · Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/carnation",
-     "note": "카네이션은 개·고양이에 독성으로 경미한 위장 증상·피부염을 일으킨다"
+     "note": "카네이션은 개·고양이에 독성으로 경미한 위장 증상·피부염을 일으킨다",
+     "note_en": "Carnation is toxic to dogs and cats, causing mild stomach signs and dermatitis"
     },
     {
      "key": "aspca_plants",
@@ -6585,9 +10445,28 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants",
-     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내"
+     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내",
+     "note_en": "Notes that any plant-based food can cause vomiting and stomach upset"
     }
-   ]
+   ],
+   "name_en": "Carnation",
+   "aliases_en": [
+    "carnation",
+    "carnations",
+    "dianthus"
+   ],
+   "keywords_en": [
+    "flower",
+    "plant",
+    "saponin"
+   ],
+   "photo": {
+    "file": "assets/img/foods/carnation.webp",
+    "title": "Carnation, Dianthus caryophyllus, Kingswood.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Ultimateplantman",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACarnation%2C_Dianthus_caryophyllus%2C_Kingswood.jpg"
+   }
   },
   {
    "id": "tulip",
@@ -6608,14 +10487,22 @@ window.MEOK_DATA = {
     "verdict": "구근은 특히 위험해요.",
     "why": "튤립의 구근에 든 튤리팔린이 심한 위장 자극과 신경 증상을 일으켜요. 꽃잎과 줄기도 먹지 않게 해야 합니다.",
     "tip": "화분 흙을 파헤치지 않게 하세요. 구근은 특히 치명적이에요.",
-    "symptoms": "침 흘림, 구토, 설사, 경련(다량)."
+    "symptoms": "침 흘림, 구토, 설사, 경련(다량).",
+    "verdict_en": "The bulb is especially dangerous.",
+    "why_en": "Tulipalin in tulip bulbs causes severe stomach irritation and neurological signs. Do not let pets eat petals or stems either.",
+    "tip_en": "Do not let pets dig in the soil. The bulbs are especially dangerous.",
+    "symptoms_en": "Drooling, vomiting, diarrhea, seizures (in large amounts)."
    },
    "cat": {
     "level": "danger",
     "verdict": "구근은 특히 위험해요.",
     "why": "튤립의 구근에 든 튤리팔린이 심한 위장 자극과 신경 증상을 일으켜요. 꽃잎과 줄기도 먹지 않게 해야 합니다.",
     "tip": "화분 흙을 파헤치지 않게 하세요. 구근은 특히 치명적이에요.",
-    "symptoms": "침 흘림, 구토, 설사, 경련(다량)."
+    "symptoms": "침 흘림, 구토, 설사, 경련(다량).",
+    "verdict_en": "The bulb is especially dangerous.",
+    "why_en": "Tulipalin in tulip bulbs causes severe stomach irritation and neurological signs. Do not let pets eat petals or stems either.",
+    "tip_en": "Do not let pets dig in the soil. The bulbs are especially dangerous.",
+    "symptoms_en": "Drooling, vomiting, diarrhea, seizures (in large amounts)."
    },
    "sources": [
     {
@@ -6624,7 +10511,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Tulip · Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/tulip",
-     "note": "튤립은 구근에 독성 성분이 가장 많이 들어 있다고 분류"
+     "note": "튤립은 구근에 독성 성분이 가장 많이 들어 있다고 분류",
+     "note_en": "Classifies tulips as most toxic in the bulb"
     },
     {
      "key": "pph_tulip",
@@ -6632,9 +10520,28 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Tulips & Hyacinths",
      "url": "https://www.petpoisonhelpline.com/poison/tulip/",
-     "note": "튤립·히아신스 구근 섭취는 지속 구토와 무기력을 일으킨다"
+     "note": "튤립·히아신스 구근 섭취는 지속 구토와 무기력을 일으킨다",
+     "note_en": "Eating tulip or hyacinth bulbs causes persistent vomiting and lethargy"
     }
-   ]
+   ],
+   "name_en": "Tulip",
+   "aliases_en": [
+    "tulip",
+    "tulips",
+    "tulip bulb"
+   ],
+   "keywords_en": [
+    "flower",
+    "bulb",
+    "tulipalin"
+   ],
+   "photo": {
+    "file": "assets/img/foods/tulip.webp",
+    "title": "Tulip cultivar 'Banja Luka' Moscow Oblast, Russia, 21 May 2022 (IMGP1191a2).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Alexey V. Kurochkin",
+    "page": "https://commons.wikimedia.org/wiki/File%3ATulip_cultivar_%27Banja_Luka%27_Moscow_Oblast%2C_Russia%2C_21_May_2022_%28IMGP1191a2%29.jpg"
+   }
   },
   {
    "id": "aloe",
@@ -6654,14 +10561,22 @@ window.MEOK_DATA = {
     "verdict": "잎 전체를 먹으면 설사가 심해요.",
     "why": "알로에 잎의 노란 라텍스(알로인)가 강한 설사를 일으켜요. 투명한 젤 부분은 자극이 덜하지만 많이 먹으면 소화 장애가 옵니다.",
     "tip": "잎을 물어뜯지 않게 하세요. 알로에 즙을 먹이는 것은 금지예요.",
-    "symptoms": "설사, 구토, 복통, 무기력."
+    "symptoms": "설사, 구토, 복통, 무기력.",
+    "verdict_en": "Eating the whole leaf causes severe diarrhea.",
+    "why_en": "The yellow latex (aloin) in aloe leaves causes strong diarrhea. The clear gel is less irritating, but a lot of it causes digestive upset.",
+    "tip_en": "Do not let pets chew the leaves. Do not feed aloe juice.",
+    "symptoms_en": "Diarrhea, vomiting, abdominal pain, lethargy."
    },
    "cat": {
     "level": "caution",
     "verdict": "잎 전체를 먹으면 설사가 심해요.",
     "why": "알로에 잎의 노란 라텍스(알로인)가 강한 설사를 일으켜요. 투명한 젤 부분은 자극이 덜하지만 많이 먹으면 소화 장애가 옵니다.",
     "tip": "잎을 물어뜯지 않게 하세요. 알로에 즙을 먹이는 것은 금지예요.",
-    "symptoms": "설사, 구토, 복통, 무기력."
+    "symptoms": "설사, 구토, 복통, 무기력.",
+    "verdict_en": "Eating the whole leaf causes severe diarrhea.",
+    "why_en": "The yellow latex (aloin) in aloe leaves causes strong diarrhea. The clear gel is less irritating, but a lot of it causes digestive upset.",
+    "tip_en": "Do not let pets chew the leaves. Do not feed aloe juice.",
+    "symptoms_en": "Diarrhea, vomiting, abdominal pain, lethargy."
    },
    "sources": [
     {
@@ -6670,7 +10585,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Aloe · Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/aloe",
-     "note": "알로에의 사포닌·안트라퀴논이 구토와 설사를 일으킨다"
+     "note": "알로에의 사포닌·안트라퀴논이 구토와 설사를 일으킨다",
+     "note_en": "Aloe saponins and anthraquinones cause vomiting and diarrhea"
     },
     {
      "key": "pph_aloe",
@@ -6678,9 +10594,28 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Aloe Vera",
      "url": "https://www.petpoisonhelpline.com/poison/aloe-vera/",
-     "note": "알로에의 안트라퀴논이 설사를 유발한다고 안내"
+     "note": "알로에의 안트라퀴논이 설사를 유발한다고 안내",
+     "note_en": "Notes that anthraquinones in aloe cause diarrhea"
     }
-   ]
+   ],
+   "name_en": "Aloe Vera",
+   "aliases_en": [
+    "aloe",
+    "aloe vera",
+    "aloe plant"
+   ],
+   "keywords_en": [
+    "plant",
+    "succulent",
+    "latex"
+   ],
+   "photo": {
+    "file": "assets/img/foods/aloe.webp",
+    "title": "Vahona - Aloe vera 02.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "ApexDynamo",
+    "page": "https://commons.wikimedia.org/wiki/File%3AVahona_-_Aloe_vera_02.jpg"
+   }
   },
   {
    "id": "monstera",
@@ -6701,14 +10636,22 @@ window.MEOK_DATA = {
     "verdict": "입 안을 찌르는 독이 있어요.",
     "why": "몬스테라의 불용성 칼슘 옥살산 결정이 입과 식도를 바늘처럼 자극해요. 부기가 심하면 숨쉬기 어려워질 수 있습니다.",
     "tip": "잎을 뜯어 먹지 않게 하세요. 아래쪽 잎은 정리하고, 의심되면 바로 병원으로.",
-    "symptoms": "입 안 붓기, 침 흘림, 구토, 삼킴 곤란."
+    "symptoms": "입 안 붓기, 침 흘림, 구토, 삼킴 곤란.",
+    "verdict_en": "It has needle-like irritants.",
+    "why_en": "Insoluble calcium oxalate crystals in monstera stab and irritate the mouth and esophagus. Severe swelling can make breathing difficult.",
+    "tip_en": "Do not let pets chew the leaves. Trim lower leaves, and go to the vet right away if you suspect ingestion.",
+    "symptoms_en": "Mouth swelling, drooling, vomiting, difficulty swallowing."
    },
    "cat": {
     "level": "danger",
     "verdict": "입 안을 찌르는 독이 있어요.",
     "why": "몬스테라의 불용성 칼슘 옥살산 결정이 입과 식도를 바늘처럼 자극해요. 부기가 심하면 숨쉬기 어려워질 수 있습니다.",
     "tip": "잎을 뜯어 먹지 않게 하세요. 아래쪽 잎은 정리하고, 의심되면 바로 병원으로.",
-    "symptoms": "입 안 붓기, 침 흘림, 구토, 삼킴 곤란."
+    "symptoms": "입 안 붓기, 침 흘림, 구토, 삼킴 곤란.",
+    "verdict_en": "It has needle-like irritants.",
+    "why_en": "Insoluble calcium oxalate crystals in monstera stab and irritate the mouth and esophagus. Severe swelling can make breathing difficult.",
+    "tip_en": "Do not let pets chew the leaves. Trim lower leaves, and go to the vet right away if you suspect ingestion.",
+    "symptoms_en": "Mouth swelling, drooling, vomiting, difficulty swallowing."
    },
    "sources": [
     {
@@ -6717,7 +10660,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Swiss Cheese Plant (Monstera) · Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/swiss-cheese-plant",
-     "note": "몬스테라는 불용성 칼슘옥살산으로 구강 통증과 침 흘림을 일으킨다"
+     "note": "몬스테라는 불용성 칼슘옥살산으로 구강 통증과 침 흘림을 일으킨다",
+     "note_en": "Monstera causes oral pain and drooling from insoluble calcium oxalate"
     },
     {
      "key": "merck_houseplants",
@@ -6725,9 +10669,27 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Houseplants and Ornamentals Toxic to Animals",
      "url": "https://www.merckvetmanual.com/toxicology/poisonous-plants/houseplants-and-ornamentals-toxic-to-animals",
-     "note": "Monstera deliciosa의 칼슘옥살산 자극을 정리"
+     "note": "Monstera deliciosa의 칼슘옥살산 자극을 정리",
+     "note_en": "Reviews the calcium oxalate irritation of Monstera deliciosa"
     }
-   ]
+   ],
+   "name_en": "Monstera",
+   "aliases_en": [
+    "monstera",
+    "swiss cheese plant",
+    "monstera deliciosa"
+   ],
+   "keywords_en": [
+    "houseplant",
+    "oxalate"
+   ],
+   "photo": {
+    "file": "assets/img/foods/monstera.webp",
+    "title": "Monstera deliciosa Monstera dziurawa 2023-10-31 02.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Agnieszka Kwiecień, Nova",
+    "page": "https://commons.wikimedia.org/wiki/File%3AMonstera_deliciosa_Monstera_dziurawa_2023-10-31_02.jpg"
+   }
   },
   {
    "id": "sansevieria",
@@ -6749,14 +10711,22 @@ window.MEOK_DATA = {
     "verdict": "먹으면 토하고 설사해요.",
     "why": "산세베리아의 사포닌이 구토와 설사를 일으켜요. 대량이 아니면 경미하지만 반복 섭취는 피해야 합니다.",
     "tip": "잎을 씹지 않게 하세요. 화분을 낮은 곳에 두지 마세요.",
-    "symptoms": "구토, 설사, 침 흘림."
+    "symptoms": "구토, 설사, 침 흘림.",
+    "verdict_en": "Eating it causes vomiting and diarrhea.",
+    "why_en": "Saponins in snake plants cause vomiting and diarrhea. Small amounts are mild, but repeated chewing should be prevented.",
+    "tip_en": "Do not let pets chew the leaves. Do not keep the pot low.",
+    "symptoms_en": "Vomiting, diarrhea, drooling."
    },
    "cat": {
     "level": "caution",
     "verdict": "먹으면 토하고 설사해요.",
     "why": "산세베리아의 사포닌이 구토와 설사를 일으켜요. 대량이 아니면 경미하지만 반복 섭취는 피해야 합니다.",
     "tip": "잎을 씹지 않게 하세요. 화분을 낮은 곳에 두지 마세요.",
-    "symptoms": "구토, 설사, 침 흘림."
+    "symptoms": "구토, 설사, 침 흘림.",
+    "verdict_en": "Eating it causes vomiting and diarrhea.",
+    "why_en": "Saponins in snake plants cause vomiting and diarrhea. Small amounts are mild, but repeated chewing should be prevented.",
+    "tip_en": "Do not let pets chew the leaves. Do not keep the pot low.",
+    "symptoms_en": "Vomiting, diarrhea, drooling."
    },
    "sources": [
     {
@@ -6765,7 +10735,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Snake Plant · Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/snake-plant",
-     "note": "산세베리아 사포닌이 구토와 설사를 일으킨다"
+     "note": "산세베리아 사포닌이 구토와 설사를 일으킨다",
+     "note_en": "Snake plant saponins cause vomiting and diarrhea"
     },
     {
      "key": "pph_motherinlaw",
@@ -6773,9 +10744,27 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Mother-in-Law's Tongue",
      "url": "https://www.petpoisonhelpline.com/poison/mother-in-laws-tongue/",
-     "note": "산세베리아는 침 흘림·구토, 고양이는 동공 확대·비틀거림을 보인다"
+     "note": "산세베리아는 침 흘림·구토, 고양이는 동공 확대·비틀거림을 보인다",
+     "note_en": "Snake plant causes drooling and vomiting; cats may show dilated pupils and staggering"
     }
-   ]
+   ],
+   "name_en": "Snake Plant",
+   "aliases_en": [
+    "snake plant",
+    "sansevieria",
+    "mother-in-law's tongue"
+   ],
+   "keywords_en": [
+    "houseplant",
+    "saponin"
+   ],
+   "photo": {
+    "file": "assets/img/foods/sansevieria.webp",
+    "title": "Snake plant (Sansevieria trifasciata) Waoleona Buton Island 01.jpg",
+    "license": "CC0",
+    "artist": "David E Mead",
+    "page": "https://commons.wikimedia.org/wiki/File%3ASnake_plant_%28Sansevieria_trifasciata%29_Waoleona_Buton_Island_01.jpg"
+   }
   },
   {
    "id": "pothos",
@@ -6797,14 +10786,22 @@ window.MEOK_DATA = {
     "verdict": "칼슘 옥살산이 입을 자극해요.",
     "why": "포토스(스킨답서스)의 칼슘 옥살산 결정이 입과 목을 자극해 침 흘림과 구토를 일으켜요. 늘어진 줄이 고양이 장난감이 되기 쉬워요.",
     "tip": "높이 걸어 두거나 치우세요. 잎을 씹으면 바로 입을 헹구고 병원에 연락하세요.",
-    "symptoms": "침 흘림, 구토, 입 안 붓기, 삼킴 곤란."
+    "symptoms": "침 흘림, 구토, 입 안 붓기, 삼킴 곤란.",
+    "verdict_en": "Calcium oxalate irritates the mouth.",
+    "why_en": "Calcium oxalate crystals in pothos irritate the mouth and throat, causing drooling and vomiting. Trailing vines easily become cat toys.",
+    "tip_en": "Hang it high or remove it. If a pet chews a leaf, rinse the mouth and call your vet.",
+    "symptoms_en": "Drooling, vomiting, mouth swelling, difficulty swallowing."
    },
    "cat": {
     "level": "danger",
     "verdict": "칼슘 옥살산이 입을 자극해요.",
     "why": "포토스(스킨답서스)의 칼슘 옥살산 결정이 입과 목을 자극해 침 흘림과 구토를 일으켜요. 늘어진 줄이 고양이 장난감이 되기 쉬워요.",
     "tip": "높이 걸어 두거나 치우세요. 잎을 씹으면 바로 입을 헹구고 병원에 연락하세요.",
-    "symptoms": "침 흘림, 구토, 입 안 붓기, 삼킴 곤란."
+    "symptoms": "침 흘림, 구토, 입 안 붓기, 삼킴 곤란.",
+    "verdict_en": "Calcium oxalate irritates the mouth.",
+    "why_en": "Calcium oxalate crystals in pothos irritate the mouth and throat, causing drooling and vomiting. Trailing vines easily become cat toys.",
+    "tip_en": "Hang it high or remove it. If a pet chews a leaf, rinse the mouth and call your vet.",
+    "symptoms_en": "Drooling, vomiting, mouth swelling, difficulty swallowing."
    },
    "sources": [
     {
@@ -6813,7 +10810,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Golden Pothos · Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/golden-pothos",
-     "note": "포토스는 불용성 칼슘옥살산으로 구강 작열감을 일으킨다"
+     "note": "포토스는 불용성 칼슘옥살산으로 구강 작열감을 일으킨다",
+     "note_en": "Pothos causes oral burning from insoluble calcium oxalate"
     },
     {
      "key": "pph_pothos",
@@ -6821,9 +10819,27 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Golden Pothos",
      "url": "https://www.petpoisonhelpline.com/poison/golden-pathos/",
-     "note": "포토스는 구강 자극·침 흘림·구토, 드물게 기도 부종을 일으킨다"
+     "note": "포토스는 구강 자극·침 흘림·구토, 드물게 기도 부종을 일으킨다",
+     "note_en": "Pothos causes oral irritation, drooling, vomiting, and rarely airway swelling"
     }
-   ]
+   ],
+   "name_en": "Pothos",
+   "aliases_en": [
+    "pothos",
+    "devil's ivy",
+    "golden pothos"
+   ],
+   "keywords_en": [
+    "houseplant",
+    "oxalate"
+   ],
+   "photo": {
+    "file": "assets/img/foods/pothos.webp",
+    "title": "Epipremnum aureum 31082012.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Joydeep",
+    "page": "https://commons.wikimedia.org/wiki/File%3AEpipremnum_aureum_31082012.jpg"
+   }
   },
   {
    "id": "dracaena",
@@ -6844,14 +10860,22 @@ window.MEOK_DATA = {
     "verdict": "고양이에게 특히 위험해요.",
     "why": "드라세나(행운목)의 사포닌이 구토와 침 흘림, 동공 확대를 일으켜요. 고양이는 잎을 뜯기 쉬워 위험이 큽니다.",
     "tip": "고양이 집에서는 키우지 않는 편이 안전해요. 잎 끝을 잘라도 위험은 남습니다.",
-    "symptoms": "구토, 침 흘림, 동공 확대, 무기력."
+    "symptoms": "구토, 침 흘림, 동공 확대, 무기력.",
+    "verdict_en": "Especially dangerous for cats.",
+    "why_en": "Saponins in dracaena cause vomiting, drooling, and dilated pupils. Cats easily chew the leaves, so the risk is high.",
+    "tip_en": "It is safer not to keep one in a home with cats. Trimming leaf tips does not remove the risk.",
+    "symptoms_en": "Vomiting, drooling, dilated pupils, lethargy."
    },
    "cat": {
     "level": "danger",
     "verdict": "고양이에게 특히 위험해요.",
     "why": "드라세나(행운목)의 사포닌이 구토와 침 흘림, 동공 확대를 일으켜요. 고양이는 잎을 뜯기 쉬워 위험이 큽니다.",
     "tip": "고양이 집에서는 키우지 않는 편이 안전해요. 잎 끝을 잘라도 위험은 남습니다.",
-    "symptoms": "구토, 침 흘림, 동공 확대, 무기력."
+    "symptoms": "구토, 침 흘림, 동공 확대, 무기력.",
+    "verdict_en": "Especially dangerous for cats.",
+    "why_en": "Saponins in dracaena cause vomiting, drooling, and dilated pupils. Cats easily chew the leaves, so the risk is high.",
+    "tip_en": "It is safer not to keep one in a home with cats. Trimming leaf tips does not remove the risk.",
+    "symptoms_en": "Vomiting, drooling, dilated pupils, lethargy."
    },
    "sources": [
     {
@@ -6860,7 +10884,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Dracaena · Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/dracaena",
-     "note": "드라세나 사포닌이 구토와 침 흘림을 일으킨다"
+     "note": "드라세나 사포닌이 구토와 침 흘림을 일으킨다",
+     "note_en": "Dracaena saponins cause vomiting and drooling"
     },
     {
      "key": "pph_dracaena",
@@ -6868,9 +10893,27 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Dracaena",
      "url": "https://www.petpoisonhelpline.com/poison/dracaena/",
-     "note": "드라세나는 고양이에서 동공 확대·비틀거림을 보인다"
+     "note": "드라세나는 고양이에서 동공 확대·비틀거림을 보인다",
+     "note_en": "Dracaena causes dilated pupils and staggering in cats"
     }
-   ]
+   ],
+   "name_en": "Dracaena (Corn Plant)",
+   "aliases_en": [
+    "dracaena",
+    "corn plant",
+    "dragon tree"
+   ],
+   "keywords_en": [
+    "houseplant",
+    "saponin"
+   ],
+   "photo": {
+    "file": "assets/img/foods/dracaena.webp",
+    "title": "Dracaena fragrans - Jardín Botánico Canario Viera y Clavijo - Gran Canaria.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "H. Zell",
+    "page": "https://commons.wikimedia.org/wiki/File%3ADracaena_fragrans_-_Jard%C3%ADn_Bot%C3%A1nico_Canario_Viera_y_Clavijo_-_Gran_Canaria.jpg"
+   }
   },
   {
    "id": "narcissus",
@@ -6891,14 +10934,22 @@ window.MEOK_DATA = {
     "verdict": "구근에 강한 독이 있어요.",
     "why": "수선화 구근의 리코린이 심한 구토와 설사, 경련을 일으켜요. 꽃과 잎에도 독성 성분이 있습니다.",
     "tip": "구근을 심은 화분을 파헤치지 않게 하세요.",
-    "symptoms": "침 흘림, 구토, 설사, 복통, 경련."
+    "symptoms": "침 흘림, 구토, 설사, 복통, 경련.",
+    "verdict_en": "The bulb is strongly toxic.",
+    "why_en": "Lycorine in narcissus bulbs causes severe vomiting, diarrhea, and seizures. The flowers and leaves are also toxic.",
+    "tip_en": "Do not let pets dig in pots where bulbs are planted.",
+    "symptoms_en": "Drooling, vomiting, diarrhea, abdominal pain, seizures."
    },
    "cat": {
     "level": "danger",
     "verdict": "구근에 강한 독이 있어요.",
     "why": "수선화 구근의 리코린이 심한 구토와 설사, 경련을 일으켜요. 꽃과 잎에도 독성 성분이 있습니다.",
     "tip": "구근을 심은 화분을 파헤치지 않게 하세요.",
-    "symptoms": "침 흘림, 구토, 설사, 복통, 경련."
+    "symptoms": "침 흘림, 구토, 설사, 복통, 경련.",
+    "verdict_en": "The bulb is strongly toxic.",
+    "why_en": "Lycorine in narcissus bulbs causes severe vomiting, diarrhea, and seizures. The flowers and leaves are also toxic.",
+    "tip_en": "Do not let pets dig in pots where bulbs are planted.",
+    "symptoms_en": "Drooling, vomiting, diarrhea, abdominal pain, seizures."
    },
    "sources": [
     {
@@ -6907,7 +10958,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Narcissus · Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/narcissus",
-     "note": "수선화의 리코린 알칼로이드가 구토·설사를 일으키고 구근이 가장 독성"
+     "note": "수선화의 리코린 알칼로이드가 구토·설사를 일으키고 구근이 가장 독성",
+     "note_en": "Narcissus lycorine alkaloids cause vomiting and diarrhea, with the bulb most toxic"
     },
     {
      "key": "pph_narcissus",
@@ -6915,9 +10967,28 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Narcissus",
      "url": "https://www.petpoisonhelpline.com/poison/narcissus/",
-     "note": "수선화는 구토·침 흘림, 다량 섭취 시 저혈압과 무기력을 일으킨다"
+     "note": "수선화는 구토·침 흘림, 다량 섭취 시 저혈압과 무기력을 일으킨다",
+     "note_en": "Narcissus causes vomiting and drooling, with low blood pressure and lethargy after large amounts"
     }
-   ]
+   ],
+   "name_en": "Narcissus (Daffodil)",
+   "aliases_en": [
+    "narcissus",
+    "daffodil",
+    "daffodils"
+   ],
+   "keywords_en": [
+    "flower",
+    "bulb",
+    "lycorine"
+   ],
+   "photo": {
+    "file": "assets/img/foods/narcissus.webp",
+    "title": "Narcissus poeticus Spechtensee 01.JPG",
+    "license": "CC BY-SA 4.0",
+    "artist": "Uoaei1",
+    "page": "https://commons.wikimedia.org/wiki/File%3ANarcissus_poeticus_Spechtensee_01.JPG"
+   }
   },
   {
    "id": "hyacinth",
@@ -6938,14 +11009,22 @@ window.MEOK_DATA = {
     "verdict": "구근은 절대 먹지 않게.",
     "why": "히아신스 구근에는 칼슘 옥살산과 알칼로이드가 있어 구토와 신경 증상을 일으켜요.",
     "tip": "화분 흙을 건드리지 않게 하세요. 구근은 특히 위험합니다.",
-    "symptoms": "구토, 침 흘림, 설사, 떨림."
+    "symptoms": "구토, 침 흘림, 설사, 떨림.",
+    "verdict_en": "Never let pets eat the bulb.",
+    "why_en": "Hyacinth bulbs contain calcium oxalate and alkaloids that cause vomiting and neurological signs.",
+    "tip_en": "Do not let pets touch the potting soil. The bulbs are especially dangerous.",
+    "symptoms_en": "Vomiting, drooling, diarrhea, tremors."
    },
    "cat": {
     "level": "danger",
     "verdict": "구근은 절대 먹지 않게.",
     "why": "히아신스 구근에는 칼슘 옥살산과 알칼로이드가 있어 구토와 신경 증상을 일으켜요.",
     "tip": "화분 흙을 건드리지 않게 하세요. 구근은 특히 위험합니다.",
-    "symptoms": "구토, 침 흘림, 설사, 떨림."
+    "symptoms": "구토, 침 흘림, 설사, 떨림.",
+    "verdict_en": "Never let pets eat the bulb.",
+    "why_en": "Hyacinth bulbs contain calcium oxalate and alkaloids that cause vomiting and neurological signs.",
+    "tip_en": "Do not let pets touch the potting soil. The bulbs are especially dangerous.",
+    "symptoms_en": "Vomiting, drooling, diarrhea, tremors."
    },
    "sources": [
     {
@@ -6954,7 +11033,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Hyacinth · Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/hyacinth",
-     "note": "히아신스 알칼로이드가 구토와 설사를 일으킨다"
+     "note": "히아신스 알칼로이드가 구토와 설사를 일으킨다",
+     "note_en": "Hyacinth alkaloids cause vomiting and diarrhea"
     },
     {
      "key": "pph_tulip",
@@ -6962,9 +11042,28 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Tulips & Hyacinths",
      "url": "https://www.petpoisonhelpline.com/poison/tulip/",
-     "note": "히아신스 구근은 튤립과 같은 알칼로이드 중독을 일으킨다"
+     "note": "히아신스 구근은 튤립과 같은 알칼로이드 중독을 일으킨다",
+     "note_en": "Hyacinth bulbs cause the same alkaloid poisoning as tulips"
     }
-   ]
+   ],
+   "name_en": "Hyacinth",
+   "aliases_en": [
+    "hyacinth",
+    "hyacinths",
+    "hyacinth bulb"
+   ],
+   "keywords_en": [
+    "flower",
+    "bulb",
+    "alkaloid"
+   ],
+   "photo": {
+    "file": "assets/img/foods/hyacinth.webp",
+    "title": "Hyacinth Bulbs (Hyacinthus orientalis) Growing near Warsaw Central Station.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Oleslawlama",
+    "page": "https://commons.wikimedia.org/wiki/File%3AHyacinth_Bulbs_%28Hyacinthus_orientalis%29_Growing_near_Warsaw_Central_Station.jpg"
+   }
   },
   {
    "id": "chrysanthemum",
@@ -6984,14 +11083,22 @@ window.MEOK_DATA = {
     "verdict": "먹지 않게 하는 게 좋아요.",
     "why": "국화의 피레트린 유사 성분이 개에서는 접촉성 피부염과 침 흘림, 고양이에서는 구토를 일으킬 수 있어요.",
     "tip": "꽃잎을 따서 주지 마세요. 꽃병 물도 마시지 않게 하세요.",
-    "symptoms": "피부 발진, 침 흘림, 구토, 설사."
+    "symptoms": "피부 발진, 침 흘림, 구토, 설사.",
+    "verdict_en": "Best not to let pets eat it.",
+    "why_en": "Pyrethrin-like compounds in chrysanthemums can cause contact dermatitis and drooling in dogs, and vomiting in cats.",
+    "tip_en": "Do not pull off petals for your pet. Do not let them drink the vase water.",
+    "symptoms_en": "Skin rash, drooling, vomiting, diarrhea."
    },
    "cat": {
     "level": "caution",
     "verdict": "먹지 않게 하는 게 좋아요.",
     "why": "국화의 피레트린 유사 성분이 개에서는 접촉성 피부염과 침 흘림, 고양이에서는 구토를 일으킬 수 있어요.",
     "tip": "꽃잎을 따서 주지 마세요. 꽃병 물도 마시지 않게 하세요.",
-    "symptoms": "피부 발진, 침 흘림, 구토, 설사."
+    "symptoms": "피부 발진, 침 흘림, 구토, 설사.",
+    "verdict_en": "Best not to let pets eat it.",
+    "why_en": "Pyrethrin-like compounds in chrysanthemums can cause contact dermatitis and drooling in dogs, and vomiting in cats.",
+    "tip_en": "Do not pull off petals for your pet. Do not let them drink the vase water.",
+    "symptoms_en": "Skin rash, drooling, vomiting, diarrhea."
    },
    "sources": [
     {
@@ -7000,7 +11107,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Chrysanthemum · Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/chrysanthemum",
-     "note": "국화는 세스퀴테르펜·피레트린으로 구토와 운동실조를 일으킨다"
+     "note": "국화는 세스퀴테르펜·피레트린으로 구토와 운동실조를 일으킨다",
+     "note_en": "Chrysanthemum sesquiterpenes and pyrethrins cause vomiting and ataxia"
     },
     {
      "key": "aspca_plants",
@@ -7008,9 +11116,27 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants",
-     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내"
+     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내",
+     "note_en": "Notes that any plant-based food can cause vomiting and stomach upset"
     }
-   ]
+   ],
+   "name_en": "Chrysanthemum",
+   "aliases_en": [
+    "chrysanthemum",
+    "mum",
+    "mums"
+   ],
+   "keywords_en": [
+    "flower",
+    "pyrethrin"
+   ],
+   "photo": {
+    "file": "assets/img/foods/chrysanthemum.webp",
+    "title": "Chrysanthemum flowers, specifically a variety known for its bi-color blooms with striped pink and white petals.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Shagil Muzhappilangad",
+    "page": "https://commons.wikimedia.org/wiki/File%3AChrysanthemum_flowers%2C_specifically_a_variety_known_for_its_bi-color_blooms_with_striped_pink_and_white_petals.jpg"
+   }
   },
   {
    "id": "rose",
@@ -7030,14 +11156,22 @@ window.MEOK_DATA = {
     "verdict": "가시와 농약을 조심하세요.",
     "why": "장미 꽃잎 자체는 독성이 낮지만 가시가 입과 발을 찌르고, 농약이 묻은 꽃은 위험해요.",
     "tip": "가시를 제거하고 농약을 쓰지 않은 꽃만 두세요.",
-    "symptoms": "입·발 찔림, 구토, 설사."
+    "symptoms": "입·발 찔림, 구토, 설사.",
+    "verdict_en": "Watch out for thorns and pesticides.",
+    "why_en": "Rose petals themselves are only mildly toxic, but thorns can pierce the mouth and paws, and flowers treated with pesticides are dangerous.",
+    "tip_en": "Remove thorns and keep only pesticide-free flowers.",
+    "symptoms_en": "Puncture wounds on the mouth or paws, vomiting, diarrhea."
    },
    "cat": {
     "level": "caution",
     "verdict": "가시와 농약을 조심하세요.",
     "why": "장미 꽃잎 자체는 독성이 낮지만 가시가 입과 발을 찌르고, 농약이 묻은 꽃은 위험해요.",
     "tip": "가시를 제거하고 농약을 쓰지 않은 꽃만 두세요.",
-    "symptoms": "입·발 찔림, 구토, 설사."
+    "symptoms": "입·발 찔림, 구토, 설사.",
+    "verdict_en": "Watch out for thorns and pesticides.",
+    "why_en": "Rose petals themselves are only mildly toxic, but thorns can pierce the mouth and paws, and flowers treated with pesticides are dangerous.",
+    "tip_en": "Remove thorns and keep only pesticide-free flowers.",
+    "symptoms_en": "Puncture wounds on the mouth or paws, vomiting, diarrhea."
    },
    "sources": [
     {
@@ -7046,7 +11180,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Rose · Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/rose",
-     "note": "ASPCA는 장미를 개·고양이에 비독성으로 분류"
+     "note": "ASPCA는 장미를 개·고양이에 비독성으로 분류",
+     "note_en": "ASPCA classifies roses as non-toxic to dogs and cats"
     },
     {
      "key": "aspca_plants",
@@ -7054,9 +11189,27 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants",
-     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내"
+     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내",
+     "note_en": "Notes that any plant-based food can cause vomiting and stomach upset"
     }
-   ]
+   ],
+   "name_en": "Rose",
+   "aliases_en": [
+    "rose",
+    "roses",
+    "rose petal"
+   ],
+   "keywords_en": [
+    "flower",
+    "thorns"
+   ],
+   "photo": {
+    "file": "assets/img/foods/rose.webp",
+    "title": "Red rose with black background.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Laitche",
+    "page": "https://commons.wikimedia.org/wiki/File%3ARed_rose_with_black_background.jpg"
+   }
   },
   {
    "id": "sunflower",
@@ -7076,14 +11229,22 @@ window.MEOK_DATA = {
     "verdict": "씨앗은 아주 소량만.",
     "why": "꽃잎은 독성이 낮지만 씨앗은 지방과 염분이 높고 곰팡이 위험이 있어요. 줄기와 잎은 소화가 어렵습니다.",
     "tip": "무염 해바라기씨를 잘게 부숴 아주 소량만 주세요.",
-    "symptoms": "설사, 구토."
+    "symptoms": "설사, 구토.",
+    "verdict_en": "Seeds only in very small amounts.",
+    "why_en": "Petals are only mildly toxic, but seeds are high in fat and salt and carry a mold risk. Stems and leaves are hard to digest.",
+    "tip_en": "Crush a very small amount of unsalted sunflower seeds.",
+    "symptoms_en": "Diarrhea, vomiting."
    },
    "cat": {
     "level": "caution",
     "verdict": "씨앗은 아주 소량만.",
     "why": "꽃잎은 독성이 낮지만 씨앗은 지방과 염분이 높고 곰팡이 위험이 있어요. 줄기와 잎은 소화가 어렵습니다.",
     "tip": "무염 해바라기씨를 잘게 부숴 아주 소량만 주세요.",
-    "symptoms": "설사, 구토."
+    "symptoms": "설사, 구토.",
+    "verdict_en": "Seeds only in very small amounts.",
+    "why_en": "Petals are only mildly toxic, but seeds are high in fat and salt and carry a mold risk. Stems and leaves are hard to digest.",
+    "tip_en": "Crush a very small amount of unsalted sunflower seeds.",
+    "symptoms_en": "Diarrhea, vomiting."
    },
    "sources": [
     {
@@ -7092,7 +11253,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Sunflower · Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sunflower",
-     "note": "ASPCA는 해바라기를 비독성으로 분류"
+     "note": "ASPCA는 해바라기를 비독성으로 분류",
+     "note_en": "ASPCA classifies sunflowers as non-toxic"
     },
     {
      "key": "aspca_plants",
@@ -7100,9 +11262,26 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants",
-     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내"
+     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내",
+     "note_en": "Notes that any plant-based food can cause vomiting and stomach upset"
     }
-   ]
+   ],
+   "name_en": "Sunflower",
+   "aliases_en": [
+    "sunflower",
+    "sunflower seeds"
+   ],
+   "keywords_en": [
+    "flower",
+    "seeds"
+   ],
+   "photo": {
+    "file": "assets/img/foods/sunflower.webp",
+    "title": "Sunflower head 2026 G1.jpg",
+    "license": "CC BY 4.0",
+    "artist": "George Chernilevsky",
+    "page": "https://commons.wikimedia.org/wiki/File%3ASunflower_head_2026_G1.jpg"
+   }
   },
   {
    "id": "rubber_plant",
@@ -7123,14 +11302,22 @@ window.MEOK_DATA = {
     "verdict": "라텍스가 위장을 자극해요.",
     "why": "고무나무 잎의 라텍스 성분이 구토와 피부 자극을 일으켜요. 잎을 많이 먹으면 증상이 심해집니다.",
     "tip": "잎이 손이 닿지 않게 하세요. 꺾인 잎은 바로 치우세요.",
-    "symptoms": "구토, 침 흘림, 피부 발진."
+    "symptoms": "구토, 침 흘림, 피부 발진.",
+    "verdict_en": "The latex irritates the stomach.",
+    "why_en": "Latex in rubber plant leaves causes vomiting and skin irritation. Eating many leaves makes the signs worse.",
+    "tip_en": "Keep the leaves out of reach. Remove any broken leaves immediately.",
+    "symptoms_en": "Vomiting, drooling, skin rash."
    },
    "cat": {
     "level": "danger",
     "verdict": "라텍스가 위장을 자극해요.",
     "why": "고무나무 잎의 라텍스 성분이 구토와 피부 자극을 일으켜요. 잎을 많이 먹으면 증상이 심해집니다.",
     "tip": "잎이 손이 닿지 않게 하세요. 꺾인 잎은 바로 치우세요.",
-    "symptoms": "구토, 침 흘림, 피부 발진."
+    "symptoms": "구토, 침 흘림, 피부 발진.",
+    "verdict_en": "The latex irritates the stomach.",
+    "why_en": "Latex in rubber plant leaves causes vomiting and skin irritation. Eating many leaves makes the signs worse.",
+    "tip_en": "Keep the leaves out of reach. Remove any broken leaves immediately.",
+    "symptoms_en": "Vomiting, drooling, skin rash."
    },
    "sources": [
     {
@@ -7139,7 +11326,8 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Rubber Tree Plant",
      "url": "https://www.petpoisonhelpline.com/poison/rubber-tree-plant/",
-     "note": "고무나무 수액이 구강과 위장을 자극한다고 안내"
+     "note": "고무나무 수액이 구강과 위장을 자극한다고 안내",
+     "note_en": "Notes that the sap of rubber trees irritates the mouth and stomach"
     },
     {
      "key": "merck_houseplants",
@@ -7147,9 +11335,27 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Houseplants and Ornamentals Toxic to Animals",
      "url": "https://www.merckvetmanual.com/toxicology/poisonous-plants/houseplants-and-ornamentals-toxic-to-animals",
-     "note": "Ficus류의 유액이 자극을 일으킨다고 정리"
+     "note": "Ficus류의 유액이 자극을 일으킨다고 정리",
+     "note_en": "Notes that the milky sap of Ficus species causes irritation"
     }
-   ]
+   ],
+   "name_en": "Rubber Plant",
+   "aliases_en": [
+    "rubber plant",
+    "ficus elastica",
+    "rubber fig"
+   ],
+   "keywords_en": [
+    "houseplant",
+    "latex"
+   ],
+   "photo": {
+    "file": "assets/img/foods/rubber_plant.webp",
+    "title": "Ficus elastica 60623012.jpg",
+    "license": "CC BY 4.0",
+    "artist": "Florencia Grattarola",
+    "page": "https://commons.wikimedia.org/wiki/File%3AFicus_elastica_60623012.jpg"
+   }
   },
   {
    "id": "ivy",
@@ -7170,14 +11376,22 @@ window.MEOK_DATA = {
     "verdict": "잎과 열매 모두 독성이 있어요.",
     "why": "아이비의 칼슘 옥살산과 사포닌이 심한 구토와 설사를 일으켜요. 열매는 특히 위험합니다.",
     "tip": "실내 화분에 두지 않거나 손이 닿지 않게 하세요.",
-    "symptoms": "구토, 설사, 복통, 침 흘림."
+    "symptoms": "구토, 설사, 복통, 침 흘림.",
+    "verdict_en": "Both leaves and berries are toxic.",
+    "why_en": "Calcium oxalate and saponins in ivy cause severe vomiting and diarrhea. The berries are especially dangerous.",
+    "tip_en": "Do not keep it indoors, or keep it well out of reach.",
+    "symptoms_en": "Vomiting, diarrhea, abdominal pain, drooling."
    },
    "cat": {
     "level": "danger",
     "verdict": "잎과 열매 모두 독성이 있어요.",
     "why": "아이비의 칼슘 옥살산과 사포닌이 심한 구토와 설사를 일으켜요. 열매는 특히 위험합니다.",
     "tip": "실내 화분에 두지 않거나 손이 닿지 않게 하세요.",
-    "symptoms": "구토, 설사, 복통, 침 흘림."
+    "symptoms": "구토, 설사, 복통, 침 흘림.",
+    "verdict_en": "Both leaves and berries are toxic.",
+    "why_en": "Calcium oxalate and saponins in ivy cause severe vomiting and diarrhea. The berries are especially dangerous.",
+    "tip_en": "Do not keep it indoors, or keep it well out of reach.",
+    "symptoms_en": "Vomiting, diarrhea, abdominal pain, drooling."
    },
    "sources": [
     {
@@ -7186,7 +11400,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "English Ivy · Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/english-ivy",
-     "note": "아이비의 헤데라게닌 사포닌이 구토와 복통을 일으킨다"
+     "note": "아이비의 헤데라게닌 사포닌이 구토와 복통을 일으킨다",
+     "note_en": "Ivy hederagenin saponins cause vomiting and abdominal pain"
     },
     {
      "key": "pph_ivy",
@@ -7194,9 +11409,27 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "English Ivy",
      "url": "https://www.petpoisonhelpline.com/poison/english-ivy/",
-     "note": "아이비 잎·열매의 테르페노이드가 구토와 설사를 일으킨다"
+     "note": "아이비 잎·열매의 테르페노이드가 구토와 설사를 일으킨다",
+     "note_en": "Terpenoids in ivy leaves and berries cause vomiting and diarrhea"
     }
-   ]
+   ],
+   "name_en": "Ivy",
+   "aliases_en": [
+    "ivy",
+    "english ivy",
+    "hedera"
+   ],
+   "keywords_en": [
+    "houseplant",
+    "toxic berries"
+   ],
+   "photo": {
+    "file": "assets/img/foods/ivy.webp",
+    "title": "Hedera helix mit Reif Pernegg 20170128 02.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Uoaei1",
+    "page": "https://commons.wikimedia.org/wiki/File%3AHedera_helix_mit_Reif_Pernegg_20170128_02.jpg"
+   }
   },
   {
    "id": "cyclamen",
@@ -7217,14 +11450,22 @@ window.MEOK_DATA = {
     "verdict": "구근이 특히 위험해요.",
     "why": "시클라멘 구근의 테르펜 사포닌이 심한 구토와 복통을 일으켜요. 잎과 꽃도 먹지 않게 해야 합니다.",
     "tip": "화분을 바닥에 두지 마세요. 구근을 파헤치지 않게 하세요.",
-    "symptoms": "침 흘림, 구토, 설사, 복통."
+    "symptoms": "침 흘림, 구토, 설사, 복통.",
+    "verdict_en": "The tuber is especially dangerous.",
+    "why_en": "Terpene saponins in the cyclamen tuber cause severe vomiting and abdominal pain. Do not let pets eat the leaves or flowers either.",
+    "tip_en": "Do not keep pots on the floor. Do not let pets dig up the tuber.",
+    "symptoms_en": "Drooling, vomiting, diarrhea, abdominal pain."
    },
    "cat": {
     "level": "danger",
     "verdict": "구근이 특히 위험해요.",
     "why": "시클라멘 구근의 테르펜 사포닌이 심한 구토와 복통을 일으켜요. 잎과 꽃도 먹지 않게 해야 합니다.",
     "tip": "화분을 바닥에 두지 마세요. 구근을 파헤치지 않게 하세요.",
-    "symptoms": "침 흘림, 구토, 설사, 복통."
+    "symptoms": "침 흘림, 구토, 설사, 복통.",
+    "verdict_en": "The tuber is especially dangerous.",
+    "why_en": "Terpene saponins in the cyclamen tuber cause severe vomiting and abdominal pain. Do not let pets eat the leaves or flowers either.",
+    "tip_en": "Do not keep pots on the floor. Do not let pets dig up the tuber.",
+    "symptoms_en": "Drooling, vomiting, diarrhea, abdominal pain."
    },
    "sources": [
     {
@@ -7233,7 +11474,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Cyclamen · Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cyclamen",
-     "note": "시클라멘 사포닌이 구토·설사를 일으키고 다량 섭취 시 부정맥 위험"
+     "note": "시클라멘 사포닌이 구토·설사를 일으키고 다량 섭취 시 부정맥 위험",
+     "note_en": "Cyclamen saponins cause vomiting and diarrhea, with arrhythmia risk in large amounts"
     },
     {
      "key": "pph_cyclamen",
@@ -7241,9 +11483,27 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Cyclamen",
      "url": "https://www.petpoisonhelpline.com/poison/cyclamen/",
-     "note": "시클라멘은 구토·설사, 다량 섭취 시 부정맥과 경련을 일으킨다"
+     "note": "시클라멘은 구토·설사, 다량 섭취 시 부정맥과 경련을 일으킨다",
+     "note_en": "Cyclamen causes vomiting and diarrhea, with arrhythmia and seizures after large amounts"
     }
-   ]
+   ],
+   "name_en": "Cyclamen",
+   "aliases_en": [
+    "cyclamen",
+    "persian violet"
+   ],
+   "keywords_en": [
+    "houseplant",
+    "bulb",
+    "saponin"
+   ],
+   "photo": {
+    "file": "assets/img/foods/cyclamen.webp",
+    "title": "Cyclamen coum in december 25-12-2024. (d.j.b).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Famberhorst",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACyclamen_coum_in_december_25-12-2024._%28d.j.b%29.jpg"
+   }
   },
   {
    "id": "grass",
@@ -7264,14 +11524,22 @@ window.MEOK_DATA = {
     "verdict": "제초제와 기생충을 조심하세요.",
     "why": "잔디 자체는 독성이 낮지만 제초제·비료·배설물·기생충 알이 묻어 있을 수 있어요.",
     "tip": "제초제를 뿌린 곳은 피하세요. 풀을 뜯는 습관이 있으면 구충 일정을 챙기세요.",
-    "symptoms": "구토, 설사, 기생충 감염."
+    "symptoms": "구토, 설사, 기생충 감염.",
+    "verdict_en": "Watch out for pesticides and parasites.",
+    "why_en": "Grass itself is only mildly toxic, but it can carry herbicides, fertilizer, feces, and parasite eggs.",
+    "tip_en": "Avoid areas treated with herbicides. If your cat grazes often, keep up with deworming.",
+    "symptoms_en": "Vomiting, diarrhea, parasite infection."
    },
    "cat": {
     "level": "caution",
     "verdict": "제초제와 기생충을 조심하세요.",
     "why": "잔디 자체는 독성이 낮지만 제초제·비료·배설물·기생충 알이 묻어 있을 수 있어요.",
     "tip": "제초제를 뿌린 곳은 피하세요. 풀을 뜯는 습관이 있으면 구충 일정을 챙기세요.",
-    "symptoms": "구토, 설사, 기생충 감염."
+    "symptoms": "구토, 설사, 기생충 감염.",
+    "verdict_en": "Watch out for pesticides and parasites.",
+    "why_en": "Grass itself is only mildly toxic, but it can carry herbicides, fertilizer, feces, and parasite eggs.",
+    "tip_en": "Avoid areas treated with herbicides. If your cat grazes often, keep up with deworming.",
+    "symptoms_en": "Vomiting, diarrhea, parasite infection."
    },
    "sources": [
     {
@@ -7280,7 +11548,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants",
-     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내"
+     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내",
+     "note_en": "Notes that any plant-based food can cause vomiting and stomach upset"
     },
     {
      "key": "wsava",
@@ -7288,9 +11557,28 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Lawn Grass",
+   "aliases_en": [
+    "grass",
+    "lawn",
+    "yard grass"
+   ],
+   "keywords_en": [
+    "outdoors",
+    "pesticide",
+    "parasites"
+   ],
+   "photo": {
+    "file": "assets/img/foods/grass.webp",
+    "title": "Lawn of grass.jpg",
+    "license": "CC BY 4.0",
+    "artist": "ProtoKiwi",
+    "page": "https://commons.wikimedia.org/wiki/File%3ALawn_of_grass.jpg"
+   }
   },
   {
    "id": "acetaminophen",
@@ -7312,14 +11600,22 @@ window.MEOK_DATA = {
     "verdict": "사람 해열제는 절대 금지예요.",
     "why": "아세트아미노펜은 개에서 간을 손상시키고, 고양이는 적혈구를 산화시켜 치명적이에요. 고양이는 체중 1kg당 10mg 수준으로도 위험합니다.",
     "tip": "사람 약을 임의로 먹이지 마세요. 먹었다면 약 이름과 용량을 기록해 즉시 병원으로.",
-    "symptoms": "구토, 침 흘림, 청색증, 얼굴 부종, 호흡 곤란, 간부전."
+    "symptoms": "구토, 침 흘림, 청색증, 얼굴 부종, 호흡 곤란, 간부전.",
+    "verdict_en": "Human pain relievers are absolutely off-limits.",
+    "why_en": "Acetaminophen damages the liver in dogs, and in cats it oxidizes red blood cells and is often fatal. In cats, about 10 mg per kg of body weight is dangerous.",
+    "tip_en": "Never give human medicine on your own. If eaten, note the drug name and dose and go to the vet immediately.",
+    "symptoms_en": "Vomiting, drooling, cyanosis, facial swelling, breathing difficulty, liver failure."
    },
    "cat": {
     "level": "danger",
     "verdict": "사람 해열제는 절대 금지예요.",
     "why": "아세트아미노펜은 개에서 간을 손상시키고, 고양이는 적혈구를 산화시켜 치명적이에요. 고양이는 체중 1kg당 10mg 수준으로도 위험합니다.",
     "tip": "사람 약을 임의로 먹이지 마세요. 먹었다면 약 이름과 용량을 기록해 즉시 병원으로.",
-    "symptoms": "구토, 침 흘림, 청색증, 얼굴 부종, 호흡 곤란, 간부전."
+    "symptoms": "구토, 침 흘림, 청색증, 얼굴 부종, 호흡 곤란, 간부전.",
+    "verdict_en": "Human pain relievers are absolutely off-limits.",
+    "why_en": "Acetaminophen damages the liver in dogs, and in cats it oxidizes red blood cells and is often fatal. In cats, about 10 mg per kg of body weight is dangerous.",
+    "tip_en": "Never give human medicine on your own. If eaten, note the drug name and dose and go to the vet immediately.",
+    "symptoms_en": "Vomiting, drooling, cyanosis, facial swelling, breathing difficulty, liver failure."
    },
    "sources": [
     {
@@ -7328,7 +11624,8 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Acetaminophen",
      "url": "https://www.petpoisonhelpline.com/poison/acetaminophen/",
-     "note": "아세트아미노펜은 고양이에 특히 위험하고 간 손상을 일으킨다"
+     "note": "아세트아미노펜은 고양이에 특히 위험하고 간 손상을 일으킨다",
+     "note_en": "Notes that acetaminophen is especially dangerous to cats and causes liver damage"
     },
     {
      "key": "merck_analgesics",
@@ -7336,9 +11633,29 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Toxicoses From Human Analgesics in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/toxicoses-from-human-analgesics/toxicoses-from-human-analgesics-in-animals",
-     "note": "사람용 진통제의 반려동물 중독을 정리"
+     "note": "사람용 진통제의 반려동물 중독을 정리",
+     "note_en": "Reviews poisoning of pets by human pain relievers"
     }
-   ]
+   ],
+   "name_en": "Acetaminophen (Tylenol)",
+   "aliases_en": [
+    "acetaminophen",
+    "paracetamol",
+    "tylenol",
+    "pain reliever"
+   ],
+   "keywords_en": [
+    "human medicine",
+    "liver",
+    "poisoning"
+   ],
+   "photo": {
+    "file": "assets/img/foods/acetaminophen.webp",
+    "title": "Extra Strength Tylenol and Tylenol PM.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Ragesoss",
+    "page": "https://commons.wikimedia.org/wiki/File%3AExtra_Strength_Tylenol_and_Tylenol_PM.jpg"
+   }
   },
   {
    "id": "ibuprofen",
@@ -7360,14 +11677,22 @@ window.MEOK_DATA = {
     "verdict": "개와 고양이 모두에게 독성이 강해요.",
     "why": "이부프로펜은 신장 손상과 위궤양, 장 천공을 일으켜요. 작은 알약 한 개도 체중이 작은 아이에게는 위험합니다.",
     "tip": "진통제를 임의로 먹이지 마세요. 반드시 수의사 처방을 받으세요.",
-    "symptoms": "구토, 혈변, 복통, 무기력, 신장 기능 저하."
+    "symptoms": "구토, 혈변, 복통, 무기력, 신장 기능 저하.",
+    "verdict_en": "Strongly toxic to both dogs and cats.",
+    "why_en": "Ibuprofen causes kidney damage, stomach ulcers, and intestinal perforation. Even one small tablet can be dangerous for a small pet.",
+    "tip_en": "Never give pain relievers on your own. Always use a vet's prescription.",
+    "symptoms_en": "Vomiting, bloody stool, abdominal pain, lethargy, reduced kidney function."
    },
    "cat": {
     "level": "danger",
     "verdict": "개와 고양이 모두에게 독성이 강해요.",
     "why": "이부프로펜은 신장 손상과 위궤양, 장 천공을 일으켜요. 작은 알약 한 개도 체중이 작은 아이에게는 위험합니다.",
     "tip": "진통제를 임의로 먹이지 마세요. 반드시 수의사 처방을 받으세요.",
-    "symptoms": "구토, 혈변, 복통, 무기력, 신장 기능 저하."
+    "symptoms": "구토, 혈변, 복통, 무기력, 신장 기능 저하.",
+    "verdict_en": "Strongly toxic to both dogs and cats.",
+    "why_en": "Ibuprofen causes kidney damage, stomach ulcers, and intestinal perforation. Even one small tablet can be dangerous for a small pet.",
+    "tip_en": "Never give pain relievers on your own. Always use a vet's prescription.",
+    "symptoms_en": "Vomiting, bloody stool, abdominal pain, lethargy, reduced kidney function."
    },
    "sources": [
     {
@@ -7376,7 +11701,8 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Ibuprofen",
      "url": "https://www.petpoisonhelpline.com/poison/ibuprofen/",
-     "note": "이부프로펜은 위궤양·신장 손상·신경 증상을 일으킨다"
+     "note": "이부프로펜은 위궤양·신장 손상·신경 증상을 일으킨다",
+     "note_en": "Ibuprofen causes stomach ulcers, kidney damage, and neurological signs"
     },
     {
      "key": "merck_analgesics",
@@ -7384,7 +11710,8 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Toxicoses From Human Analgesics in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/toxicoses-from-human-analgesics/toxicoses-from-human-analgesics-in-animals",
-     "note": "사람용 진통제 중독의 기전과 치료를 정리"
+     "note": "사람용 진통제 중독의 기전과 치료를 정리",
+     "note_en": "Reviews the mechanism and treatment of human pain reliever poisoning"
     },
     {
      "key": "pph_nsaids",
@@ -7392,9 +11719,29 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "NSAIDs",
      "url": "https://www.petpoisonhelpline.com/poison/nsaids/",
-     "note": "NSAIDs는 위궤양과 급성 신부전을 일으킨다"
+     "note": "NSAIDs는 위궤양과 급성 신부전을 일으킨다",
+     "note_en": "NSAIDs cause stomach ulcers and acute kidney failure"
     }
-   ]
+   ],
+   "name_en": "Ibuprofen",
+   "aliases_en": [
+    "ibuprofen",
+    "advil",
+    "nsaid",
+    "pain reliever"
+   ],
+   "keywords_en": [
+    "human medicine",
+    "kidney",
+    "ulcer"
+   ],
+   "photo": {
+    "file": "assets/img/foods/ibuprofen.webp",
+    "title": "200mg ibuprofen tablets.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Ragesoss",
+    "page": "https://commons.wikimedia.org/wiki/File%3A200mg_ibuprofen_tablets.jpg"
+   }
   },
   {
    "id": "cold_medicine",
@@ -7416,14 +11763,22 @@ window.MEOK_DATA = {
     "verdict": "사람 감기약은 금지예요.",
     "why": "아세트아미노펜, 슈도에페드린, 항히스타민이 섞여 있어 간 손상과 심장 자극, 신경 증상을 일으켜요.",
     "tip": "약통을 손이 닿지 않는 곳에 두세요. 먹었다면 약 이름과 성분을 병원에 알리세요.",
-    "symptoms": "구토, 흥분, 빠른 심박, 떨림, 발작."
+    "symptoms": "구토, 흥분, 빠른 심박, 떨림, 발작.",
+    "verdict_en": "Human cold medicine is off-limits.",
+    "why_en": "These products combine acetaminophen, pseudoephedrine, and antihistamines, which cause liver damage, heart stimulation, and neurological signs.",
+    "tip_en": "Keep pill bottles out of reach. If eaten, tell your vet the product name and ingredients.",
+    "symptoms_en": "Vomiting, hyperactivity, rapid heart rate, tremors, seizures."
    },
    "cat": {
     "level": "danger",
     "verdict": "사람 감기약은 금지예요.",
     "why": "아세트아미노펜, 슈도에페드린, 항히스타민이 섞여 있어 간 손상과 심장 자극, 신경 증상을 일으켜요.",
     "tip": "약통을 손이 닿지 않는 곳에 두세요. 먹었다면 약 이름과 성분을 병원에 알리세요.",
-    "symptoms": "구토, 흥분, 빠른 심박, 떨림, 발작."
+    "symptoms": "구토, 흥분, 빠른 심박, 떨림, 발작.",
+    "verdict_en": "Human cold medicine is off-limits.",
+    "why_en": "These products combine acetaminophen, pseudoephedrine, and antihistamines, which cause liver damage, heart stimulation, and neurological signs.",
+    "tip_en": "Keep pill bottles out of reach. If eaten, tell your vet the product name and ingredients.",
+    "symptoms_en": "Vomiting, hyperactivity, rapid heart rate, tremors, seizures."
    },
    "sources": [
     {
@@ -7432,7 +11787,8 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Toxicoses in Animals From Human Cold and Allergy Medications",
      "url": "https://www.merckvetmanual.com/toxicology/toxicoses-from-human-cold-and-allergy-medications/toxicoses-in-animals-from-human-cold-and-allergy-medications",
-     "note": "감기·알레르기약의 아세트아미노펜·슈도에페드린 중독을 정리"
+     "note": "감기·알레르기약의 아세트아미노펜·슈도에페드린 중독을 정리",
+     "note_en": "Reviews acetaminophen and pseudoephedrine poisoning from cold and allergy products"
     },
     {
      "key": "pph_cough",
@@ -7440,9 +11796,29 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Cough Medicine",
      "url": "https://www.petpoisonhelpline.com/poison/cough-medicine/",
-     "note": "기침약 성분과 자일리톨의 중독 위험을 안내"
+     "note": "기침약 성분과 자일리톨의 중독 위험을 안내",
+     "note_en": "Notes poisoning risks from cough medicine ingredients and xylitol"
     }
-   ]
+   ],
+   "name_en": "Cold Medicine",
+   "aliases_en": [
+    "cold medicine",
+    "cold and flu medicine",
+    "cough medicine",
+    "decongestant"
+   ],
+   "keywords_en": [
+    "human medicine",
+    "pseudoephedrine",
+    "antihistamine"
+   ],
+   "photo": {
+    "file": "assets/img/foods/cold_medicine.webp",
+    "title": "Blister of tablets.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Tarasna0922",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABlister_of_tablets.jpg"
+   }
   },
   {
    "id": "human_supplement",
@@ -7463,14 +11839,22 @@ window.MEOK_DATA = {
     "verdict": "반려동물용 제품만 주세요.",
     "why": "사람용 비타민과 철분제는 용량이 커서 비타민D·철분 과다 독성이 올 수 있어요. 오메가3도 지방 과다가 됩니다.",
     "tip": "사람 영양제를 사료에 섞지 마세요. 필요하면 수의사가 권한 반려동물용 제품을 쓰세요.",
-    "symptoms": "구토, 설사, 식욕 저하, 무기력."
+    "symptoms": "구토, 설사, 식욕 저하, 무기력.",
+    "verdict_en": "Use pet products only.",
+    "why_en": "Human vitamins and iron tablets are dosed for people, so vitamin D and iron toxicity are possible. Omega-3 also adds a lot of fat.",
+    "tip_en": "Do not mix human supplements into food. If needed, use a pet product recommended by your vet.",
+    "symptoms_en": "Vomiting, diarrhea, poor appetite, lethargy."
    },
    "cat": {
     "level": "caution",
     "verdict": "반려동물용 제품만 주세요.",
     "why": "사람용 비타민과 철분제는 용량이 커서 비타민D·철분 과다 독성이 올 수 있어요. 오메가3도 지방 과다가 됩니다.",
     "tip": "사람 영양제를 사료에 섞지 마세요. 필요하면 수의사가 권한 반려동물용 제품을 쓰세요.",
-    "symptoms": "구토, 설사, 식욕 저하, 무기력."
+    "symptoms": "구토, 설사, 식욕 저하, 무기력.",
+    "verdict_en": "Use pet products only.",
+    "why_en": "Human vitamins and iron tablets are dosed for people, so vitamin D and iron toxicity are possible. Omega-3 also adds a lot of fat.",
+    "tip_en": "Do not mix human supplements into food. If needed, use a pet product recommended by your vet.",
+    "symptoms_en": "Vomiting, diarrhea, poor appetite, lethargy."
    },
    "sources": [
     {
@@ -7479,7 +11863,8 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Toxicoses in Animals From Human Multivitamins and Supplements",
      "url": "https://www.merckvetmanual.com/toxicology/toxicoses-from-human-vitamins-minerals-and-dietary-supplements/toxicoses-in-animals-from-human-multivitamins-and-supplements",
-     "note": "사람용 종합비타민·보충제의 과잉 섭취 위험을 정리"
+     "note": "사람용 종합비타민·보충제의 과잉 섭취 위험을 정리",
+     "note_en": "Reviews the risks of overdosing human multivitamins and supplements"
     },
     {
      "key": "wsava",
@@ -7487,9 +11872,29 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Human Supplements",
+   "aliases_en": [
+    "supplement",
+    "vitamins",
+    "multivitamin",
+    "omega 3"
+   ],
+   "keywords_en": [
+    "human medicine",
+    "vitamin D",
+    "iron"
+   ],
+   "photo": {
+    "file": "assets/img/foods/human_supplement.webp",
+    "title": "Omega 3 capsules in white bottle (52715127894).jpg",
+    "license": "CC BY 2.0",
+    "artist": "Jernej Furman from Slovenia",
+    "page": "https://commons.wikimedia.org/wiki/File%3AOmega_3_capsules_in_white_bottle_%2852715127894%29.jpg"
+   }
   },
   {
    "id": "essential_oil",
@@ -7512,14 +11917,22 @@ window.MEOK_DATA = {
     "verdict": "원액은 절대 금지예요.",
     "why": "티트리와 유칼립투스 등 정유는 개에게도 구토와 신경 증상을 일으켜요. 피부에 바르는 것도 위험합니다.",
     "tip": "디퓨저와 방향제를 반려동물이 있는 좁은 방에서 오래 틀지 마세요.",
-    "symptoms": "침 흘림, 구토, 비틀거림, 무기력."
+    "symptoms": "침 흘림, 구토, 비틀거림, 무기력.",
+    "verdict_en": "Undiluted oils are absolutely off-limits.",
+    "why_en": "Oils such as tea tree and eucalyptus cause vomiting and neurological signs in dogs too. Applying them to the skin is also dangerous.",
+    "tip_en": "Do not run a diffuser or air freshener for hours in a small room with pets.",
+    "symptoms_en": "Drooling, vomiting, staggering, lethargy."
    },
    "cat": {
     "level": "danger",
     "verdict": "고양이는 정유 대사 능력이 없어요.",
     "why": "고양이는 간에 정유 성분을 분해하는 효소가 거의 없어 티트리·유칼립투스·페퍼민트 소량도 중독될 수 있어요. 디퓨저와 방향제, 향초도 해당합니다.",
     "tip": "고양이 집에서는 에센셜오일과 디퓨저를 쓰지 마세요. 피부에 묻으면 바로 씻기세요.",
-    "symptoms": "침 흘림, 비틀거림, 떨림, 발작, 호흡 곤란."
+    "symptoms": "침 흘림, 비틀거림, 떨림, 발작, 호흡 곤란.",
+    "verdict_en": "Cats cannot metabolize essential oils.",
+    "why_en": "Cats have almost no liver enzymes to break down essential oils, so even small amounts of tea tree, eucalyptus, or peppermint can poison them. Diffusers, air fresheners, and scented candles count too.",
+    "tip_en": "Do not use essential oils or diffusers in a home with cats. If oil gets on the skin, wash it off right away.",
+    "symptoms_en": "Drooling, staggering, tremors, seizures, breathing difficulty."
    },
    "sources": [
     {
@@ -7528,7 +11941,8 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Toxicoses From Essential Oils in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/toxicoses-from-household-hazards/toxicoses-from-essential-oils-in-animals",
-     "note": "에센셜오일 중독의 기전과 증상을 정리"
+     "note": "에센셜오일 중독의 기전과 증상을 정리",
+     "note_en": "Reviews the mechanism and signs of essential oil poisoning"
     },
     {
      "key": "pph_teatree",
@@ -7536,9 +11950,28 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Tea Tree Oil",
      "url": "https://www.petpoisonhelpline.com/poison/tea-tree-oil/",
-     "note": "티트리오일은 개·고양이에 독성이라고 안내"
+     "note": "티트리오일은 개·고양이에 독성이라고 안내",
+     "note_en": "Notes that tea tree oil is toxic to dogs and cats"
     }
-   ]
+   ],
+   "name_en": "Essential Oil",
+   "aliases_en": [
+    "essential oil",
+    "tea tree oil",
+    "eucalyptus oil",
+    "diffuser"
+   ],
+   "keywords_en": [
+    "poisoning",
+    "aroma"
+   ],
+   "photo": {
+    "file": "assets/img/foods/essential_oil.webp",
+    "title": "Eucalyptus Oil Bottles Inglewood.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Staceycv",
+    "page": "https://commons.wikimedia.org/wiki/File%3AEucalyptus_Oil_Bottles_Inglewood.jpg"
+   }
   },
   {
    "id": "detergent",
@@ -7559,14 +11992,22 @@ window.MEOK_DATA = {
     "verdict": "마시면 화상과 중독이 와요.",
     "why": "계면활성제가 입과 식도를 자극하고 거품이 폐로 들어가면 호흡 곤란이 올 수 있어요.",
     "tip": "세제는 잠금장치가 있는 곳에 보관하세요. 먹었다면 토하게 하지 말고 병원으로.",
-    "symptoms": "침 흘림, 구토, 거품, 호흡 곤란."
+    "symptoms": "침 흘림, 구토, 거품, 호흡 곤란.",
+    "verdict_en": "Swallowing it causes burns and poisoning.",
+    "why_en": "Surfactants irritate the mouth and esophagus, and foam that reaches the lungs can cause breathing difficulty.",
+    "tip_en": "Store detergent in a locked cabinet. If eaten, do not induce vomiting - go to the vet.",
+    "symptoms_en": "Drooling, vomiting, foam, breathing difficulty."
    },
    "cat": {
     "level": "danger",
     "verdict": "마시면 화상과 중독이 와요.",
     "why": "계면활성제가 입과 식도를 자극하고 거품이 폐로 들어가면 호흡 곤란이 올 수 있어요.",
     "tip": "세제는 잠금장치가 있는 곳에 보관하세요. 먹었다면 토하게 하지 말고 병원으로.",
-    "symptoms": "침 흘림, 구토, 거품, 호흡 곤란."
+    "symptoms": "침 흘림, 구토, 거품, 호흡 곤란.",
+    "verdict_en": "Swallowing it causes burns and poisoning.",
+    "why_en": "Surfactants irritate the mouth and esophagus, and foam that reaches the lungs can cause breathing difficulty.",
+    "tip_en": "Store detergent in a locked cabinet. If eaten, do not induce vomiting - go to the vet.",
+    "symptoms_en": "Drooling, vomiting, foam, breathing difficulty."
    },
    "sources": [
     {
@@ -7575,7 +12016,8 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Toxicoses From Household Cleaners and Personal Care Products in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/toxicoses-from-household-hazards/toxicoses-from-household-cleaners-and-personal-care-products-in-animals",
-     "note": "세정제·개인위생용품 중독을 정리"
+     "note": "세정제·개인위생용품 중독을 정리",
+     "note_en": "Reviews poisoning from cleaning products and personal care items"
     },
     {
      "key": "pph_detergents",
@@ -7583,9 +12025,28 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Detergents",
      "url": "https://www.petpoisonhelpline.com/poison/detergents/",
-     "note": "세제는 침 흘림·구토와 흡인성 폐렴을 일으킨다"
+     "note": "세제는 침 흘림·구토와 흡인성 폐렴을 일으킨다",
+     "note_en": "Detergents cause drooling and vomiting and can cause aspiration pneumonia"
     }
-   ]
+   ],
+   "name_en": "Detergent",
+   "aliases_en": [
+    "detergent",
+    "laundry detergent",
+    "dish soap",
+    "cleaning product"
+   ],
+   "keywords_en": [
+    "household",
+    "surfactant"
+   ],
+   "photo": {
+    "file": "assets/img/foods/detergent.webp",
+    "title": "Laundry detergent pods.jpg",
+    "license": "CC0",
+    "artist": "ajcespedes",
+    "page": "https://commons.wikimedia.org/wiki/File%3ALaundry_detergent_pods.jpg"
+   }
   },
   {
    "id": "toothpaste",
@@ -7605,14 +12066,22 @@ window.MEOK_DATA = {
     "verdict": "자일리톨과 불소가 들어 있어요.",
     "why": "사람 치약에는 자일리톨과 불소가 들어 있어 저혈당과 위장 장애를 일으킬 수 있어요.",
     "tip": "치약을 손이 닿지 않게 하세요. 양치 후 거품을 삼키지 않게 하세요.",
-    "symptoms": "구토, 설사, 저혈당, 침 흘림."
+    "symptoms": "구토, 설사, 저혈당, 침 흘림.",
+    "verdict_en": "It contains xylitol and fluoride.",
+    "why_en": "Human toothpaste contains xylitol and fluoride, which can cause hypoglycemia and stomach upset.",
+    "tip_en": "Keep toothpaste out of reach. Do not let pets swallow foam after brushing.",
+    "symptoms_en": "Vomiting, diarrhea, hypoglycemia, drooling."
    },
    "cat": {
     "level": "danger",
     "verdict": "자일리톨과 불소가 들어 있어요.",
     "why": "사람 치약에는 자일리톨과 불소가 들어 있어 저혈당과 위장 장애를 일으킬 수 있어요.",
     "tip": "치약을 손이 닿지 않게 하세요. 양치 후 거품을 삼키지 않게 하세요.",
-    "symptoms": "구토, 설사, 저혈당, 침 흘림."
+    "symptoms": "구토, 설사, 저혈당, 침 흘림.",
+    "verdict_en": "It contains xylitol and fluoride.",
+    "why_en": "Human toothpaste contains xylitol and fluoride, which can cause hypoglycemia and stomach upset.",
+    "tip_en": "Keep toothpaste out of reach. Do not let pets swallow foam after brushing.",
+    "symptoms_en": "Vomiting, diarrhea, hypoglycemia, drooling."
    },
    "sources": [
     {
@@ -7621,7 +12090,8 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Toxicoses From Household Cleaners and Personal Care Products in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/toxicoses-from-household-hazards/toxicoses-from-household-cleaners-and-personal-care-products-in-animals",
-     "note": "치약 등 개인위생용품의 중독 위험을 정리"
+     "note": "치약 등 개인위생용품의 중독 위험을 정리",
+     "note_en": "Reviews the poisoning risk of personal care products such as toothpaste"
     },
     {
      "key": "pph_xylitol",
@@ -7629,9 +12099,27 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Xylitol",
      "url": "https://www.petpoisonhelpline.com/poison/xylitol/",
-     "note": "치약에 든 자일리톨이 개에게 위험하다고 안내"
+     "note": "치약에 든 자일리톨이 개에게 위험하다고 안내",
+     "note_en": "Notes that xylitol in toothpaste is dangerous to dogs"
     }
-   ]
+   ],
+   "name_en": "Toothpaste",
+   "aliases_en": [
+    "toothpaste",
+    "dental care",
+    "fluoride toothpaste"
+   ],
+   "keywords_en": [
+    "xylitol",
+    "fluoride"
+   ],
+   "photo": {
+    "file": "assets/img/foods/toothpaste.webp",
+    "title": "Vitis Dentaid toothpaste tube, Hillegersberg, Rotterdam (2021) 02.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 International . ( Want to use this image? ) Original publication 📤: -- Donald Trung 『徵國單』 ( No Fake News 💬",
+    "page": "https://commons.wikimedia.org/wiki/File%3AVitis_Dentaid_toothpaste_tube%2C_Hillegersberg%2C_Rotterdam_%282021%29_02.jpg"
+   }
   },
   {
    "id": "tobacco",
@@ -7652,14 +12140,22 @@ window.MEOK_DATA = {
     "verdict": "꽁초 하나도 위험해요.",
     "why": "니코틴은 심장과 신경을 강하게 자극해요. 꽁초와 전자담배 액상, 니코틴 패치까지 위험합니다.",
     "tip": "재떨이와 꽁초를 치우세요. 먹었다면 즉시 병원으로.",
-    "symptoms": "침 흘림, 구토, 떨림, 빠른 심박, 경련."
+    "symptoms": "침 흘림, 구토, 떨림, 빠른 심박, 경련.",
+    "verdict_en": "Even one cigarette butt is dangerous.",
+    "why_en": "Nicotine strongly stimulates the heart and nerves. Butts, vape liquid, and nicotine patches are all dangerous.",
+    "tip_en": "Clear ashtrays and butts. If eaten, go to the vet immediately.",
+    "symptoms_en": "Drooling, vomiting, tremors, rapid heart rate, seizures."
    },
    "cat": {
     "level": "danger",
     "verdict": "꽁초 하나도 위험해요.",
     "why": "니코틴은 심장과 신경을 강하게 자극해요. 꽁초와 전자담배 액상, 니코틴 패치까지 위험합니다.",
     "tip": "재떨이와 꽁초를 치우세요. 먹었다면 즉시 병원으로.",
-    "symptoms": "침 흘림, 구토, 떨림, 빠른 심박, 경련."
+    "symptoms": "침 흘림, 구토, 떨림, 빠른 심박, 경련.",
+    "verdict_en": "Even one cigarette butt is dangerous.",
+    "why_en": "Nicotine strongly stimulates the heart and nerves. Butts, vape liquid, and nicotine patches are all dangerous.",
+    "tip_en": "Clear ashtrays and butts. If eaten, go to the vet immediately.",
+    "symptoms_en": "Drooling, vomiting, tremors, rapid heart rate, seizures."
    },
    "sources": [
     {
@@ -7668,7 +12164,8 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Tobacco",
      "url": "https://www.petpoisonhelpline.com/poison/tobacco/",
-     "note": "담배의 니코틴은 소량도 중독을 일으킨다"
+     "note": "담배의 니코틴은 소량도 중독을 일으킨다",
+     "note_en": "Nicotine in tobacco causes poisoning even in small amounts"
     },
     {
      "key": "pph_nicotine",
@@ -7676,9 +12173,29 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Nicotine",
      "url": "https://www.petpoisonhelpline.com/poison/nicotine/",
-     "note": "니코틴은 안전 범위가 좁은 독성 물질이라고 안내"
+     "note": "니코틴은 안전 범위가 좁은 독성 물질이라고 안내",
+     "note_en": "Notes that nicotine is a toxin with a narrow safety margin"
     }
-   ]
+   ],
+   "name_en": "Tobacco",
+   "aliases_en": [
+    "tobacco",
+    "cigarette",
+    "cigarette butt",
+    "nicotine",
+    "vape"
+   ],
+   "keywords_en": [
+    "nicotine",
+    "poisoning"
+   ],
+   "photo": {
+    "file": "assets/img/foods/tobacco.webp",
+    "title": "Cuban tobacco warnings (cigarettes).png",
+    "license": "CC BY 4.0",
+    "artist": "AnonymousEditor95",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACuban_tobacco_warnings_%28cigarettes%29.png"
+   }
   },
   {
    "id": "pesticide",
@@ -7700,14 +12217,22 @@ window.MEOK_DATA = {
     "verdict": "반려동물용 제품만 쓰세요.",
     "why": "사람용 모기약과 농약, 다른 동물용 벌레약을 개에게 쓰면 신경 독성 증상이 올 수 있어요.",
     "tip": "반려동물 전용 벌레약을 체중에 맞게 쓰세요. 뿌린 뒤에는 마를 때까지 만지지 않게 하세요.",
-    "symptoms": "침 흘림, 떨림, 비틀거림, 발작."
+    "symptoms": "침 흘림, 떨림, 비틀거림, 발작.",
+    "verdict_en": "Use pet products only.",
+    "why_en": "Human mosquito repellent, agricultural pesticides, and products made for other animals can cause neurological poisoning in dogs.",
+    "tip_en": "Use pet-specific parasite products dosed by weight. Keep pets from touching treated areas until dry.",
+    "symptoms_en": "Drooling, tremors, staggering, seizures."
    },
    "cat": {
     "level": "danger",
     "verdict": "고양이는 피레스로이드에 매우 민감해요.",
     "why": "개의 벼룩약에 흔한 피레스로이드 계열은 고양이에게 신경 독성을 일으켜 치명적일 수 있어요. 개약을 고양이에게 쓰면 안 됩니다.",
     "tip": "고양이는 반드시 고양이용 벌레약만 쓰세요. 사람용 모기약도 피하세요.",
-    "symptoms": "침 흘림, 떨림, 발작, 호흡 곤란."
+    "symptoms": "침 흘림, 떨림, 발작, 호흡 곤란.",
+    "verdict_en": "Cats are extremely sensitive to pyrethroids.",
+    "why_en": "Pyrethroids, common in dog flea products, cause neurological poisoning that can be fatal in cats. Never use dog products on a cat.",
+    "tip_en": "Use only cat-specific parasite products. Avoid human mosquito repellent too.",
+    "symptoms_en": "Drooling, tremors, seizures, breathing difficulty."
    },
    "sources": [
     {
@@ -7716,7 +12241,8 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Overview of Insecticide and Acaricide (Organic) Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/insecticide-and-acaricide-organic-toxicity/overview-of-insecticide-and-acaricide-organic-toxicosis-in-animals",
-     "note": "유기인계·카바메이트 살충제 중독의 기전과 치료를 정리"
+     "note": "유기인계·카바메이트 살충제 중독의 기전과 치료를 정리",
+     "note_en": "Reviews the mechanism and treatment of organophosphate and carbamate poisoning"
     },
     {
      "key": "pph_organophosphate",
@@ -7724,9 +12250,28 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Organophosphates",
      "url": "https://www.petpoisonhelpline.com/poison/organophosphate/",
-     "note": "유기인계 노출은 침 흘림·떨림·경련·사망으로 이어진다"
+     "note": "유기인계 노출은 침 흘림·떨림·경련·사망으로 이어진다",
+     "note_en": "Organophosphate exposure leads to drooling, tremors, seizures, and death"
     }
-   ]
+   ],
+   "name_en": "Insecticide",
+   "aliases_en": [
+    "insecticide",
+    "bug spray",
+    "flea treatment",
+    "mosquito repellent"
+   ],
+   "keywords_en": [
+    "poisoning",
+    "pyrethroid"
+   ],
+   "photo": {
+    "file": "assets/img/foods/pesticide.webp",
+    "title": "Insecticide Cruz Verde.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Tamorlan",
+    "page": "https://commons.wikimedia.org/wiki/File%3AInsecticide_Cruz_Verde.jpg"
+   }
   },
   {
    "id": "rat_poison",
@@ -7748,14 +12293,22 @@ window.MEOK_DATA = {
     "verdict": "증상이 늦게 나타나 더 위험해요.",
     "why": "항응고제 쥐약은 먹은 뒤 2~5일 뒤에 출혈로 나타나요. 쥐약을 먹은 쥐를 먹는 2차 중독도 가능합니다.",
     "tip": "쥐약은 반려동물이 닿지 않게 보관하고, 설치류 구제 후 시신을 바로 치우세요.",
-    "symptoms": "잇몸 출혈, 코피, 혈변, 무기력, 호흡 곤란."
+    "symptoms": "잇몸 출혈, 코피, 혈변, 무기력, 호흡 곤란.",
+    "verdict_en": "Delayed signs make it more dangerous.",
+    "why_en": "Anticoagulant rat poison causes bleeding 2-5 days after eating. Secondary poisoning from eating a poisoned rat is also possible.",
+    "tip_en": "Store rat poison out of reach, and remove rodent carcasses immediately.",
+    "symptoms_en": "Bleeding gums, nosebleeds, bloody stool, lethargy, breathing difficulty."
    },
    "cat": {
     "level": "danger",
     "verdict": "증상이 늦게 나타나 더 위험해요.",
     "why": "항응고제 쥐약은 먹은 뒤 2~5일 뒤에 출혈로 나타나요. 쥐약을 먹은 쥐를 먹는 2차 중독도 가능합니다.",
     "tip": "쥐약은 반려동물이 닿지 않게 보관하고, 설치류 구제 후 시신을 바로 치우세요.",
-    "symptoms": "잇몸 출혈, 코피, 혈변, 무기력, 호흡 곤란."
+    "symptoms": "잇몸 출혈, 코피, 혈변, 무기력, 호흡 곤란.",
+    "verdict_en": "Delayed signs make it more dangerous.",
+    "why_en": "Anticoagulant rat poison causes bleeding 2-5 days after eating. Secondary poisoning from eating a poisoned rat is also possible.",
+    "tip_en": "Store rat poison out of reach, and remove rodent carcasses immediately.",
+    "symptoms_en": "Bleeding gums, nosebleeds, bloody stool, lethargy, breathing difficulty."
    },
    "sources": [
     {
@@ -7764,7 +12317,8 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Overview of Rodenticide Poisoning in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/rodenticide-poisoning/overview-of-rodenticide-poisoning-in-animals",
-     "note": "쥐약 성분별(항응고제·비타민D·브로메탈린) 기전과 치료를 정리"
+     "note": "쥐약 성분별(항응고제·비타민D·브로메탈린) 기전과 치료를 정리",
+     "note_en": "Reviews mechanisms and treatment by rodenticide type (anticoagulant, vitamin D, bromethalin)"
     },
     {
      "key": "pph_rat",
@@ -7772,9 +12326,28 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Mouse and Rat Poison",
      "url": "https://www.petpoisonhelpline.com/poison/mouse-and-rat-poison/",
-     "note": "쥐약은 성분 확인이 치료의 시작이라고 안내"
+     "note": "쥐약은 성분 확인이 치료의 시작이라고 안내",
+     "note_en": "Says identifying the active ingredient is the first step in treatment"
     }
-   ]
+   ],
+   "name_en": "Rat Poison",
+   "aliases_en": [
+    "rat poison",
+    "rodenticide",
+    "mouse poison",
+    "poison bait"
+   ],
+   "keywords_en": [
+    "poisoning",
+    "anticoagulant"
+   ],
+   "photo": {
+    "file": "assets/img/foods/rat_poison.webp",
+    "title": "Rat Poison.jpg",
+    "license": "CC0",
+    "artist": "Hardyplants",
+    "page": "https://commons.wikimedia.org/wiki/File%3ARat_Poison.jpg"
+   }
   },
   {
    "id": "catnip",
@@ -7794,14 +12367,22 @@ window.MEOK_DATA = {
     "verdict": "해롭지는 않지만 효과도 없어요.",
     "why": "캣닙은 개에게 독성이 낮지만 고양이처럼 반응하지 않고, 많이 먹으면 소화 불편이 올 수 있어요.",
     "tip": "고양이 장난감에 든 캣닙을 개가 먹지 않게 하세요.",
-    "symptoms": "구토, 설사(과다 섭취 시)."
+    "symptoms": "구토, 설사(과다 섭취 시).",
+    "verdict_en": "Not harmful, but it has no effect either.",
+    "why_en": "Catnip is only mildly toxic to dogs, and they do not respond the way cats do. Eating a lot can cause digestive upset.",
+    "tip_en": "Do not let dogs eat catnip from cat toys.",
+    "symptoms_en": "Vomiting, diarrhea (in excess)."
    },
    "cat": {
     "level": "safe",
     "verdict": "고양이에게 안전한 허브예요.",
     "why": "캣닙은 고양이의 페로몬 수용체에 작용해 안전하게 흥분과 이완을 일으켜요. 중독성은 없습니다.",
     "tip": "소량을 장난감에 넣어 주세요. 반응이 과하면 잠시 치우면 됩니다.",
-    "symptoms": "드물게 구토, 과한 흥분, 침 흘림."
+    "symptoms": "드물게 구토, 과한 흥분, 침 흘림.",
+    "verdict_en": "A safe herb for cats.",
+    "why_en": "Catnip acts on a cat's pheromone receptors, safely causing excitement and relaxation. It is not addictive.",
+    "tip_en": "Put a small amount in a toy. If your cat overreacts, put it away for a while.",
+    "symptoms_en": "Rarely vomiting, overexcitement, drooling."
    },
    "sources": [
     {
@@ -7810,7 +12391,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Catnip · Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/catnip",
-     "note": "캣닙은 고양이가 좋아하지만 구토와 설사를 일으킬 수 있다"
+     "note": "캣닙은 고양이가 좋아하지만 구토와 설사를 일으킬 수 있다",
+     "note_en": "Notes that cats enjoy catnip but it can cause vomiting and diarrhea"
     },
     {
      "key": "aspca_plants",
@@ -7818,9 +12400,27 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants",
-     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내"
+     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내",
+     "note_en": "Notes that any plant-based food can cause vomiting and stomach upset"
     }
-   ]
+   ],
+   "name_en": "Catnip",
+   "aliases_en": [
+    "catnip",
+    "cat mint",
+    "nepeta"
+   ],
+   "keywords_en": [
+    "herb",
+    "cat"
+   ],
+   "photo": {
+    "file": "assets/img/foods/catnip.webp",
+    "title": "Catnip (Nepeta cataria) - Guelph, Ontario 2020-07-29.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Ryan Hodnett",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACatnip_%28Nepeta_cataria%29_-_Guelph%2C_Ontario_2020-07-29.jpg"
+   }
   },
   {
    "id": "cat_grass",
@@ -7841,14 +12441,22 @@ window.MEOK_DATA = {
     "verdict": "개가 많이 먹으면 토해요.",
     "why": "캣그라스 자체는 독성이 없지만 개가 대량 먹으면 구토를 할 수 있어요.",
     "tip": "고양이 화분을 개가 먹지 않게 하세요.",
-    "symptoms": "구토, 설사."
+    "symptoms": "구토, 설사.",
+    "verdict_en": "Dogs vomit if they eat too much.",
+    "why_en": "Cat grass itself is not toxic, but dogs eating a lot of it may vomit.",
+    "tip_en": "Keep the cat's pot away from your dog.",
+    "symptoms_en": "Vomiting, diarrhea."
    },
    "cat": {
     "level": "safe",
     "verdict": "털 배출에 도움이 되는 풀이에요.",
     "why": "고양이가 캣그라스(보리·밀싹)를 뜯어 먹는 것은 자연스러운 행동이고 독성이 없어요.",
     "tip": "깨끗하게 키운 것만 주세요. 하루에 몇 가닥이면 충분해요.",
-    "symptoms": "드물게 구토(털 배출)."
+    "symptoms": "드물게 구토(털 배출).",
+    "verdict_en": "A grass that helps with hairballs.",
+    "why_en": "Cats nibbling cat grass (barley or wheat sprouts) is natural behavior, and the grass is not toxic.",
+    "tip_en": "Give only grass grown cleanly. A few blades a day is plenty.",
+    "symptoms_en": "Rarely vomiting (hairball)."
    },
    "sources": [
     {
@@ -7857,7 +12465,8 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     },
     {
      "key": "aspca_plants",
@@ -7865,9 +12474,28 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants",
-     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내"
+     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내",
+     "note_en": "Notes that any plant-based food can cause vomiting and stomach upset"
     }
-   ]
+   ],
+   "name_en": "Cat Grass",
+   "aliases_en": [
+    "cat grass",
+    "wheatgrass",
+    "oat grass"
+   ],
+   "keywords_en": [
+    "plant",
+    "cat",
+    "hairball"
+   ],
+   "photo": {
+    "file": "assets/img/foods/cat_grass.webp",
+    "title": "Dew on cat grass (3844878394).jpg",
+    "license": "CC BY 2.0",
+    "artist": "Angelo DeSantis from Berkeley, US",
+    "page": "https://commons.wikimedia.org/wiki/File%3ADew_on_cat_grass_%283844878394%29.jpg"
+   }
   },
   {
    "id": "burdock",
@@ -7887,14 +12515,22 @@ window.MEOK_DATA = {
     "verdict": "푹 익혀서 잘게 소량.",
     "why": "식이섬유가 많고 독성은 없어요. 생것은 질겨 소화가 어렵고 목에 걸릴 수 있습니다.",
     "tip": "껍질을 벗기고 푹 익혀 잘게 잘라 소량 주세요. 우엉조림은 간장과 물엿 때문에 금지예요.",
-    "symptoms": "과다 섭취 시 가스와 묽은 변."
+    "symptoms": "과다 섭취 시 가스와 묽은 변.",
+    "verdict_en": "Cooked until soft, chopped small, in small amounts.",
+    "why_en": "Burdock is high in fiber and not toxic. Raw burdock is tough and hard to digest and can lodge in the throat.",
+    "tip_en": "Peel, cook until soft, chop small, and give a little. Braised burdock is off-limits because of the soy sauce and syrup.",
+    "symptoms_en": "Gas and loose stools if eaten in excess."
    },
    "cat": {
     "level": "safe",
     "verdict": "푹 익혀서 잘게 소량.",
     "why": "식이섬유가 많고 독성은 없어요. 생것은 질겨 소화가 어렵고 목에 걸릴 수 있습니다.",
     "tip": "껍질을 벗기고 푹 익혀 잘게 잘라 소량 주세요. 우엉조림은 간장과 물엿 때문에 금지예요.",
-    "symptoms": "과다 섭취 시 가스와 묽은 변."
+    "symptoms": "과다 섭취 시 가스와 묽은 변.",
+    "verdict_en": "Cooked until soft, chopped small, in small amounts.",
+    "why_en": "Burdock is high in fiber and not toxic. Raw burdock is tough and hard to digest and can lodge in the throat.",
+    "tip_en": "Peel, cook until soft, chop small, and give a little. Braised burdock is off-limits because of the soy sauce and syrup.",
+    "symptoms_en": "Gas and loose stools if eaten in excess."
    },
    "sources": [
     {
@@ -7903,7 +12539,8 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     },
     {
      "key": "aspca_plants",
@@ -7911,9 +12548,29 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants",
-     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내"
+     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내",
+     "note_en": "Notes that any plant-based food can cause vomiting and stomach upset"
     }
-   ]
+   ],
+   "name_en": "Burdock Root",
+   "aliases_en": [
+    "burdock",
+    "burdock root",
+    "gobo",
+    "uong"
+   ],
+   "keywords_en": [
+    "vegetable",
+    "root",
+    "fiber"
+   ],
+   "photo": {
+    "file": "assets/img/foods/burdock.webp",
+    "title": "Burdock root.jpg",
+    "license": "CC BY-SA 2.0 kr",
+    "artist": "국립국어원",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABurdock_root.jpg"
+   }
   },
   {
    "id": "lotus_root",
@@ -7933,14 +12590,22 @@ window.MEOK_DATA = {
     "verdict": "익혀서 잘게 소량.",
     "why": "비타민C와 식이섬유가 있고 독성은 없어요. 생연근은 소화가 어려워요.",
     "tip": "껍질을 벗기고 푹 익혀 잘게 썰어 주세요. 연근칩은 기름과 소금이 많아 금지예요.",
-    "symptoms": "가스, 복부 팽만."
+    "symptoms": "가스, 복부 팽만.",
+    "verdict_en": "Cooked and chopped small, in small amounts.",
+    "why_en": "Lotus root provides vitamin C and fiber and is not toxic. Raw lotus root is hard to digest.",
+    "tip_en": "Peel, cook until soft, and slice small. Lotus root chips are off-limits because of the oil and salt.",
+    "symptoms_en": "Gas, bloating."
    },
    "cat": {
     "level": "safe",
     "verdict": "익혀서 잘게 소량.",
     "why": "비타민C와 식이섬유가 있고 독성은 없어요. 생연근은 소화가 어려워요.",
     "tip": "껍질을 벗기고 푹 익혀 잘게 썰어 주세요. 연근칩은 기름과 소금이 많아 금지예요.",
-    "symptoms": "가스, 복부 팽만."
+    "symptoms": "가스, 복부 팽만.",
+    "verdict_en": "Cooked and chopped small, in small amounts.",
+    "why_en": "Lotus root provides vitamin C and fiber and is not toxic. Raw lotus root is hard to digest.",
+    "tip_en": "Peel, cook until soft, and slice small. Lotus root chips are off-limits because of the oil and salt.",
+    "symptoms_en": "Gas, bloating."
    },
    "sources": [
     {
@@ -7949,7 +12614,8 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     },
     {
      "key": "aspca_plants",
@@ -7957,9 +12623,27 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants",
-     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내"
+     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내",
+     "note_en": "Notes that any plant-based food can cause vomiting and stomach upset"
     }
-   ]
+   ],
+   "name_en": "Lotus Root",
+   "aliases_en": [
+    "lotus root",
+    "renkon",
+    "yeongeun"
+   ],
+   "keywords_en": [
+    "vegetable",
+    "root"
+   ],
+   "photo": {
+    "file": "assets/img/foods/lotus_root.webp",
+    "title": "Lotus roots (20240716).jpg",
+    "license": "CC0",
+    "artist": "Fumikas Sagisavas",
+    "page": "https://commons.wikimedia.org/wiki/File%3ALotus_roots_%2820240716%29.jpg"
+   }
   },
   {
    "id": "bellflower_root",
@@ -7979,14 +12663,22 @@ window.MEOK_DATA = {
     "verdict": "생즙은 주지 마세요.",
     "why": "도라지의 사포닌이 위 점막을 자극해 구토와 설사를 일으킬 수 있어요. 생즙과 도라지차는 특히 자극이 강합니다.",
     "tip": "데쳐서 쓴맛을 우려내고 잘게 찢어 아주 소량만 주세요.",
-    "symptoms": "구토, 설사, 복통."
+    "symptoms": "구토, 설사, 복통.",
+    "verdict_en": "Do not give raw juice.",
+    "why_en": "Saponins in bellflower root irritate the stomach lining and can cause vomiting and diarrhea. Raw juice and bellflower tea are especially irritating.",
+    "tip_en": "Blanch to remove the bitterness, tear small, and give only a tiny amount.",
+    "symptoms_en": "Vomiting, diarrhea, abdominal pain."
    },
    "cat": {
     "level": "caution",
     "verdict": "생즙은 주지 마세요.",
     "why": "도라지의 사포닌이 위 점막을 자극해 구토와 설사를 일으킬 수 있어요. 생즙과 도라지차는 특히 자극이 강합니다.",
     "tip": "데쳐서 쓴맛을 우려내고 잘게 찢어 아주 소량만 주세요.",
-    "symptoms": "구토, 설사, 복통."
+    "symptoms": "구토, 설사, 복통.",
+    "verdict_en": "Do not give raw juice.",
+    "why_en": "Saponins in bellflower root irritate the stomach lining and can cause vomiting and diarrhea. Raw juice and bellflower tea are especially irritating.",
+    "tip_en": "Blanch to remove the bitterness, tear small, and give only a tiny amount.",
+    "symptoms_en": "Vomiting, diarrhea, abdominal pain."
    },
    "sources": [
     {
@@ -7995,7 +12687,8 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     },
     {
      "key": "aspca_plants",
@@ -8003,9 +12696,29 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants",
-     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내"
+     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내",
+     "note_en": "Notes that any plant-based food can cause vomiting and stomach upset"
     }
-   ]
+   ],
+   "name_en": "Bellflower Root (Doraji)",
+   "aliases_en": [
+    "bellflower root",
+    "doraji",
+    "platycodon",
+    "balloon flower root"
+   ],
+   "keywords_en": [
+    "vegetable",
+    "root",
+    "saponin"
+   ],
+   "photo": {
+    "file": "assets/img/foods/bellflower_root.webp",
+    "title": "Doraji.jpg",
+    "license": "CC0",
+    "artist": "ally j",
+    "page": "https://commons.wikimedia.org/wiki/File%3ADoraji.jpg"
+   }
   },
   {
    "id": "taro",
@@ -8025,14 +12738,22 @@ window.MEOK_DATA = {
     "verdict": "반드시 익혀서만 주세요.",
     "why": "생토란의 칼슘 옥살산 결정이 입과 목을 찌르듯 자극해요. 익히면 대부분 사라집니다.",
     "tip": "껍질을 벗기고 푹 익혀 잘게 으깨 소량 주세요. 토란국은 양념과 염분 때문에 금지예요.",
-    "symptoms": "입·목 따끔거림, 침 흘림, 구토."
+    "symptoms": "입·목 따끔거림, 침 흘림, 구토.",
+    "verdict_en": "Always cooked, never raw.",
+    "why_en": "Calcium oxalate crystals in raw taro sting the mouth and throat. Cooking removes most of them.",
+    "tip_en": "Peel, cook until soft, mash, and give a small amount. Taro soup is off-limits because of the seasoning and salt.",
+    "symptoms_en": "Tingling mouth and throat, drooling, vomiting."
    },
    "cat": {
     "level": "caution",
     "verdict": "반드시 익혀서만 주세요.",
     "why": "생토란의 칼슘 옥살산 결정이 입과 목을 찌르듯 자극해요. 익히면 대부분 사라집니다.",
     "tip": "껍질을 벗기고 푹 익혀 잘게 으깨 소량 주세요. 토란국은 양념과 염분 때문에 금지예요.",
-    "symptoms": "입·목 따끔거림, 침 흘림, 구토."
+    "symptoms": "입·목 따끔거림, 침 흘림, 구토.",
+    "verdict_en": "Always cooked, never raw.",
+    "why_en": "Calcium oxalate crystals in raw taro sting the mouth and throat. Cooking removes most of them.",
+    "tip_en": "Peel, cook until soft, mash, and give a small amount. Taro soup is off-limits because of the seasoning and salt.",
+    "symptoms_en": "Tingling mouth and throat, drooling, vomiting."
    },
    "sources": [
     {
@@ -8041,7 +12762,8 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Oxalates (Insoluble)",
      "url": "https://www.petpoisonhelpline.com/poison/insoluble-oxalates/",
-     "note": "불용성 칼슘옥살산이 구강과 위장을 자극한다고 안내"
+     "note": "불용성 칼슘옥살산이 구강과 위장을 자극한다고 안내",
+     "note_en": "Notes that insoluble calcium oxalate irritates the mouth and stomach"
     },
     {
      "key": "aspca_plants",
@@ -8049,9 +12771,27 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants",
-     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내"
+     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내",
+     "note_en": "Notes that any plant-based food can cause vomiting and stomach upset"
     }
-   ]
+   ],
+   "name_en": "Taro",
+   "aliases_en": [
+    "taro",
+    "taro root",
+    "toran"
+   ],
+   "keywords_en": [
+    "vegetable",
+    "oxalate"
+   ],
+   "photo": {
+    "file": "assets/img/foods/taro.webp",
+    "title": "Taro corms 2.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "",
+    "page": "https://commons.wikimedia.org/wiki/File%3ATaro_corms_2.jpg"
+   }
   },
   {
    "id": "ginger",
@@ -8071,14 +12811,22 @@ window.MEOK_DATA = {
     "verdict": "아주 소량만, 생강차는 금지.",
     "why": "진저롤이 위 점막을 자극해 속쓰림과 구토를 일으킬 수 있어요. 대량 섭취는 혈액 응고에도 영향을 줍니다.",
     "tip": "생강가루를 손끝만큼 음식에 묻힌 정도만. 생강차나 생강즙은 주지 마세요.",
-    "symptoms": "속쓰림, 구토, 복통."
+    "symptoms": "속쓰림, 구토, 복통.",
+    "verdict_en": "Only a tiny amount, and no ginger tea.",
+    "why_en": "Gingerol irritates the stomach lining and can cause heartburn and vomiting. Large amounts also affect blood clotting.",
+    "tip_en": "At most a fingertip of ginger powder on food. Do not give ginger tea or ginger juice.",
+    "symptoms_en": "Heartburn, vomiting, abdominal pain."
    },
    "cat": {
     "level": "caution",
     "verdict": "아주 소량만, 생강차는 금지.",
     "why": "진저롤이 위 점막을 자극해 속쓰림과 구토를 일으킬 수 있어요. 대량 섭취는 혈액 응고에도 영향을 줍니다.",
     "tip": "생강가루를 손끝만큼 음식에 묻힌 정도만. 생강차나 생강즙은 주지 마세요.",
-    "symptoms": "속쓰림, 구토, 복통."
+    "symptoms": "속쓰림, 구토, 복통.",
+    "verdict_en": "Only a tiny amount, and no ginger tea.",
+    "why_en": "Gingerol irritates the stomach lining and can cause heartburn and vomiting. Large amounts also affect blood clotting.",
+    "tip_en": "At most a fingertip of ginger powder on food. Do not give ginger tea or ginger juice.",
+    "symptoms_en": "Heartburn, vomiting, abdominal pain."
    },
    "sources": [
     {
@@ -8087,7 +12835,8 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     },
     {
      "key": "aspca_plants",
@@ -8095,9 +12844,27 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants",
-     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내"
+     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내",
+     "note_en": "Notes that any plant-based food can cause vomiting and stomach upset"
     }
-   ]
+   ],
+   "name_en": "Ginger",
+   "aliases_en": [
+    "ginger",
+    "ginger root",
+    "ginger powder"
+   ],
+   "keywords_en": [
+    "spice",
+    "gingerol"
+   ],
+   "photo": {
+    "file": "assets/img/foods/ginger.webp",
+    "title": "Ginger rhizome.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Mk2010",
+    "page": "https://commons.wikimedia.org/wiki/File%3AGinger_rhizome.jpg"
+   }
   },
   {
    "id": "garland_chrysanthemum",
@@ -8116,14 +12883,22 @@ window.MEOK_DATA = {
     "verdict": "씻어서 한두 장만.",
     "why": "독성은 없지만 향이 강해 위장을 자극할 수 있어요.",
     "tip": "잘 씻어 잘게 찢어 소량만 주세요. 나물 양념은 금지예요.",
-    "symptoms": "묽은 변, 복부 불편."
+    "symptoms": "묽은 변, 복부 불편.",
+    "verdict_en": "Washed, one or two leaves.",
+    "why_en": "It is not toxic, but its strong aroma can irritate the stomach.",
+    "tip_en": "Wash well, tear small, and give only a little. Seasoned side-dish dressing is off-limits.",
+    "symptoms_en": "Loose stools, abdominal discomfort."
    },
    "cat": {
     "level": "safe",
     "verdict": "씻어서 한두 장만.",
     "why": "독성은 없지만 향이 강해 위장을 자극할 수 있어요.",
     "tip": "잘 씻어 잘게 찢어 소량만 주세요. 나물 양념은 금지예요.",
-    "symptoms": "묽은 변, 복부 불편."
+    "symptoms": "묽은 변, 복부 불편.",
+    "verdict_en": "Washed, one or two leaves.",
+    "why_en": "It is not toxic, but its strong aroma can irritate the stomach.",
+    "tip_en": "Wash well, tear small, and give only a little. Seasoned side-dish dressing is off-limits.",
+    "symptoms_en": "Loose stools, abdominal discomfort."
    },
    "sources": [
     {
@@ -8132,7 +12907,8 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     },
     {
      "key": "aspca_plants",
@@ -8140,9 +12916,27 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants",
-     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내"
+     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내",
+     "note_en": "Notes that any plant-based food can cause vomiting and stomach upset"
     }
-   ]
+   ],
+   "name_en": "Garland Chrysanthemum (Ssukgat)",
+   "aliases_en": [
+    "garland chrysanthemum",
+    "ssukgat",
+    "crown daisy"
+   ],
+   "keywords_en": [
+    "vegetable",
+    "leafy green"
+   ],
+   "photo": {
+    "file": "assets/img/foods/garland_chrysanthemum.webp",
+    "title": "Edible chrysanthemum leaves.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Susan Slater",
+    "page": "https://commons.wikimedia.org/wiki/File%3AEdible_chrysanthemum_leaves.jpg"
+   }
   },
   {
    "id": "bok_choy",
@@ -8161,14 +12955,22 @@ window.MEOK_DATA = {
     "verdict": "익혀서 소량.",
     "why": "수분과 섬유질이 많고 독성은 없어요.",
     "tip": "잘 씻어 살짝 데쳐 잘게 잘라 주세요.",
-    "symptoms": "가스, 묽은 변."
+    "symptoms": "가스, 묽은 변.",
+    "verdict_en": "Cooked, in small amounts.",
+    "why_en": "Bok choy is rich in water and fiber and is not toxic.",
+    "tip_en": "Wash, blanch briefly, and chop small.",
+    "symptoms_en": "Gas, loose stools."
    },
    "cat": {
     "level": "safe",
     "verdict": "익혀서 소량.",
     "why": "수분과 섬유질이 많고 독성은 없어요.",
     "tip": "잘 씻어 살짝 데쳐 잘게 잘라 주세요.",
-    "symptoms": "가스, 묽은 변."
+    "symptoms": "가스, 묽은 변.",
+    "verdict_en": "Cooked, in small amounts.",
+    "why_en": "Bok choy is rich in water and fiber and is not toxic.",
+    "tip_en": "Wash, blanch briefly, and chop small.",
+    "symptoms_en": "Gas, loose stools."
    },
    "sources": [
     {
@@ -8177,7 +12979,8 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     },
     {
      "key": "aspca_plants",
@@ -8185,9 +12988,28 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants",
-     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내"
+     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내",
+     "note_en": "Notes that any plant-based food can cause vomiting and stomach upset"
     }
-   ]
+   ],
+   "name_en": "Bok Choy",
+   "aliases_en": [
+    "bok choy",
+    "pak choi",
+    "pak choy",
+    "cheonggyeongchae"
+   ],
+   "keywords_en": [
+    "vegetable",
+    "leafy green"
+   ],
+   "photo": {
+    "file": "assets/img/foods/bok_choy.webp",
+    "title": "Pak Choi (Brassica rapa subsp. chinensis) Kohlfliegen-Schaden-2-Josef Schlaghecken.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Schlaghecken Josef",
+    "page": "https://commons.wikimedia.org/wiki/File%3APak_Choi_%28Brassica_rapa_subsp._chinensis%29_Kohlfliegen-Schaden-2-Josef_Schlaghecken.jpg"
+   }
   },
   {
    "id": "beet",
@@ -8207,14 +13029,22 @@ window.MEOK_DATA = {
     "verdict": "익혀서 소량만.",
     "why": "독성은 없고 엽산과 섬유질이 많아요. 색소 때문에 소변이나 변이 붉게 보일 수 있습니다.",
     "tip": "껍질을 벗기고 푹 익혀 잘게 잘라 조금만 주세요. 비트즙은 당분이 높아요.",
-    "symptoms": "소변·변 색 변화(정상), 과다 시 묽은 변."
+    "symptoms": "소변·변 색 변화(정상), 과다 시 묽은 변.",
+    "verdict_en": "Cooked, in small amounts.",
+    "why_en": "Beet is not toxic and is rich in folate and fiber. Its pigment can make urine or stool look red.",
+    "tip_en": "Peel, cook until soft, chop small, and give a little. Beet juice is high in sugar.",
+    "symptoms_en": "Red urine or stool (normal), loose stools if too much."
    },
    "cat": {
     "level": "safe",
     "verdict": "익혀서 소량만.",
     "why": "독성은 없고 엽산과 섬유질이 많아요. 색소 때문에 소변이나 변이 붉게 보일 수 있습니다.",
     "tip": "껍질을 벗기고 푹 익혀 잘게 잘라 조금만 주세요. 비트즙은 당분이 높아요.",
-    "symptoms": "소변·변 색 변화(정상), 과다 시 묽은 변."
+    "symptoms": "소변·변 색 변화(정상), 과다 시 묽은 변.",
+    "verdict_en": "Cooked, in small amounts.",
+    "why_en": "Beet is not toxic and is rich in folate and fiber. Its pigment can make urine or stool look red.",
+    "tip_en": "Peel, cook until soft, chop small, and give a little. Beet juice is high in sugar.",
+    "symptoms_en": "Red urine or stool (normal), loose stools if too much."
    },
    "sources": [
     {
@@ -8223,7 +13053,8 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     },
     {
      "key": "aspca_plants",
@@ -8231,9 +13062,27 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants",
-     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내"
+     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내",
+     "note_en": "Notes that any plant-based food can cause vomiting and stomach upset"
     }
-   ]
+   ],
+   "name_en": "Beet",
+   "aliases_en": [
+    "beet",
+    "beetroot",
+    "red beet"
+   ],
+   "keywords_en": [
+    "vegetable",
+    "root"
+   ],
+   "photo": {
+    "file": "assets/img/foods/beet.webp",
+    "title": "Beetroots in a basket.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "W.carter",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABeetroots_in_a_basket.jpg"
+   }
   },
   {
    "id": "bracken",
@@ -8253,14 +13102,22 @@ window.MEOK_DATA = {
     "verdict": "데쳐서 우려낸 것만 소량.",
     "why": "생고사리에는 아퀼린과 타니아실산이 있어 구토와 복통을 일으켜요. 충분히 삶아 물에 우려야 합니다.",
     "tip": "삶아서 물에 하룻밤 우린 뒤 잘게 잘라 소량만 주세요. 나물 양념은 금지예요.",
-    "symptoms": "구토, 복통, 설사."
+    "symptoms": "구토, 복통, 설사.",
+    "verdict_en": "Only blanched and soaked, in small amounts.",
+    "why_en": "Raw bracken contains aquilene and thiaminase, which cause vomiting and abdominal pain. It must be boiled and soaked well.",
+    "tip_en": "Boil, soak overnight in water, chop small, and give a little. Seasoned side-dish dressing is off-limits.",
+    "symptoms_en": "Vomiting, abdominal pain, diarrhea."
    },
    "cat": {
     "level": "caution",
     "verdict": "데쳐서 우려낸 것만 소량.",
     "why": "생고사리에는 아퀼린과 타니아실산이 있어 구토와 복통을 일으켜요. 충분히 삶아 물에 우려야 합니다.",
     "tip": "삶아서 물에 하룻밤 우린 뒤 잘게 잘라 소량만 주세요. 나물 양념은 금지예요.",
-    "symptoms": "구토, 복통, 설사."
+    "symptoms": "구토, 복통, 설사.",
+    "verdict_en": "Only blanched and soaked, in small amounts.",
+    "why_en": "Raw bracken contains aquilene and thiaminase, which cause vomiting and abdominal pain. It must be boiled and soaked well.",
+    "tip_en": "Boil, soak overnight in water, chop small, and give a little. Seasoned side-dish dressing is off-limits.",
+    "symptoms_en": "Vomiting, abdominal pain, diarrhea."
    },
    "sources": [
     {
@@ -8269,7 +13126,8 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Bracken Fern and Other Fern Poisoning in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/bracken-fern-and-other-fern-poisoning/bracken-fern-and-other-fern-poisoning-in-animals",
-     "note": "고사리(브래큰) 중독은 신경과 골수를 손상시킨다고 정리"
+     "note": "고사리(브래큰) 중독은 신경과 골수를 손상시킨다고 정리",
+     "note_en": "Notes that bracken poisoning damages the nerves and bone marrow"
     },
     {
      "key": "aspca_plants",
@@ -8277,9 +13135,28 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants",
-     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내"
+     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내",
+     "note_en": "Notes that any plant-based food can cause vomiting and stomach upset"
     }
-   ]
+   ],
+   "name_en": "Bracken Fern (Gosari)",
+   "aliases_en": [
+    "bracken",
+    "fern",
+    "gosari",
+    "fiddlehead"
+   ],
+   "keywords_en": [
+    "vegetable",
+    "fern"
+   ],
+   "photo": {
+    "file": "assets/img/foods/bracken.webp",
+    "title": "Fiddlehead Fern (curled-up young bracken fern) - geograph.org.uk - 6504729.jpg",
+    "license": "CC BY-SA 2.0",
+    "artist": "Sloop John B",
+    "page": "https://commons.wikimedia.org/wiki/File%3AFiddlehead_Fern_%28curled-up_young_bracken_fern%29_-_geograph.org.uk_-_6504729.jpg"
+   }
   },
   {
    "id": "vinegar",
@@ -8299,14 +13176,22 @@ window.MEOK_DATA = {
     "verdict": "그대로 먹이지 마세요.",
     "why": "강한 산이 입과 식도, 위를 자극해요. 음식에 조금 묻은 정도는 괜찮습니다.",
     "tip": "식초를 물에 타서 먹이지 마세요. 초밥과 초절임도 양념을 확인하세요.",
-    "symptoms": "침 흘림, 구토, 복통."
+    "symptoms": "침 흘림, 구토, 복통.",
+    "verdict_en": "Do not feed it straight.",
+    "why_en": "Strong acid irritates the mouth, esophagus, and stomach. A little on food is fine.",
+    "tip_en": "Do not mix vinegar into drinking water. Check the seasoning on sushi and pickles.",
+    "symptoms_en": "Drooling, vomiting, abdominal pain."
    },
    "cat": {
     "level": "caution",
     "verdict": "그대로 먹이지 마세요.",
     "why": "강한 산이 입과 식도, 위를 자극해요. 음식에 조금 묻은 정도는 괜찮습니다.",
     "tip": "식초를 물에 타서 먹이지 마세요. 초밥과 초절임도 양념을 확인하세요.",
-    "symptoms": "침 흘림, 구토, 복통."
+    "symptoms": "침 흘림, 구토, 복통.",
+    "verdict_en": "Do not feed it straight.",
+    "why_en": "Strong acid irritates the mouth, esophagus, and stomach. A little on food is fine.",
+    "tip_en": "Do not mix vinegar into drinking water. Check the seasoning on sushi and pickles.",
+    "symptoms_en": "Drooling, vomiting, abdominal pain."
    },
    "sources": [
     {
@@ -8315,7 +13200,8 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     },
     {
      "key": "aspca_foods",
@@ -8323,9 +13209,27 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "사람 음식의 산과 양념이 자극을 줄 수 있다고 안내"
+     "note": "사람 음식의 산과 양념이 자극을 줄 수 있다고 안내",
+     "note_en": "Notes that acids and seasoning in human food can be irritating"
     }
-   ]
+   ],
+   "name_en": "Vinegar",
+   "aliases_en": [
+    "vinegar",
+    "rice vinegar",
+    "apple cider vinegar"
+   ],
+   "keywords_en": [
+    "acid",
+    "condiment"
+   ],
+   "photo": {
+    "file": "assets/img/foods/vinegar.webp",
+    "title": "Synthetic vinegar bottles.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Sgroey",
+    "page": "https://commons.wikimedia.org/wiki/File%3ASynthetic_vinegar_bottles.jpg"
+   }
   },
   {
    "id": "pepper",
@@ -8345,14 +13249,22 @@ window.MEOK_DATA = {
     "verdict": "아주 소량만.",
     "why": "피페린이 위를 자극하고, 코에 들어가면 재채기와 호흡 불편을 일으켜요.",
     "tip": "음식에 아주 조금 묻은 정도만. 후추를 뿌린 음식은 씻어서 주세요.",
-    "symptoms": "재채기, 구토, 복부 불편."
+    "symptoms": "재채기, 구토, 복부 불편.",
+    "verdict_en": "Only a tiny amount.",
+    "why_en": "Piperine irritates the stomach, and if it gets in the nose it causes sneezing and breathing discomfort.",
+    "tip_en": "Only a trace on food. Rinse food that has been sprinkled with pepper.",
+    "symptoms_en": "Sneezing, vomiting, abdominal discomfort."
    },
    "cat": {
     "level": "caution",
     "verdict": "아주 소량만.",
     "why": "피페린이 위를 자극하고, 코에 들어가면 재채기와 호흡 불편을 일으켜요.",
     "tip": "음식에 아주 조금 묻은 정도만. 후추를 뿌린 음식은 씻어서 주세요.",
-    "symptoms": "재채기, 구토, 복부 불편."
+    "symptoms": "재채기, 구토, 복부 불편.",
+    "verdict_en": "Only a tiny amount.",
+    "why_en": "Piperine irritates the stomach, and if it gets in the nose it causes sneezing and breathing discomfort.",
+    "tip_en": "Only a trace on food. Rinse food that has been sprinkled with pepper.",
+    "symptoms_en": "Sneezing, vomiting, abdominal discomfort."
    },
    "sources": [
     {
@@ -8361,7 +13273,8 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     },
     {
      "key": "aspca_plants",
@@ -8369,9 +13282,27 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants",
-     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내"
+     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내",
+     "note_en": "Notes that any plant-based food can cause vomiting and stomach upset"
     }
-   ]
+   ],
+   "name_en": "Black Pepper",
+   "aliases_en": [
+    "pepper",
+    "black pepper",
+    "peppercorn"
+   ],
+   "keywords_en": [
+    "spice",
+    "piperine"
+   ],
+   "photo": {
+    "file": "assets/img/foods/pepper.webp",
+    "title": "Black peppercorns gn.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Gnangcomapp",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABlack_peppercorns_gn.jpg"
+   }
   },
   {
    "id": "cinnamon",
@@ -8392,14 +13323,22 @@ window.MEOK_DATA = {
     "verdict": "고양이에게는 특히 조심하세요.",
     "why": "계피의 쿠마린과 정유 성분이 간을 손상시킬 수 있어요. 고양이는 간 대사 능력이 낮아 더 민감합니다.",
     "tip": "계피가 든 빵과 음료를 주지 마세요. 고양이 집에서는 계피 향초도 피하세요.",
-    "symptoms": "구토, 설사, 간 손상(장기 섭취)."
+    "symptoms": "구토, 설사, 간 손상(장기 섭취).",
+    "verdict_en": "Take extra care with cats.",
+    "why_en": "Coumarin and essential oils in cinnamon can damage the liver. Cats have lower liver metabolism and are more sensitive.",
+    "tip_en": "Do not give bread or drinks containing cinnamon. In a home with cats, avoid cinnamon candles too.",
+    "symptoms_en": "Vomiting, diarrhea, liver damage (with long-term intake)."
    },
    "cat": {
     "level": "caution",
     "verdict": "고양이에게는 특히 조심하세요.",
     "why": "계피의 쿠마린과 정유 성분이 간을 손상시킬 수 있어요. 고양이는 간 대사 능력이 낮아 더 민감합니다.",
     "tip": "계피가 든 빵과 음료를 주지 마세요. 고양이 집에서는 계피 향초도 피하세요.",
-    "symptoms": "구토, 설사, 간 손상(장기 섭취)."
+    "symptoms": "구토, 설사, 간 손상(장기 섭취).",
+    "verdict_en": "Take extra care with cats.",
+    "why_en": "Coumarin and essential oils in cinnamon can damage the liver. Cats have lower liver metabolism and are more sensitive.",
+    "tip_en": "Do not give bread or drinks containing cinnamon. In a home with cats, avoid cinnamon candles too.",
+    "symptoms_en": "Vomiting, diarrhea, liver damage (with long-term intake)."
    },
    "sources": [
     {
@@ -8408,7 +13347,8 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     },
     {
      "key": "aspca_plants",
@@ -8416,9 +13356,27 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants",
-     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내"
+     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내",
+     "note_en": "Notes that any plant-based food can cause vomiting and stomach upset"
     }
-   ]
+   ],
+   "name_en": "Cinnamon",
+   "aliases_en": [
+    "cinnamon",
+    "cinnamon powder",
+    "cinnamon stick"
+   ],
+   "keywords_en": [
+    "spice",
+    "coumarin"
+   ],
+   "photo": {
+    "file": "assets/img/foods/cinnamon.webp",
+    "title": "CinnamonQuills.JPG",
+    "license": "CC BY-SA 3.0",
+    "artist": "Jonathunder",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACinnamonQuills.JPG"
+   }
   },
   {
    "id": "apricot",
@@ -8438,14 +13396,22 @@ window.MEOK_DATA = {
     "verdict": "씨를 빼고 과육만 소량.",
     "why": "살구씨에는 청산화합물이 들어 있어 씹어 먹으면 위험해요. 말린 살구는 당분이 높습니다.",
     "tip": "씨와 껍질을 제거하고 잘 익은 과육만 1조각 주세요.",
-    "symptoms": "씨를 먹으면 구토, 호흡 곤란. 과육 과다 시 설사."
+    "symptoms": "씨를 먹으면 구토, 호흡 곤란. 과육 과다 시 설사.",
+    "verdict_en": "A little flesh, with the pit removed.",
+    "why_en": "Apricot pits contain cyanogenic compounds that are dangerous if chewed. Dried apricots are high in sugar.",
+    "tip_en": "Remove the pit and skin and give one piece of ripe flesh.",
+    "symptoms_en": "Vomiting and breathing difficulty if the pit is eaten. Diarrhea if too much flesh."
    },
    "cat": {
     "level": "caution",
     "verdict": "씨를 빼고 과육만 소량.",
     "why": "살구씨에는 청산화합물이 들어 있어 씹어 먹으면 위험해요. 말린 살구는 당분이 높습니다.",
     "tip": "씨와 껍질을 제거하고 잘 익은 과육만 1조각 주세요.",
-    "symptoms": "씨를 먹으면 구토, 호흡 곤란. 과육 과다 시 설사."
+    "symptoms": "씨를 먹으면 구토, 호흡 곤란. 과육 과다 시 설사.",
+    "verdict_en": "A little flesh, with the pit removed.",
+    "why_en": "Apricot pits contain cyanogenic compounds that are dangerous if chewed. Dried apricots are high in sugar.",
+    "tip_en": "Remove the pit and skin and give one piece of ripe flesh.",
+    "symptoms_en": "Vomiting and breathing difficulty if the pit is eaten. Diarrhea if too much flesh."
    },
    "sources": [
     {
@@ -8454,7 +13420,8 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Apricot",
      "url": "https://www.petpoisonhelpline.com/poison/apricot/",
-     "note": "살구 씨앗·잎에 시안화합물이 있고 씨앗 다량 섭취는 위험하다고 안내"
+     "note": "살구 씨앗·잎에 시안화합물이 있고 씨앗 다량 섭취는 위험하다고 안내",
+     "note_en": "Notes that apricot pits and leaves contain cyanogenic compounds and many pits are dangerous"
     },
     {
      "key": "wsava",
@@ -8462,9 +13429,28 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Apricot",
+   "aliases_en": [
+    "apricot",
+    "apricots",
+    "dried apricot"
+   ],
+   "keywords_en": [
+    "fruit",
+    "pit",
+    "stone fruit"
+   ],
+   "photo": {
+    "file": "assets/img/foods/apricot.webp",
+    "title": "Apricot whole444.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Benjamint444",
+    "page": "https://commons.wikimedia.org/wiki/File%3AApricot_whole444.jpg"
+   }
   },
   {
    "id": "maesil",
@@ -8486,14 +13472,22 @@ window.MEOK_DATA = {
     "verdict": "생과와 매실청은 절대 금지예요.",
     "why": "덜 익은 매실과 씨에 청산배당체가 들어 있어 구토와 호흡 곤란을 일으켜요. 매실청 원액도 농축된 당과 성분이 위험합니다.",
     "tip": "매실을 손이 닿지 않게 하세요. 매실청은 사람용으로만 보관하세요.",
-    "symptoms": "구토, 복통, 호흡 곤란, 경련."
+    "symptoms": "구토, 복통, 호흡 곤란, 경련.",
+    "verdict_en": "Raw fruit and maesil syrup are absolutely off-limits.",
+    "why_en": "Unripe maesil and its pit contain cyanogenic glycosides that cause vomiting and breathing difficulty. Concentrated maesil syrup is also dangerous because of the sugar and compounds.",
+    "tip_en": "Keep maesil out of reach. Store maesil syrup for human use only.",
+    "symptoms_en": "Vomiting, abdominal pain, breathing difficulty, seizures."
    },
    "cat": {
     "level": "danger",
     "verdict": "생과와 매실청은 절대 금지예요.",
     "why": "덜 익은 매실과 씨에 청산배당체가 들어 있어 구토와 호흡 곤란을 일으켜요. 매실청 원액도 농축된 당과 성분이 위험합니다.",
     "tip": "매실을 손이 닿지 않게 하세요. 매실청은 사람용으로만 보관하세요.",
-    "symptoms": "구토, 복통, 호흡 곤란, 경련."
+    "symptoms": "구토, 복통, 호흡 곤란, 경련.",
+    "verdict_en": "Raw fruit and maesil syrup are absolutely off-limits.",
+    "why_en": "Unripe maesil and its pit contain cyanogenic glycosides that cause vomiting and breathing difficulty. Concentrated maesil syrup is also dangerous because of the sugar and compounds.",
+    "tip_en": "Keep maesil out of reach. Store maesil syrup for human use only.",
+    "symptoms_en": "Vomiting, abdominal pain, breathing difficulty, seizures."
    },
    "sources": [
     {
@@ -8502,7 +13496,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Plum · Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/plum",
-     "note": "Prunus속 과일의 씨와 잎에 시안화합물이 있다고 분류"
+     "note": "Prunus속 과일의 씨와 잎에 시안화합물이 있다고 분류",
+     "note_en": "Classifies the pits and leaves of Prunus fruit as containing cyanogenic compounds"
     },
     {
      "key": "pph_apricot",
@@ -8510,9 +13505,29 @@ window.MEOK_DATA = {
      "orgFull": "Pet Poison Helpline",
      "title": "Apricot",
      "url": "https://www.petpoisonhelpline.com/poison/apricot/",
-     "note": "씨앗류의 시안화물 위험을 안내"
+     "note": "씨앗류의 시안화물 위험을 안내",
+     "note_en": "Notes the cyanide risk of fruit pits and seeds"
     }
-   ]
+   ],
+   "name_en": "Green Plum (Maesil)",
+   "aliases_en": [
+    "maesil",
+    "green plum",
+    "japanese apricot",
+    "ume"
+   ],
+   "keywords_en": [
+    "fruit",
+    "cyanide",
+    "unripe"
+   ],
+   "photo": {
+    "file": "assets/img/foods/maesil.webp",
+    "title": "Prunus mume f. pleiocarpa (fruit).jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Neux-Neux",
+    "page": "https://commons.wikimedia.org/wiki/File%3APrunus_mume_f._pleiocarpa_%28fruit%29.jpg"
+   }
   },
   {
    "id": "yuja",
@@ -8532,14 +13547,22 @@ window.MEOK_DATA = {
     "verdict": "과육도 아주 소량만.",
     "why": "시트러스 정유와 강한 산이 위장과 피부를 자극해요. 유자차와 유자청은 당분이 매우 높습니다.",
     "tip": "껍질을 제거한 과육을 아주 조금만. 유자차는 주지 마세요.",
-    "symptoms": "구토, 설사, 입 주변 자극."
+    "symptoms": "구토, 설사, 입 주변 자극.",
+    "verdict_en": "Even the flesh only in very small amounts.",
+    "why_en": "Citrus essential oils and strong acid irritate the stomach and skin. Yuja tea and yuja marmalade are extremely high in sugar.",
+    "tip_en": "A tiny amount of peeled flesh. Do not give yuja tea.",
+    "symptoms_en": "Vomiting, diarrhea, irritation around the mouth."
    },
    "cat": {
     "level": "caution",
     "verdict": "과육도 아주 소량만.",
     "why": "시트러스 정유와 강한 산이 위장과 피부를 자극해요. 유자차와 유자청은 당분이 매우 높습니다.",
     "tip": "껍질을 제거한 과육을 아주 조금만. 유자차는 주지 마세요.",
-    "symptoms": "구토, 설사, 입 주변 자극."
+    "symptoms": "구토, 설사, 입 주변 자극.",
+    "verdict_en": "Even the flesh only in very small amounts.",
+    "why_en": "Citrus essential oils and strong acid irritate the stomach and skin. Yuja tea and yuja marmalade are extremely high in sugar.",
+    "tip_en": "A tiny amount of peeled flesh. Do not give yuja tea.",
+    "symptoms_en": "Vomiting, diarrhea, irritation around the mouth."
    },
    "sources": [
     {
@@ -8548,7 +13571,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "감귤류의 산과 정유가 자극을 줄 수 있다고 안내"
+     "note": "감귤류의 산과 정유가 자극을 줄 수 있다고 안내",
+     "note_en": "Notes that citrus acids and essential oils can be irritating"
     },
     {
      "key": "wsava",
@@ -8556,9 +13580,27 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Yuzu (Yuja)",
+   "aliases_en": [
+    "yuja",
+    "yuzu",
+    "citron"
+   ],
+   "keywords_en": [
+    "fruit",
+    "citrus"
+   ],
+   "photo": {
+    "file": "assets/img/foods/yuja.webp",
+    "title": "Basket of Yuzu for sale - Kanagawa - 2025 Dec 23.jpeg",
+    "license": "CC BY 4.0",
+    "artist": "Nesnad",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABasket_of_Yuzu_for_sale_-_Kanagawa_-_2025_Dec_23.jpeg"
+   }
   },
   {
    "id": "grapefruit",
@@ -8578,14 +13620,22 @@ window.MEOK_DATA = {
     "verdict": "과육 1쪽 이하로만.",
     "why": "산성과 정유 성분이 위장을 자극하고, 자몽주스는 당분이 높아요.",
     "tip": "껍질과 씨를 제거하고 1쪽 이하로 주세요. 주스는 금지예요.",
-    "symptoms": "설사, 구토, 복통."
+    "symptoms": "설사, 구토, 복통.",
+    "verdict_en": "One segment at most.",
+    "why_en": "Acidity and essential oils irritate the stomach, and grapefruit juice is high in sugar.",
+    "tip_en": "Remove peel and seeds and give no more than one segment. Juice is off-limits.",
+    "symptoms_en": "Diarrhea, vomiting, abdominal pain."
    },
    "cat": {
     "level": "caution",
     "verdict": "과육 1쪽 이하로만.",
     "why": "산성과 정유 성분이 위장을 자극하고, 자몽주스는 당분이 높아요.",
     "tip": "껍질과 씨를 제거하고 1쪽 이하로 주세요. 주스는 금지예요.",
-    "symptoms": "설사, 구토, 복통."
+    "symptoms": "설사, 구토, 복통.",
+    "verdict_en": "One segment at most.",
+    "why_en": "Acidity and essential oils irritate the stomach, and grapefruit juice is high in sugar.",
+    "tip_en": "Remove peel and seeds and give no more than one segment. Juice is off-limits.",
+    "symptoms_en": "Diarrhea, vomiting, abdominal pain."
    },
    "sources": [
     {
@@ -8594,7 +13644,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "감귤류의 산과 정유가 자극을 줄 수 있다고 안내"
+     "note": "감귤류의 산과 정유가 자극을 줄 수 있다고 안내",
+     "note_en": "Notes that citrus acids and essential oils can be irritating"
     },
     {
      "key": "akc_fruits_veg",
@@ -8602,9 +13653,26 @@ window.MEOK_DATA = {
      "orgFull": "American Kennel Club (AKC)",
      "title": "Fruits and Vegetables Dogs Can or Can't Eat",
      "url": "https://www.akc.org/expert-advice/nutrition/fruits-vegetables-dogs-can-and-cant-eat/",
-     "note": "감귤류는 과육만 소량 주라고 안내"
+     "note": "감귤류는 과육만 소량 주라고 안내",
+     "note_en": "Says citrus should be given only as a small amount of flesh"
     }
-   ]
+   ],
+   "name_en": "Grapefruit",
+   "aliases_en": [
+    "grapefruit",
+    "pink grapefruit"
+   ],
+   "keywords_en": [
+    "fruit",
+    "citrus"
+   ],
+   "photo": {
+    "file": "assets/img/foods/grapefruit.webp",
+    "title": "Citrus paradisi (Grapefruit, pink) white bg.jpg",
+    "license": "CC BY-SA 2.5",
+    "artist": "Citrus_paradisi_(Grapefruit,_pink).jpg : א (Aleph) derivative work: — raeky",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACitrus_paradisi_%28Grapefruit%2C_pink%29_white_bg.jpg"
+   }
   },
   {
    "id": "jujube",
@@ -8625,14 +13693,22 @@ window.MEOK_DATA = {
     "verdict": "씨를 빼고 과육만 조금.",
     "why": "씨와 껍질은 소화가 어렵고 당분이 높아요. 대추차는 설탕이 들어 있어 부적합합니다.",
     "tip": "씨를 제거하고 잘게 찢어 1~2조각만. 대추차는 주지 마세요.",
-    "symptoms": "복통, 설사, 질식(씨)."
+    "symptoms": "복통, 설사, 질식(씨).",
+    "verdict_en": "A little flesh, with the pit removed.",
+    "why_en": "The pit and skin are hard to digest and the fruit is high in sugar. Jujube tea contains added sugar and is unsuitable.",
+    "tip_en": "Remove the pit, tear small, and give one or two pieces. Do not give jujube tea.",
+    "symptoms_en": "Abdominal pain, diarrhea, choking (pit)."
    },
    "cat": {
     "level": "caution",
     "verdict": "씨를 빼고 과육만 조금.",
     "why": "씨와 껍질은 소화가 어렵고 당분이 높아요. 대추차는 설탕이 들어 있어 부적합합니다.",
     "tip": "씨를 제거하고 잘게 찢어 1~2조각만. 대추차는 주지 마세요.",
-    "symptoms": "복통, 설사, 질식(씨)."
+    "symptoms": "복통, 설사, 질식(씨).",
+    "verdict_en": "A little flesh, with the pit removed.",
+    "why_en": "The pit and skin are hard to digest and the fruit is high in sugar. Jujube tea contains added sugar and is unsuitable.",
+    "tip_en": "Remove the pit, tear small, and give one or two pieces. Do not give jujube tea.",
+    "symptoms_en": "Abdominal pain, diarrhea, choking (pit)."
    },
    "sources": [
     {
@@ -8641,7 +13717,8 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     },
     {
      "key": "aspca_plants",
@@ -8649,9 +13726,28 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants",
-     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내"
+     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내",
+     "note_en": "Notes that any plant-based food can cause vomiting and stomach upset"
     }
-   ]
+   ],
+   "name_en": "Jujube (Daechu)",
+   "aliases_en": [
+    "jujube",
+    "daechu",
+    "red date",
+    "chinese date"
+   ],
+   "keywords_en": [
+    "fruit",
+    "dried fruit"
+   ],
+   "photo": {
+    "file": "assets/img/foods/jujube.webp",
+    "title": "Ziziphus zizyphus MHNT.BOT.2012.10.26.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Roger Culos",
+    "page": "https://commons.wikimedia.org/wiki/File%3AZiziphus_zizyphus_MHNT.BOT.2012.10.26.jpg"
+   }
   },
   {
    "id": "mulberry",
@@ -8671,14 +13767,22 @@ window.MEOK_DATA = {
     "verdict": "씻어서 5~6알만.",
     "why": "독성은 없고 항산화 성분이 많아요. 당분이 있어 많이 주면 설사를 해요.",
     "tip": "씻어서 물기를 빼고 5~6알까지 주세요. 오디즙은 당분이 높아요.",
-    "symptoms": "묽은 변."
+    "symptoms": "묽은 변.",
+    "verdict_en": "Washed, five or six berries.",
+    "why_en": "Mulberries are not toxic and are rich in antioxidants. They contain sugar, so too many cause diarrhea.",
+    "tip_en": "Wash, drain, and give up to five or six. Mulberry juice is high in sugar.",
+    "symptoms_en": "Loose stools."
    },
    "cat": {
     "level": "safe",
     "verdict": "씻어서 5~6알만.",
     "why": "독성은 없고 항산화 성분이 많아요. 당분이 있어 많이 주면 설사를 해요.",
     "tip": "씻어서 물기를 빼고 5~6알까지 주세요. 오디즙은 당분이 높아요.",
-    "symptoms": "묽은 변."
+    "symptoms": "묽은 변.",
+    "verdict_en": "Washed, five or six berries.",
+    "why_en": "Mulberries are not toxic and are rich in antioxidants. They contain sugar, so too many cause diarrhea.",
+    "tip_en": "Wash, drain, and give up to five or six. Mulberry juice is high in sugar.",
+    "symptoms_en": "Loose stools."
    },
    "sources": [
     {
@@ -8687,7 +13791,8 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     },
     {
      "key": "aspca_plants",
@@ -8695,9 +13800,27 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants",
-     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내"
+     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내",
+     "note_en": "Notes that any plant-based food can cause vomiting and stomach upset"
     }
-   ]
+   ],
+   "name_en": "Mulberry",
+   "aliases_en": [
+    "mulberry",
+    "mulberries",
+    "odi"
+   ],
+   "keywords_en": [
+    "fruit",
+    "berry"
+   ],
+   "photo": {
+    "file": "assets/img/foods/mulberry.webp",
+    "title": "Morus alba (White mulberry).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Chiring chandan",
+    "page": "https://commons.wikimedia.org/wiki/File%3AMorus_alba_%28White_mulberry%29.jpg"
+   }
   },
   {
    "id": "soy_milk",
@@ -8717,14 +13840,22 @@ window.MEOK_DATA = {
     "verdict": "무가당 두유를 아주 소량.",
     "why": "콩과 당분, 첨가물이 들어 있어요. 가스와 설사를 일으킬 수 있습니다.",
     "tip": "성분표에 설탕이 없는 두유를 한두 숟가락만 주세요.",
-    "symptoms": "가스, 설사, 복부 팽만."
+    "symptoms": "가스, 설사, 복부 팽만.",
+    "verdict_en": "Unsweetened soy milk, only a tiny amount.",
+    "why_en": "Soy milk contains soy, sugar, and additives. It can cause gas and diarrhea.",
+    "tip_en": "Give one or two spoonfuls of soy milk with no sugar on the label.",
+    "symptoms_en": "Gas, diarrhea, bloating."
    },
    "cat": {
     "level": "caution",
     "verdict": "무가당 두유를 아주 소량.",
     "why": "콩과 당분, 첨가물이 들어 있어요. 가스와 설사를 일으킬 수 있습니다.",
     "tip": "성분표에 설탕이 없는 두유를 한두 숟가락만 주세요.",
-    "symptoms": "가스, 설사, 복부 팽만."
+    "symptoms": "가스, 설사, 복부 팽만.",
+    "verdict_en": "Unsweetened soy milk, only a tiny amount.",
+    "why_en": "Soy milk contains soy, sugar, and additives. It can cause gas and diarrhea.",
+    "tip_en": "Give one or two spoonfuls of soy milk with no sugar on the label.",
+    "symptoms_en": "Gas, diarrhea, bloating."
    },
    "sources": [
     {
@@ -8733,7 +13864,8 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     },
     {
      "key": "aspca_foods",
@@ -8741,9 +13873,27 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "사람용 음료의 당과 첨가물을 주의하라고 안내"
+     "note": "사람용 음료의 당과 첨가물을 주의하라고 안내",
+     "note_en": "Advises caution with sugar and additives in human drinks"
     }
-   ]
+   ],
+   "name_en": "Soy Milk",
+   "aliases_en": [
+    "soy milk",
+    "soya milk",
+    "soymilk"
+   ],
+   "keywords_en": [
+    "drink",
+    "soy"
+   ],
+   "photo": {
+    "file": "assets/img/foods/soy_milk.webp",
+    "title": "Soymilk can and glass 2.jpg",
+    "license": "CC BY-SA 2.0",
+    "artist": "Stu Spivack, GeeJo",
+    "page": "https://commons.wikimedia.org/wiki/File%3ASoymilk_can_and_glass_2.jpg"
+   }
   },
   {
    "id": "barley_tea",
@@ -8763,14 +13913,22 @@ window.MEOK_DATA = {
     "verdict": "카페인이 없어 조금은 괜찮아요.",
     "why": "보리차와 옥수수차에는 카페인이 없어 물 대신 조금 줄 수 있어요. 많이 마시면 수분 과다가 될 수 있습니다.",
     "tip": "식힌 보리차를 그릇에 조금만 주세요. 사람이 마시던 컵을 그대로 주지는 마세요.",
-    "symptoms": "과다 시 소변량 증가, 복부 팽만."
+    "symptoms": "과다 시 소변량 증가, 복부 팽만.",
+    "verdict_en": "Caffeine-free, so a little is fine.",
+    "why_en": "Barley tea and corn tea contain no caffeine, so a little can be given instead of water. Too much can lead to overhydration.",
+    "tip_en": "Give a little cooled barley tea in a bowl. Do not give your cat the cup you were drinking from.",
+    "symptoms_en": "Increased urination and bloating if too much."
    },
    "cat": {
     "level": "safe",
     "verdict": "카페인이 없어 조금은 괜찮아요.",
     "why": "보리차와 옥수수차에는 카페인이 없어 물 대신 조금 줄 수 있어요. 많이 마시면 수분 과다가 될 수 있습니다.",
     "tip": "식힌 보리차를 그릇에 조금만 주세요. 사람이 마시던 컵을 그대로 주지는 마세요.",
-    "symptoms": "과다 시 소변량 증가, 복부 팽만."
+    "symptoms": "과다 시 소변량 증가, 복부 팽만.",
+    "verdict_en": "Caffeine-free, so a little is fine.",
+    "why_en": "Barley tea and corn tea contain no caffeine, so a little can be given instead of water. Too much can lead to overhydration.",
+    "tip_en": "Give a little cooled barley tea in a bowl. Do not give your cat the cup you were drinking from.",
+    "symptoms_en": "Increased urination and bloating if too much."
    },
    "sources": [
     {
@@ -8779,7 +13937,8 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     },
     {
      "key": "aspca_plants",
@@ -8787,9 +13946,28 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "Toxic and Non-Toxic Plants",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants",
-     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내"
+     "note": "어떤 식물성 재료든 구토와 위장 장애를 일으킬 수 있다고 안내",
+     "note_en": "Notes that any plant-based food can cause vomiting and stomach upset"
     }
-   ]
+   ],
+   "name_en": "Barley Tea",
+   "aliases_en": [
+    "barley tea",
+    "boricha",
+    "mugicha",
+    "corn tea"
+   ],
+   "keywords_en": [
+    "drink",
+    "caffeine-free"
+   ],
+   "photo": {
+    "file": "assets/img/foods/barley_tea.webp",
+    "title": "Dried barley tea (1).jpg",
+    "license": "CC0",
+    "artist": "Fumikas Sagisavas",
+    "page": "https://commons.wikimedia.org/wiki/File%3ADried_barley_tea_%281%29.jpg"
+   }
   },
   {
    "id": "gimbap",
@@ -8810,14 +13988,22 @@ window.MEOK_DATA = {
     "verdict": "양념과 속재료 때문에 부적합해요.",
     "why": "단무지와 햄, 참기름, 소금이 들어 있고 양파나 마늘을 다진 경우도 있어요.",
     "tip": "김밥은 주지 마세요. 속재료 하나만 골라 주는 것도 권하지 않아요.",
-    "symptoms": "구토, 설사, 갈증."
+    "symptoms": "구토, 설사, 갈증.",
+    "verdict_en": "Unsuitable because of the seasoning and fillings.",
+    "why_en": "Gimbap contains pickled radish, ham, sesame oil, and salt, and sometimes minced onion or garlic.",
+    "tip_en": "Do not give gimbap. Offering just one filling is not recommended either.",
+    "symptoms_en": "Vomiting, diarrhea, thirst."
    },
    "cat": {
     "level": "caution",
     "verdict": "양념과 속재료 때문에 부적합해요.",
     "why": "단무지와 햄, 참기름, 소금이 들어 있고 양파나 마늘을 다진 경우도 있어요.",
     "tip": "김밥은 주지 마세요. 속재료 하나만 골라 주는 것도 권하지 않아요.",
-    "symptoms": "구토, 설사, 갈증."
+    "symptoms": "구토, 설사, 갈증.",
+    "verdict_en": "Unsuitable because of the seasoning and fillings.",
+    "why_en": "Gimbap contains pickled radish, ham, sesame oil, and salt, and sometimes minced onion or garlic.",
+    "tip_en": "Do not give gimbap. Offering just one filling is not recommended either.",
+    "symptoms_en": "Vomiting, diarrhea, thirst."
    },
    "sources": [
     {
@@ -8826,7 +14012,8 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Salt Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/salt-toxicosis/salt-toxicosis-in-animals",
-     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리"
+     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리",
+     "note_en": "Reviews the mechanism and treatment of salt poisoning from excess sodium"
     },
     {
      "key": "merck_allium",
@@ -8834,9 +14021,28 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Garlic and Onion (Allium spp) Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/garlic-and-onion-allium-spp-toxicosis-in-animals",
-     "note": "양파·마늘 등 Allium 중독의 기전과 치료를 정리"
+     "note": "양파·마늘 등 Allium 중독의 기전과 치료를 정리",
+     "note_en": "Reviews the mechanism and treatment of Allium poisoning from onion and garlic"
     }
-   ]
+   ],
+   "name_en": "Gimbap",
+   "aliases_en": [
+    "gimbap",
+    "kimbap",
+    "korean rice roll"
+   ],
+   "keywords_en": [
+    "rice",
+    "seaweed",
+    "seasoned"
+   ],
+   "photo": {
+    "file": "assets/img/foods/gimbap.webp",
+    "title": "Gimbap (pixabay).jpg",
+    "license": "CC0",
+    "artist": "changupn",
+    "page": "https://commons.wikimedia.org/wiki/File%3AGimbap_%28pixabay%29.jpg"
+   }
   },
   {
    "id": "fried_rice",
@@ -8857,14 +14063,22 @@ window.MEOK_DATA = {
     "verdict": "양파와 간장이 들어 있어요.",
     "why": "볶음밥에는 양파와 마늘, 간장, 기름이 들어가 위장과 췌장에 부담을 줍니다.",
     "tip": "볶음밥은 주지 마세요. 흰밥도 소량만.",
-    "symptoms": "구토, 설사, 갈증."
+    "symptoms": "구토, 설사, 갈증.",
+    "verdict_en": "It contains onion and soy sauce.",
+    "why_en": "Fried rice contains onion, garlic, soy sauce, and oil, which burden the stomach and pancreas.",
+    "tip_en": "Do not give fried rice. Plain white rice only in small amounts.",
+    "symptoms_en": "Vomiting, diarrhea, thirst."
    },
    "cat": {
     "level": "caution",
     "verdict": "양파와 간장이 들어 있어요.",
     "why": "볶음밥에는 양파와 마늘, 간장, 기름이 들어가 위장과 췌장에 부담을 줍니다.",
     "tip": "볶음밥은 주지 마세요. 흰밥도 소량만.",
-    "symptoms": "구토, 설사, 갈증."
+    "symptoms": "구토, 설사, 갈증.",
+    "verdict_en": "It contains onion and soy sauce.",
+    "why_en": "Fried rice contains onion, garlic, soy sauce, and oil, which burden the stomach and pancreas.",
+    "tip_en": "Do not give fried rice. Plain white rice only in small amounts.",
+    "symptoms_en": "Vomiting, diarrhea, thirst."
    },
    "sources": [
     {
@@ -8873,7 +14087,8 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Salt Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/salt-toxicosis/salt-toxicosis-in-animals",
-     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리"
+     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리",
+     "note_en": "Reviews the mechanism and treatment of salt poisoning from excess sodium"
     },
     {
      "key": "merck_allium",
@@ -8881,9 +14096,27 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Garlic and Onion (Allium spp) Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/garlic-and-onion-allium-spp-toxicosis-in-animals",
-     "note": "양파·마늘 등 Allium 중독의 기전과 치료를 정리"
+     "note": "양파·마늘 등 Allium 중독의 기전과 치료를 정리",
+     "note_en": "Reviews the mechanism and treatment of Allium poisoning from onion and garlic"
     }
-   ]
+   ],
+   "name_en": "Fried Rice",
+   "aliases_en": [
+    "fried rice",
+    "bokkeumbap"
+   ],
+   "keywords_en": [
+    "rice",
+    "onion",
+    "soy sauce"
+   ],
+   "photo": {
+    "file": "assets/img/foods/fried_rice.webp",
+    "title": "Pineapple fried rice at Banana Leaf in Milpitas, California.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Grendelkhan",
+    "page": "https://commons.wikimedia.org/wiki/File%3APineapple_fried_rice_at_Banana_Leaf_in_Milpitas%2C_California.jpg"
+   }
   },
   {
    "id": "jjajangmyeon",
@@ -8904,14 +14137,22 @@ window.MEOK_DATA = {
     "verdict": "양파가 많이 들어 있어요.",
     "why": "짜장 소스에는 양파와 마늘, 기름, 염분이 많아요. 면은 밀가루로 만들어져 소화도 어렵습니다.",
     "tip": "짜장면은 주지 마세요. 면만 조금도 권하지 않아요.",
-    "symptoms": "구토, 설사, 갈증."
+    "symptoms": "구토, 설사, 갈증.",
+    "verdict_en": "It contains a lot of onion.",
+    "why_en": "The black bean sauce is full of onion, garlic, oil, and salt. The wheat noodles are also hard to digest.",
+    "tip_en": "Do not give jjajangmyeon. Even plain noodles are not recommended.",
+    "symptoms_en": "Vomiting, diarrhea, thirst."
    },
    "cat": {
     "level": "caution",
     "verdict": "양파가 많이 들어 있어요.",
     "why": "짜장 소스에는 양파와 마늘, 기름, 염분이 많아요. 면은 밀가루로 만들어져 소화도 어렵습니다.",
     "tip": "짜장면은 주지 마세요. 면만 조금도 권하지 않아요.",
-    "symptoms": "구토, 설사, 갈증."
+    "symptoms": "구토, 설사, 갈증.",
+    "verdict_en": "It contains a lot of onion.",
+    "why_en": "The black bean sauce is full of onion, garlic, oil, and salt. The wheat noodles are also hard to digest.",
+    "tip_en": "Do not give jjajangmyeon. Even plain noodles are not recommended.",
+    "symptoms_en": "Vomiting, diarrhea, thirst."
    },
    "sources": [
     {
@@ -8920,7 +14161,8 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Garlic and Onion (Allium spp) Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/garlic-and-onion-allium-spp-toxicosis-in-animals",
-     "note": "양파·마늘 등 Allium 중독의 기전과 치료를 정리"
+     "note": "양파·마늘 등 Allium 중독의 기전과 치료를 정리",
+     "note_en": "Reviews the mechanism and treatment of Allium poisoning from onion and garlic"
     },
     {
      "key": "merck_salt",
@@ -8928,9 +14170,29 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Salt Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/salt-toxicosis/salt-toxicosis-in-animals",
-     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리"
+     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리",
+     "note_en": "Reviews the mechanism and treatment of salt poisoning from excess sodium"
     }
-   ]
+   ],
+   "name_en": "Jjajangmyeon (Black Bean Noodles)",
+   "aliases_en": [
+    "jjajangmyeon",
+    "jajangmyeon",
+    "black bean noodles",
+    "jjajang"
+   ],
+   "keywords_en": [
+    "noodles",
+    "onion",
+    "sauce"
+   ],
+   "photo": {
+    "file": "assets/img/foods/jjajangmyeon.webp",
+    "title": "Jajangmyeon by KFoodaddict.jpg",
+    "license": "CC BY 2.0",
+    "artist": "KFoodaddict",
+    "page": "https://commons.wikimedia.org/wiki/File%3AJajangmyeon_by_KFoodaddict.jpg"
+   }
   },
   {
    "id": "tonkatsu",
@@ -8950,14 +14212,22 @@ window.MEOK_DATA = {
     "verdict": "튀김옷과 소스를 빼야 해요.",
     "why": "튀김옷과 기름, 소스의 염분과 당분이 많아 췌장과 위장에 부담을 줍니다.",
     "tip": "튀김옷과 소스를 완전히 제거한 속살만 아주 소량 주세요.",
-    "symptoms": "구토, 설사, 복통."
+    "symptoms": "구토, 설사, 복통.",
+    "verdict_en": "The batter and sauce must go.",
+    "why_en": "The batter and oil, plus the salt and sugar in the sauce, burden the pancreas and stomach.",
+    "tip_en": "Remove all batter and sauce and give only a very small amount of the inner meat.",
+    "symptoms_en": "Vomiting, diarrhea, abdominal pain."
    },
    "cat": {
     "level": "caution",
     "verdict": "튀김옷과 소스를 빼야 해요.",
     "why": "튀김옷과 기름, 소스의 염분과 당분이 많아 췌장과 위장에 부담을 줍니다.",
     "tip": "튀김옷과 소스를 완전히 제거한 속살만 아주 소량 주세요.",
-    "symptoms": "구토, 설사, 복통."
+    "symptoms": "구토, 설사, 복통.",
+    "verdict_en": "The batter and sauce must go.",
+    "why_en": "The batter and oil, plus the salt and sugar in the sauce, burden the pancreas and stomach.",
+    "tip_en": "Remove all batter and sauce and give only a very small amount of the inner meat.",
+    "symptoms_en": "Vomiting, diarrhea, abdominal pain."
    },
    "sources": [
     {
@@ -8966,7 +14236,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "튀김옷의 기름과 지방 과다를 경고"
+     "note": "튀김옷의 기름과 지방 과다를 경고",
+     "note_en": "Warns about the oil and fat in fried batter"
     },
     {
      "key": "wsava",
@@ -8974,9 +14245,29 @@ window.MEOK_DATA = {
      "orgFull": "World Small Animal Veterinary Association (WSAVA)",
      "title": "Global Nutrition Guidelines",
      "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
-     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내"
+     "note": "사람 음식·간식이 하루 총열량의 10%를 넘으면 영양 위험 요인으로 본다고 안내",
+     "note_en": "Recommends that human food and treats stay under 10% of daily calories"
     }
-   ]
+   ],
+   "name_en": "Tonkatsu (Pork Cutlet)",
+   "aliases_en": [
+    "tonkatsu",
+    "pork cutlet",
+    "donkatsu",
+    "schnitzel"
+   ],
+   "keywords_en": [
+    "fried",
+    "pork",
+    "sauce"
+   ],
+   "photo": {
+    "file": "assets/img/foods/tonkatsu.webp",
+    "title": "Pork cutlet, Tonkatsu Menu, Tonkatsu Tombo, Paris 6 December 2016 001.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Guilhem Vellut from Paris, France",
+    "page": "https://commons.wikimedia.org/wiki/File%3APork_cutlet%2C_Tonkatsu_Menu%2C_Tonkatsu_Tombo%2C_Paris_6_December_2016_001.jpg"
+   }
   },
   {
    "id": "sushi",
@@ -8997,14 +14288,22 @@ window.MEOK_DATA = {
     "verdict": "날생선과 밥 양념이 문제예요.",
     "why": "초밥에는 날생선과 식초·설탕으로 간한 밥, 간장이 함께 있어요. 기생충과 세균, 염분 위험이 있습니다.",
     "tip": "초밥은 주지 마세요. 익힌 새우나 달걀 초밥도 밥 양념을 빼기 어려워요.",
-    "symptoms": "구토, 설사, 복통."
+    "symptoms": "구토, 설사, 복통.",
+    "verdict_en": "Raw fish and seasoned rice are both problems.",
+    "why_en": "Sushi combines raw fish with rice seasoned with vinegar and sugar, plus soy sauce. There are parasite, bacterial, and salt risks.",
+    "tip_en": "Do not give sushi. Even cooked shrimp or egg sushi is hard to separate from the seasoned rice.",
+    "symptoms_en": "Vomiting, diarrhea, abdominal pain."
    },
    "cat": {
     "level": "caution",
     "verdict": "날생선과 밥 양념이 문제예요.",
     "why": "초밥에는 날생선과 식초·설탕으로 간한 밥, 간장이 함께 있어요. 기생충과 세균, 염분 위험이 있습니다.",
     "tip": "초밥은 주지 마세요. 익힌 새우나 달걀 초밥도 밥 양념을 빼기 어려워요.",
-    "symptoms": "구토, 설사, 복통."
+    "symptoms": "구토, 설사, 복통.",
+    "verdict_en": "Raw fish and seasoned rice are both problems.",
+    "why_en": "Sushi combines raw fish with rice seasoned with vinegar and sugar, plus soy sauce. There are parasite, bacterial, and salt risks.",
+    "tip_en": "Do not give sushi. Even cooked shrimp or egg sushi is hard to separate from the seasoned rice.",
+    "symptoms_en": "Vomiting, diarrhea, abdominal pain."
    },
    "sources": [
     {
@@ -9013,7 +14312,8 @@ window.MEOK_DATA = {
      "orgFull": "ASPCA Animal Poison Control Center",
      "title": "People Foods to Avoid Feeding Your Pets",
      "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
-     "note": "생선 생식의 기생충과 세균 위험을 경고"
+     "note": "생선 생식의 기생충과 세균 위험을 경고",
+     "note_en": "Warns about the parasite and bacterial risk of raw fish"
     },
     {
      "key": "merck_salt",
@@ -9021,9 +14321,28 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Salt Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/salt-toxicosis/salt-toxicosis-in-animals",
-     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리"
+     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리",
+     "note_en": "Reviews the mechanism and treatment of salt poisoning from excess sodium"
     }
-   ]
+   ],
+   "name_en": "Sushi",
+   "aliases_en": [
+    "sushi",
+    "nigiri",
+    "maki"
+   ],
+   "keywords_en": [
+    "raw fish",
+    "rice",
+    "vinegar"
+   ],
+   "photo": {
+    "file": "assets/img/foods/sushi.webp",
+    "title": "2007feb-sushi-odaiba-manytypes.jpg",
+    "license": "CC BY 2.5",
+    "artist": "Nesnad",
+    "page": "https://commons.wikimedia.org/wiki/File%3A2007feb-sushi-odaiba-manytypes.jpg"
+   }
   },
   {
    "id": "samgyetang",
@@ -9044,14 +14363,22 @@ window.MEOK_DATA = {
     "verdict": "뼈와 마늘·인삼을 조심하세요.",
     "why": "국물에는 마늘과 인삼, 염분이 있고 닭뼈가 함께 있어 위험해요. 인삼은 반려동물에게 권하지 않는 재료입니다.",
     "tip": "뼈와 껍질을 완전히 제거한 살코기만 아주 소량. 국물은 주지 마세요.",
-    "symptoms": "구토, 설사, 갈증, 뼈 조각에 의한 손상."
+    "symptoms": "구토, 설사, 갈증, 뼈 조각에 의한 손상.",
+    "verdict_en": "Watch the bones, garlic, and ginseng.",
+    "why_en": "The broth contains garlic, ginseng, and salt, and the chicken bones are dangerous. Ginseng is not a recommended ingredient for pets.",
+    "tip_en": "Only a very small amount of meat with bones and skin completely removed. Do not give the broth.",
+    "symptoms_en": "Vomiting, diarrhea, thirst, injuries from bone fragments."
    },
    "cat": {
     "level": "caution",
     "verdict": "뼈와 마늘·인삼을 조심하세요.",
     "why": "국물에는 마늘과 인삼, 염분이 있고 닭뼈가 함께 있어 위험해요. 인삼은 반려동물에게 권하지 않는 재료입니다.",
     "tip": "뼈와 껍질을 완전히 제거한 살코기만 아주 소량. 국물은 주지 마세요.",
-    "symptoms": "구토, 설사, 갈증, 뼈 조각에 의한 손상."
+    "symptoms": "구토, 설사, 갈증, 뼈 조각에 의한 손상.",
+    "verdict_en": "Watch the bones, garlic, and ginseng.",
+    "why_en": "The broth contains garlic, ginseng, and salt, and the chicken bones are dangerous. Ginseng is not a recommended ingredient for pets.",
+    "tip_en": "Only a very small amount of meat with bones and skin completely removed. Do not give the broth.",
+    "symptoms_en": "Vomiting, diarrhea, thirst, injuries from bone fragments."
    },
    "sources": [
     {
@@ -9060,7 +14387,8 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Garlic and Onion (Allium spp) Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/food-hazards/garlic-and-onion-allium-spp-toxicosis-in-animals",
-     "note": "양파·마늘 등 Allium 중독의 기전과 치료를 정리"
+     "note": "양파·마늘 등 Allium 중독의 기전과 치료를 정리",
+     "note_en": "Reviews the mechanism and treatment of Allium poisoning from onion and garlic"
     },
     {
      "key": "merck_salt",
@@ -9068,9 +14396,28 @@ window.MEOK_DATA = {
      "orgFull": "Merck Veterinary Manual",
      "title": "Salt Toxicosis in Animals",
      "url": "https://www.merckvetmanual.com/toxicology/salt-toxicosis/salt-toxicosis-in-animals",
-     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리"
+     "note": "나트륨 과다가 문제되는 소금 중독의 기전과 치료를 정리",
+     "note_en": "Reviews the mechanism and treatment of salt poisoning from excess sodium"
     }
-   ]
+   ],
+   "name_en": "Samgyetang (Ginseng Chicken Soup)",
+   "aliases_en": [
+    "samgyetang",
+    "ginseng chicken soup",
+    "chicken soup"
+   ],
+   "keywords_en": [
+    "chicken",
+    "ginseng",
+    "bone"
+   ],
+   "photo": {
+    "file": "assets/img/foods/samgyetang.webp",
+    "title": "KOCIS Korea Malbok Samgyetang 03 (9493375058).jpg",
+    "license": "CC BY-SA 2.0",
+    "artist": "Korea.net / Korean Culture and Information Service (Jeon Han)",
+    "page": "https://commons.wikimedia.org/wiki/File%3AKOCIS_Korea_Malbok_Samgyetang_03_%289493375058%29.jpg"
+   }
   }
  ]
 };
