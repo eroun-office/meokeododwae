@@ -194,6 +194,10 @@ python3 verify.py
 | `emergency_guide.png` | 응급 가이드 모달 |
 | `empty_state.png` | 검색 결과 없음 |
 | `credits.png` | 사진 출처 페이지 |
+| `live_desktop_photos.png` | 라이브 데스크톱 (사진 카드 그리드) |
+| `live_mobile_photos.png` | 라이브 모바일 (사진 카드) |
+| `live_en_desktop.png` | 라이브 영어 모드 |
+| `live_detail_photo.png` | 라이브 상세 모달 사진 배너 |
 
 ## 배포 상태
 
@@ -205,7 +209,10 @@ python3 verify.py
 - GitHub Pages 소스: `main` / `/` (Deploy from a branch), Enforce HTTPS 켬.
 - 모든 에셋 경로가 상대경로(`assets/...`)라 `/meokeododwae/` 서브경로에서 그대로 동작합니다.
   `index.html`에 `canonical`·`og:url`·`og:locale:alternate`를 넣었습니다.
-- 라이브 검증 스크립트는 `tools/verify_live.py`, 라이브 스크린샷은 `preview/live_*.png`.
+- 2026-12-05 라이브 검증(`tools/verify_live.py`): **64개 체크 전부 통과**, 콘솔 에러 0건, 실패한 네트워크 응답 0건.
+  문서·CSS·JS·favicon 200, 191장 사진 파일 전부 HTTP 200, 카드 사진 191장 `naturalWidth > 0`,
+  한/영 전환·`?lang=en` 직접 진입·영문 검색 5종·영문 모달·모바일 바텀시트·가로 스크롤 없음 확인.
+  라이브 스크린샷은 `preview/live_desktop_photos.png`, `live_mobile_photos.png`, `live_en_desktop.png`, `live_detail_photo.png`.
 - 아직 없는 것: `sitemap.xml`, `robots.txt`, OG 공유 이미지(og:image).
 
 ## 데이터·면책
