@@ -46,6 +46,7 @@ projects/meokeododwae/
 │   ├── photo_sheets.py        # 24종씩 콘택트시트 생성 (육안 검수용)
 │   ├── build_credits.py       # data.js → credits.html (사진 출처 표기)
 │   ├── verify_sources.py      # 출처 URL 실제 응답(200)·페이지 제목 확인 → sources_report.json
+│   ├── serve.py               # 로컬 검증용 ThreadingHTTPServer
 │   ├── verify.py              # Playwright 검증 (116 checks, 사진·영문 포함)
 │   ├── search_audit.py        # 대표 검색어 결과 점검
 │   ├── shots_inspect.py       # 화면 캡처 (데스크톱/모바일)
@@ -134,7 +135,7 @@ python3 photo_sheets.py                    # tools/photo_sheets/sheet_*.jpg 콘�
 
 ```bash
 cd projects/meokeododwae
-python3 -m http.server 8765
+python3 tools/serve.py 8765       # ThreadingHTTPServer (사진 191장 동시 요청 대응)
 # http://127.0.0.1:8765/  ·  http://127.0.0.1:8765/?lang=en
 ```
 

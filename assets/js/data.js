@@ -2444,10 +2444,10 @@ window.MEOK_DATA = {
    ],
    "photo": {
     "file": "assets/img/foods/garlic_sprout.webp",
-    "title": "Tom Yum garlic scapes.jpg",
+    "title": "Fresh Garlic scape.jpg",
     "license": "CC BY-SA 4.0",
-    "artist": "Sdkb",
-    "page": "https://commons.wikimedia.org/wiki/File%3ATom_Yum_garlic_scapes.jpg"
+    "artist": "Idéalités",
+    "page": "https://commons.wikimedia.org/wiki/File%3AFresh_Garlic_scape.jpg"
    }
   },
   {
