@@ -831,7 +831,7 @@
       '<div class="em-hero">' + t("emHero") + "</div>" +
       '<div class="em-steps">' +
         steps.map(function (s, i) {
-          return '<div class="em-step"><span class="em-num">' + (i + 1) + "</span><div><h3>" + escapeHtml(s[0]) + "</h3><p>" + escapeHtml(s[1]) + "</p></div></div>";
+          return '<div class="em-step"><span class="em-num">' + (i + 1) + "</span><div><h3>" + escapeHtml(s[0]) + "</h3><p>" + s[1] + "</p></div></div>";
         }).join("") +
       "</div>" +
       '<div class="em-warn"><h3>' + escapeHtml(t("emWarnTitle")) + "</h3><p>" + escapeHtml(t("emWarnBody")) + "</p></div>" +

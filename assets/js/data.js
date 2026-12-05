@@ -7065,10 +7065,10 @@ window.MEOK_DATA = {
    ],
    "photo": {
     "file": "assets/img/foods/xylitol.webp",
-    "title": "Xylitol crystals.jpg",
-    "license": "CC BY-SA 3.0",
-    "artist": "Anders Østergaard Madsen , Denmark",
-    "page": "https://commons.wikimedia.org/wiki/File%3AXylitol_crystals.jpg"
+    "title": "Xylitol chewing gum in a blue bowl.jpg",
+    "license": "CC0",
+    "artist": "Kotivalo",
+    "page": "https://commons.wikimedia.org/wiki/File%3AXylitol_chewing_gum_in_a_blue_bowl.jpg"
    }
   },
   {
