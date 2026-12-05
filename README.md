@@ -136,9 +136,16 @@ python3 verify.py
 
 ## 배포 상태
 
-인수인계서 지시에 따라 **GitHub 배포는 하지 않았습니다.** 로컬 완성·검증까지만 진행했습니다.
-배포 시 `index.html`, `assets/`를 정적 호스팅(GitHub Pages 등)에 올리면 그대로 동작합니다.
-공개 주소가 정해지면 `index.html`의 OG 메타와 `sitemap.xml`(미작성)을 해당 도메인으로 채우면 됩니다.
+- **라이브**: https://eroun-office.github.io/meokeododwae/
+- **저장소**: https://github.com/eroun-office/meokeododwae (public, `main` 브랜치 루트 배포)
+- 배포본은 `deploy/meokeododwae-pages/` (index.html · assets/ · README.md · .nojekyll)이며, 이 저장소가 그대로 푸시된 것입니다.
+  로컬 개발·검증 파일(`preview/`, `tools/`)은 저장소에 올리지 않았습니다.
+- GitHub Pages 소스: `main` / `/` (Deploy from a branch), Enforce HTTPS 켬.
+- 모든 에셋 경로가 상대경로(`assets/...`)라 `/meokeododwae/` 서브경로에서 그대로 동작합니다.
+  `index.html`에 `canonical`·`og:url`을 라이브 주소로 넣었습니다.
+- 2026-12-05 라이브 검증: HTTP 200(문서·CSS·JS·favicon), Playwright 41개 체크 전부 통과(데스크톱 1280×900 / 모바일 390×844), 콘솔 에러 0건.
+  검증 스크립트는 `tools/verify_live.py`, 라이브 스크린샷은 `preview/live_*.png`.
+- 아직 없는 것: `sitemap.xml`, `robots.txt`, OG 공유 이미지(og:image).
 
 ## 데이터·면책
 
