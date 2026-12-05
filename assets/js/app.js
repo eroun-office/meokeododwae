@@ -136,7 +136,7 @@
       searchPlaceholder: "Search a food name",
       searchPlaceholderEn: "Try \"grape\", \"chocolate\", \"lily\"",
       searchClear: "Clear search",
-      searchHelp: "Search in English or Korean · <b>grape</b>, <b>xylitol</b>, <b>chicken bone</b> · 초성 검색도 됩니다",
+      searchHelp: "Search in English or Korean · try <b>grape</b>, <b>xylitol</b>, <b>chicken bone</b>",
       bandTitle: "Already ate it?",
       bandSub: "Log the time and amount first - and why you must not force vomiting",
       resultNote: "Sorted by risk",
