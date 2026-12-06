@@ -237,6 +237,17 @@ python3 verify.py
 | `live_mobile_photos.png` | 라이브 모바일 (사진 카드) |
 | `live_en_desktop.png` | 라이브 영어 모드 |
 | `live_detail_photo.png` | 라이브 상세 모달 사진 배너 |
+| `home_desktop_300.png` | 300종 데스크톱 (전체 300 · 카테고리 44/59/56/89/52) |
+| `new_detail_tanghulu.png` | 신규 품목 상세 (탕후루 · 절대금지) |
+| `new_detail_papaya.png` | 신규 품목 상세 (파파야 · 안전) |
+| `new_detail_antifreeze.png` | 신규 품목 상세 (부동액 · 응급) |
+| `new_detail_gotgam_mobile.png` | 신규 품목 모바일 바텀시트 (곶감 · 강아지 절대금지) |
+| `new_detail_starfruit_en.png` | 영어 상세 모달 (Star Fruit) |
+| `live_home_300.png` | 라이브 300종 첫 화면 |
+| `live_new_detail_tanghulu.png` | 라이브 신규 상세 (탕후루) |
+| `live_new_detail_azalea.png` | 라이브 신규 상세 (진달래) |
+| `live_sources_azalea.png` | 라이브 신규 품목의 📚 참고 근거 (ASPCA · Pet Poison Helpline) |
+| `live_mobile_search_300.png` | 라이브 모바일 300종 검색 |
 
 ## 배포 상태
 
@@ -251,7 +262,8 @@ python3 verify.py
 - 2026-12-05 라이브 검증(`tools/verify_live.py`): **64개 체크 전부 통과**, 콘솔 에러 0건, 실패한 네트워크 응답 0건.
   문서·CSS·JS·favicon 200, 300장 사진 파일 전부 HTTP 200, 카드 사진 300장 `naturalWidth > 0`,
   한/영 전환·`?lang=en` 직접 진입·영문 검색 5종·영문 모달·모바일 바텀시트·가로 스크롤 없음 확인.
-  라이브 스크린샷은 `preview/live_desktop_photos.png`, `live_mobile_photos.png`, `live_en_desktop.png`, `live_detail_photo.png`.
+  라이브 스크린샷은 `preview/live_desktop_photos.png`, `live_mobile_photos.png`, `live_en_desktop.png`, `live_detail_photo.png`,
+  `live_home_300.png`, `live_new_detail_tanghulu.png`, `live_new_detail_azalea.png`, `live_sources_azalea.png`.
 - 아직 없는 것: `sitemap.xml`, `robots.txt`, OG 공유 이미지(og:image).
 
 ## 데이터·면책
