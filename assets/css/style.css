@@ -51,7 +51,7 @@ body {
     var(--bg);
   background-repeat: no-repeat;
   word-break: keep-all;
-  overflow-wrap: anywhere;
+  overflow-wrap: break-word;
   -webkit-font-smoothing: antialiased;
 }
 
