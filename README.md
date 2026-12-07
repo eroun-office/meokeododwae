@@ -251,13 +251,14 @@ python3 verify.py
 
 ## 배포 상태
 
-- **라이브**: https://eroun-office.github.io/meokeododwae/
-- **영문**: https://eroun-office.github.io/meokeododwae/?lang=en
-- **저장소**: https://github.com/eroun-office/meokeododwae (public, `main` 브랜치 루트 배포)
+- **라이브**: https://meokeododwae.github.io/
+- **영문**: https://meokeododwae.github.io/?lang=en
+- **저장소**: https://github.com/meokeododwae/meokeododwae.github.io (public, `main` 브랜치 루트 배포)
+  이전 배포 저장소 `eroun-office/meokeododwae`는 보관용으로 남겨 둡니다.
 - 배포본은 `deploy/meokeododwae-pages/` (index.html · credits.html · assets/ · README.md · .nojekyll)이며,
   이 저장소가 그대로 푸시된 것입니다. 로컬 개발·검증 파일(`preview/`, `tools/`)은 저장소에 올리지 않았습니다.
 - GitHub Pages 소스: `main` / `/` (Deploy from a branch), Enforce HTTPS 켬.
-- 모든 에셋 경로가 상대경로(`assets/...`)라 `/meokeododwae/` 서브경로에서 그대로 동작합니다.
+- 모든 에셋 경로가 상대경로(`assets/...`)라 서브경로(`/meokeododwae/`)와 루트(`https://meokeododwae.github.io/`) 양쪽에서 그대로 동작합니다.
   `index.html`에 `canonical`·`og:url`·`og:locale:alternate`를 넣었습니다.
 - 2026-12-05 라이브 검증(`tools/verify_live.py`): **64개 체크 전부 통과**, 콘솔 에러 0건, 실패한 네트워크 응답 0건.
   문서·CSS·JS·favicon 200, 300장 사진 파일 전부 HTTP 200, 카드 사진 300장 `naturalWidth > 0`,
