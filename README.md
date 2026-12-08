@@ -1,6 +1,6 @@
 # 🐶 먹어도돼? — 반려동물 음식 판독기
 
-이로운사무소(EROUN, [@eroun_office](https://www.instagram.com/eroun_office/))의 두 번째 무료 공익 웹앱.
+이로운연구소(EROUN, [@eroun_office](https://www.instagram.com/eroun_office/))의 두 번째 무료 공익 웹앱.
 강아지·고양이 보호자가 "우리 애가 이거 먹어도 되나?"를 3초 만에 확인하는 정적 웹앱입니다.
 
 - 로그인 없음 · 광고 없음 · 서버 전송 없음 (모든 검색·판독은 브라우저 안에서만 처리)

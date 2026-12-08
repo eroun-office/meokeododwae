@@ -66,7 +66,7 @@
       noscriptTitle: "먹어도돼?는 JavaScript가 필요합니다.",
       noscriptBody: "이 도구는 모든 검색과 판독을 브라우저 안에서만 처리해요. JavaScript를 켜면 300종을 바로 확인할 수 있습니다.",
       footerDesc: "강아지·고양이 보호자가 3초 만에 위험 여부를 확인하는 무료 도구예요. 검색 기록은 어디에도 저장되지 않고 브라우저 안에서만 처리됩니다.",
-      footerOther: "이로운사무소의 다른 무료 도구",
+      footerOther: "이로운연구소의 다른 무료 도구",
       footerOtherLink: "증상 정리",
       footerEmergency: "응급 대처 가이드",
       refsTitle: "참고 자료",
